@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-11-27T22:08:25.897Z",
+ "generatedAt": "2026-11-29T02:19:40.171Z",
  "dataTimestamp": "2026-11-27T10:00:05",
  "fdaUpdated": "2026-11-27",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "c9257e010d493b6c5391b46227b44450",
+ "contentHash": "c8c875a6f30e2093a03f14f51b2efd0c",
  "items": [
   {
    "live": true,
@@ -220,6 +220,31 @@
   },
   {
    "live": true,
+   "id": "approval:NDA220905",
+   "kind": "approval",
+   "date": "2026-11-23",
+   "level": 4,
+   "app": "NDA220905",
+   "brand": "Welgemda",
+   "generics": [
+    "ribitol"
+   ],
+   "title": "FDA approved Welgemda (ribitol)",
+   "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
+   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
+   "links": [
+    [
+     "FDA drug record",
+     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905"
+    ],
+    [
+     "DailyMed label",
+     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=50260739-5e9d-4a53-b245-6ca348d49fbf"
+    ]
+   ]
+  },
+  {
+   "live": true,
    "id": "stopped:NCT05600777",
    "kind": "stopped",
    "date": "2026-11-20",
@@ -355,34 +380,13 @@
      "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff86030c-1e66-41b7-8b1f-d1397e94d81c"
     ]
    ]
-  },
-  {
-   "live": true,
-   "id": "approval:NDA220791",
-   "kind": "approval",
-   "date": "2026-11-16",
-   "level": 4,
-   "app": "NDA220791",
-   "brand": "Wilserdly",
-   "generics": [
-    "giredestran"
-   ],
-   "title": "FDA approved Wilserdly (giredestran)",
-   "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
-   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
-   "links": [
-    [
-     "FDA drug record",
-     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220791"
-    ],
-    [
-     "DailyMed label",
-     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2ff7bdd3-dd8b-43e5-b249-15b5483e4658"
-    ]
-   ]
   }
  ],
  "dailymed": {
+  "NDA220905": {
+   "setid": "50260739-5e9d-4a53-b245-6ca348d49fbf",
+   "title": "WELGEMDA (RIBITOL) FOR SOLUTION [BRIDGEBIO PHARMA, INC.]"
+  },
   "NDA221144": {
    "setid": "46d0c64b-2eb5-4f3c-b7c2-aaff221b5e8e",
    "title": "INFILBRAY (VENGLUSTAT) TABLET [GENZYME CORPORATION]"
