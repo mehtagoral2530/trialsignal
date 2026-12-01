@@ -1,5 +1,5 @@
 {
- "seq": 146,
+ "seq": 151,
  "entries": [
   {
    "seq": 1,
@@ -2779,6 +2779,101 @@
     "pcd": "2030-12-31",
     "cd": "2030-12-31",
     "enroll": 200,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 147,
+   "nct": "NCT05713799",
+   "hash": "737dd5f29d88f5f5a42c4e1f582aaa26",
+   "prev": "36bc8eb0bdd33b3c6482b7d043f6f944",
+   "lup": "2026-11-30",
+   "at": "2026-12-01T02:40:26.725Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-03",
+    "pcd": "2030-03-01",
+    "cd": "2030-03-01",
+    "enroll": 60,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 148,
+   "nct": "NCT06303193",
+   "hash": "1971b1d808f1646727d2957dc55b9528",
+   "prev": "0c6c72a4c30791d440abaf4929671ce0",
+   "lup": "2026-11-30",
+   "at": "2026-12-01T02:40:26.725Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "RECRUITING",
+    "start": "2026-12-03",
+    "pcd": "2030-01-01",
+    "cd": "2035-01-01",
+    "enroll": 160,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 149,
+   "nct": "NCT06694454",
+   "hash": "fc121d4964d37b9315d26ed1cb748215",
+   "prev": "d95b4a8f865efba2bd0c2e7df34338bd",
+   "lup": "2026-11-30",
+   "at": "2026-12-01T02:40:26.725Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "SUSPENDED",
+    "start": "2026-12-03",
+    "pcd": "2031-12-31",
+    "cd": "2034-12-31",
+    "enroll": 60,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 150,
+   "nct": "NCT07721467",
+   "hash": "c267536f20092021dc099ea4be201722",
+   "prev": "d10f259c3bcbe8f5725151425b946194",
+   "lup": "2026-11-30",
+   "at": "2026-12-01T02:40:26.725Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "RECRUITING",
+    "start": "2026-12-03",
+    "pcd": "2030-12-31",
+    "cd": "2030-12-31",
+    "enroll": 200,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 151,
+   "nct": "NCT07902921",
+   "hash": "7509d0bcd90a9e6399666cff9744bc7e",
+   "prev": "d1f724a46c3b47ecdf17437b0b4ce92e",
+   "lup": "2026-11-30",
+   "at": "2026-12-01T02:40:26.725Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-03",
+    "pcd": "2029-12-31",
+    "cd": "2030-06-30",
+    "enroll": 67,
     "enrollType": "ESTIMATED"
    }
   }

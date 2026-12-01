@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T11:54:38.527Z",
- "dataTimestamp": "2026-11-27T10:00:05",
- "fdaUpdated": "2026-11-27",
+ "generatedAt": "2026-12-01T02:40:34.318Z",
+ "dataTimestamp": "2026-11-30T10:00:04",
+ "fdaUpdated": "2026-11-30",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "dcfafd56b0c2f67447e21c79aff287c0",
+ "contentHash": "9f1abfc3db99b69be7c2108e0c378989",
  "items": [
   {
    "live": true,
@@ -18,7 +18,7 @@
    "nct": "NCT04137107",
    "drug": "Oxaliplatin",
    "title": "Results posted for a study of Oxaliplatin for Stage II Colorectal Cancer AJCC v8",
-   "summary": "Alliance for Clinical Trials in Oncology ran this combined mid-stage and final-stage test (phase 2/3) with 220 people. It was stopped early. The study team’s reason: “The study was closed prematurely by the DSMB based on findings in phase II”. The registry lists its end date as 19 May 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT04137107) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Alliance for Clinical Trials in Oncology ran this combined mid-stage and final-stage test (phase 2/3) with 220 people. It was stopped early. The study team’s reason: “The study was closed prematurely by the DSMB based on findings in phase II”. The registry lists its end date as 19 May 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04137107) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -36,7 +36,7 @@
    "nct": "NCT05654870",
    "drug": "Valbenazine",
    "title": "Results posted for a study of Valbenazine for Schizophrenia",
-   "summary": "Neurocrine Biosciences ran this final-stage test (phase 3) with 8 people. It was stopped early. The study team’s reason: “Study ATS3020 was closed due to business reasons. Neurocrine Biosciences continued to conduct study ATS3019 (NCT05110157)”. The registry lists its end date as 8 Nov 2023. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05654870) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Neurocrine Biosciences ran this final-stage test (phase 3) with 8 people. It was stopped early. The study team’s reason: “Study ATS3020 was closed due to business reasons. Neurocrine Biosciences continued to conduct study ATS3019 (NCT05110157)”. The registry lists its end date as 8 Nov 2023. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05654870) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -92,7 +92,7 @@
    "nct": "NCT03553875",
    "drug": "Memantine Hydrochloride",
    "title": "Results posted for a study of Memantine Hydrochloride for Autism",
-   "summary": "Massachusetts General Hospital ran this final-stage test (phase 3) with 25 people. It was stopped early. The study team’s reason: “requested by the IRB”. The registry lists its end date as 25 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT03553875) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Massachusetts General Hospital ran this final-stage test (phase 3) with 25 people. It was stopped early. The study team’s reason: “requested by the IRB”. The registry lists its end date as 25 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT03553875) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -110,8 +110,8 @@
    "nct": "NCT05766501",
    "drug": "DOR/ISL",
    "title": "Results posted for a study of DOR/ISL for HIV Infection",
-   "summary": "Merck Sharp & Dohme LLC ran this final-stage test (phase 3) with 641 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed",
+   "summary": "Merck Sharp & Dohme LLC ran this final-stage test (phase 3) with 641 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
    "links": [
     [
      "Official study record",
@@ -120,6 +120,10 @@
     [
      "Journal article on PubMed",
      "https://pubmed.ncbi.nlm.nih.gov/42213454/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42861969"
     ]
    ]
   },
@@ -132,7 +136,7 @@
    "nct": "NCT06514742",
    "drug": "Aticaprant",
    "title": "Results posted for a study of Aticaprant for Depressive Disorder, Major",
-   "summary": "Janssen Research & Development, LLC ran this final-stage test (phase 3) with 101 people. It was stopped early. The study team’s reason: “Early study termination due to insufficient efficacy”. The registry lists its end date as 24 Apr 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT06514742) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Janssen Research & Development, LLC ran this final-stage test (phase 3) with 101 people. It was stopped early. The study team’s reason: “Early study termination due to insufficient efficacy”. The registry lists its end date as 24 Apr 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT06514742) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -150,7 +154,7 @@
    "nct": "NCT03927027",
    "drug": "Isosulfan Blue",
    "title": "Results posted for a study of Isosulfan Blue for Breast Cancer Stage I",
-   "summary": "Alliance for Clinical Trials in Oncology ran this final-stage test (phase 3) with 534 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT03927027) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Alliance for Clinical Trials in Oncology ran this final-stage test (phase 3) with 534 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT03927027) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -168,7 +172,7 @@
    "nct": "NCT05905055",
    "drug": "co-administration of cefepime and nacubactam",
    "title": "Results posted for a study of co-administration of cefepime and nacubactam for Complicated Urinary Tract Infection",
-   "summary": "Meiji Seika Pharma Co., Ltd. ran this final-stage test (phase 3) with 126 people. The registry lists its end date as 1 Sep 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05905055) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Meiji Seika Pharma Co., Ltd. ran this final-stage test (phase 3) with 126 people. The registry lists its end date as 1 Sep 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05905055) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -186,7 +190,7 @@
    "nct": "NCT06871046",
    "drug": "Esflurbiprofen Topical System",
    "title": "Results posted for a study of Esflurbiprofen Topical System for Contusions",
-   "summary": "Teikoku Seiyaku Co., Ltd. ran this final-stage test (phase 3) with 221 people. The registry lists its end date as 1 Oct 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT06871046) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Teikoku Seiyaku Co., Ltd. ran this final-stage test (phase 3) with 221 people. The registry lists its end date as 1 Oct 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT06871046) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -241,25 +245,6 @@
   },
   {
    "live": true,
-   "id": "stopped:NCT05600777",
-   "kind": "stopped",
-   "date": "2026-11-20",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT05600777",
-   "drug": "BLU-5937",
-   "title": "A study of BLU-5937 for Cough was stopped early",
-   "summary": "Bellus Health Inc. - a GSK company ran this final-stage test (phase 3) with 1,019 people. The study team’s reason: “The study has been terminated due to the decision to cease further development of camlipixant in refractory chronic cough (RCC), based on the results of the Phase 3 program”. The registry lists its end date as 2 Sep 2026.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05600777"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "stopped:NCT06744920",
    "kind": "stopped",
    "date": "2026-11-20",
@@ -274,6 +259,25 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT06744920"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT07650084",
+   "kind": "stopped",
+   "date": "2026-11-20",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT07650084",
+   "drug": "BLU-5937",
+   "title": "A study of BLU-5937 for Refractory Chronic Cough was stopped early",
+   "summary": "GlaxoSmithKline ran this final-stage test (phase 3) with 75 people. The study team’s reason: “The study has been withdrawn terminated due to the decision to cease further development of camlipixant in refractory chronic cough (RCC), based on the results of the Phase 3 program”. The registry lists its end date as 17 Jul 2026.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT07650084"
     ]
    ]
   },
