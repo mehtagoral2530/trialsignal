@@ -1,14 +1,68 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T21:36:08.609Z",
- "dataTimestamp": "2026-12-01T10:00:04",
+ "generatedAt": "2026-12-02T17:37:51.866Z",
+ "dataTimestamp": "2026-12-02T10:00:05",
  "fdaUpdated": "2026-12-01",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "d877873394b4a8d038559cd03eda85ea",
+ "contentHash": "9e68e7fd3a1be73c926101ef1bdac9e2",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT04109950",
+   "kind": "results",
+   "date": "2026-12-02",
+   "level": 6,
+   "nct": "NCT04109950",
+   "drug": "SEP-363856",
+   "title": "Results posted for a study of SEP-363856 for Schizophrenia",
+   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 463 people. It was stopped early. The study team’s reason: “Study terminated early, main goals achieved”. The registry lists its end date as 9 Nov 2023. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04109950) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04109950"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05729373",
+   "kind": "results",
+   "date": "2026-12-02",
+   "level": 6,
+   "nct": "NCT05729373",
+   "drug": "SEP-363856",
+   "title": "Results posted for a study of SEP-363856 for Generalized Anxiety Disorder",
+   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this combined mid-stage and final-stage test (phase 2/3) with 488 people. The registry lists its end date as 26 Sep 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05729373) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05729373"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05999747",
+   "kind": "results",
+   "date": "2026-12-02",
+   "level": 6,
+   "nct": "NCT05999747",
+   "drug": "pudexacianinium chloride",
+   "title": "Results posted for a study of pudexacianinium chloride for Intraoperative Ureter Visualization",
+   "summary": "Astellas Pharma Global Development, Inc. ran this final-stage test (phase 3) with 95 people. The registry lists its end date as 13 Oct 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05999747) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05999747"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT04700124",
@@ -180,68 +234,6 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT06875973"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT03553875",
-   "kind": "results",
-   "date": "2026-11-25",
-   "level": 6,
-   "nct": "NCT03553875",
-   "drug": "Memantine Hydrochloride",
-   "title": "Results posted for a study of Memantine Hydrochloride for Autism",
-   "summary": "Massachusetts General Hospital ran this final-stage test (phase 3) with 25 people. It was stopped early. The study team’s reason: “requested by the IRB”. The registry lists its end date as 25 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT03553875) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT03553875"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05766501",
-   "kind": "results",
-   "date": "2026-11-25",
-   "level": 7,
-   "nct": "NCT05766501",
-   "drug": "DOR/ISL",
-   "title": "Results posted for a study of DOR/ISL for HIV Infection",
-   "summary": "Merck Sharp & Dohme LLC ran this final-stage test (phase 3) with 641 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05766501"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42213454/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42861969"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT06514742",
-   "kind": "results",
-   "date": "2026-11-25",
-   "level": 6,
-   "nct": "NCT06514742",
-   "drug": "Aticaprant",
-   "title": "Results posted for a study of Aticaprant for Depressive Disorder, Major",
-   "summary": "Janssen Research & Development, LLC ran this final-stage test (phase 3) with 101 people. It was stopped early. The study team’s reason: “Early study termination due to insufficient efficacy”. The registry lists its end date as 24 Apr 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT06514742) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06514742"
     ]
    ]
   },
