@@ -1,14 +1,125 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T17:37:51.866Z",
- "dataTimestamp": "2026-12-02T10:00:05",
- "fdaUpdated": "2026-12-01",
+ "generatedAt": "2026-12-03T19:43:14.796Z",
+ "dataTimestamp": "2026-12-03T10:00:05",
+ "fdaUpdated": "2026-12-02",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "9e68e7fd3a1be73c926101ef1bdac9e2",
+ "contentHash": "0b9002420acde2c3c0bf5ef4bd9a2315",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT04157985",
+   "kind": "results",
+   "date": "2026-12-03",
+   "level": 6,
+   "nct": "NCT04157985",
+   "drug": "Continue PD-1/PD-L1 Inhibitors treatment",
+   "title": "Results posted for a study of Continue PD-1/PD-L1 Inhibitors treatment for Advanced Solid Tumors",
+   "summary": "Dan Zandberg ran this final-stage test (phase 3) with 161 people. It was stopped early. The study team’s reason: “Poor accrual and funding issues”. The registry lists its end date as 7 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04157985) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04157985"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05853354",
+   "kind": "results",
+   "date": "2026-12-03",
+   "level": 6,
+   "nct": "NCT05853354",
+   "drug": "LY06006",
+   "title": "Results posted for a study of LY06006 for Postmenopausal Osteoporosis",
+   "summary": "Shandong Boan Biotechnology Co., Ltd ran this final-stage test (phase 3) with 530 people. The registry lists its end date as 22 Jul 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05853354) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05853354"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05979844",
+   "kind": "results",
+   "date": "2026-12-03",
+   "level": 6,
+   "nct": "NCT05979844",
+   "drug": "3",
+   "title": "Results posted for a study of 3 for PTSD",
+   "summary": "Dr. Leslie Morland ran this final-stage test (phase 3) with 16 people. The registry lists its end date as 14 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05979844) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05979844"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT05426733",
+   "kind": "stopped",
+   "date": "2026-12-03",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT05426733",
+   "drug": "Odevixibat",
+   "title": "A study of Odevixibat for Biliary Atresia was stopped early",
+   "summary": "Albireo, an Ipsen Company ran this final-stage test (phase 3) with 108 people. The study team’s reason: “Terminated due to BOLD study top-line results”. The registry lists its end date as 27 Oct 2026.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05426733"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT06450886",
+   "kind": "stopped",
+   "date": "2026-12-03",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT06450886",
+   "drug": "Ulviprubart",
+   "title": "A study of Ulviprubart for Inclusion Body Myositis (IBM) was stopped early",
+   "summary": "Abcuro, Inc. ran this combined mid-stage and final-stage test (phase 2/3) with 275 people. The study team’s reason: “Sponsor decision, unrelated to safety”. The registry lists its end date as 15 Jul 2026.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06450886"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT06830798",
+   "kind": "stopped",
+   "date": "2026-12-03",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT06830798",
+   "drug": "Ravulizumab",
+   "title": "A study of Ravulizumab for Delayed Graft Function was stopped early",
+   "summary": "Alexion Pharmaceuticals, Inc. ran this final-stage test (phase 3) with 279 people. The study team’s reason: “Alexion discontinued ALXN1210-DGF-321 following an IDMC recommendation after a planned interim futility analysis. The trial was unlikely to meet its primary endpoint. The decision was not safety-related, with no new concerns identified”. The registry lists its end date as 30 Oct 2026.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06830798"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT04109950",
@@ -91,24 +202,6 @@
   },
   {
    "live": true,
-   "id": "results:NCT05964413",
-   "kind": "results",
-   "date": "2026-12-01",
-   "level": 6,
-   "nct": "NCT05964413",
-   "drug": "vilobelimab",
-   "title": "Results posted for a study of vilobelimab for Pyoderma Gangrenosum",
-   "summary": "InflaRx GmbH ran this final-stage test (phase 3) with 55 people. It was stopped early. The study team’s reason: “Study stopped for futility”. The registry lists its end date as 11 Jul 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05964413) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05964413"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "results:NCT06890416",
    "kind": "results",
    "date": "2026-12-01",
@@ -165,99 +258,6 @@
   },
   {
    "live": true,
-   "id": "results:NCT04137107",
-   "kind": "results",
-   "date": "2026-11-27",
-   "level": 6,
-   "nct": "NCT04137107",
-   "drug": "Oxaliplatin",
-   "title": "Results posted for a study of Oxaliplatin for Stage II Colorectal Cancer AJCC v8",
-   "summary": "Alliance for Clinical Trials in Oncology ran this combined mid-stage and final-stage test (phase 2/3) with 220 people. It was stopped early. The study team’s reason: “The study was closed prematurely by the DSMB based on findings in phase II”. The registry lists its end date as 19 May 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04137107) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT04137107"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05654870",
-   "kind": "results",
-   "date": "2026-11-27",
-   "level": 6,
-   "nct": "NCT05654870",
-   "drug": "Valbenazine",
-   "title": "Results posted for a study of Valbenazine for Schizophrenia",
-   "summary": "Neurocrine Biosciences ran this final-stage test (phase 3) with 8 people. It was stopped early. The study team’s reason: “Study ATS3020 was closed due to business reasons. Neurocrine Biosciences continued to conduct study ATS3019 (NCT05110157)”. The registry lists its end date as 8 Nov 2023. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05654870) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05654870"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT06813911",
-   "kind": "stopped",
-   "date": "2026-11-27",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT06813911",
-   "drug": "Pelacarsen",
-   "title": "A study of Pelacarsen for Atherosclerotic Cardiovascular Disease (ASCVD) was stopped early",
-   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 246 people. The study team’s reason: “Study terminated by sponsor following the outcome of the Lp(a)HORIZON study (NCT04023552), which did not meet its primary endpoint”. The registry lists its end date as 25 Oct 2026.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06813911"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT06875973",
-   "kind": "stopped",
-   "date": "2026-11-27",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT06875973",
-   "drug": "Pelacarsen",
-   "title": "A study of Pelacarsen for Atherosclerotic Cardiovascular Disease was stopped early",
-   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 322 people. The study team’s reason: “Study terminated by sponsor following the outcome of the Lp(a)HORIZON study (NCT04023552), which did not meet its primary endpoint”. The registry lists its end date as 23 Oct 2026.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06875973"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT05595642",
-   "kind": "stopped",
-   "date": "2026-11-24",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT05595642",
-   "drug": "Astegolimab",
-   "title": "A study of Astegolimab for Chronic Obstructive Pulmonary Disease (COPD) was stopped early",
-   "summary": "Hoffmann-La Roche ran this final-stage test (phase 3) with 1,380 people. The study team’s reason: “The global population finished the study and was analyzed as planned. The Japan extension was terminated early due to reassessment of the program”. The registry lists its end date as 19 Aug 2026. The study team has also posted results on ClinicalTrials.gov.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05595642"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "approval:NDA220905",
    "kind": "approval",
    "date": "2026-11-23",
@@ -290,9 +290,9 @@
    "app": "NDA221144",
    "brand": "Infilbray",
    "generics": [
-    "venglustat"
+    "venglustat malate"
    ],
-   "title": "FDA approved Infilbray (venglustat)",
+   "title": "FDA approved Infilbray (venglustat malate)",
    "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
    "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
    "links": [
@@ -315,9 +315,9 @@
    "app": "NDA221251",
    "brand": "Livsayis",
    "generics": [
-    "cemdisiran"
+    "cemdisiran sodium"
    ],
-   "title": "FDA approved Livsayis (cemdisiran)",
+   "title": "FDA approved Livsayis (cemdisiran sodium)",
    "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
    "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
    "links": [
@@ -415,6 +415,10 @@
    "setid": "17b6ec50-69c8-4849-802d-cf0a6e425373",
    "title": "PIMJETMI (PIMICOTINIB) CAPSULE [EMD SERONO INC.]"
   },
+  "NDA219457": {
+   "setid": "cc38ab9f-efa0-478e-a024-b217c014e0c2",
+   "title": "MULTIBIC 2 MMOL/L POTASSIUM (POTASSIUM CHLORIDE, SODIUM CHLORIDE, SODIUM BICARBONATE, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE, DEXTROSE MONOHYDRATE) SOLUTION…"
+  },
   "NDA221291": {
    "setid": "f48aee87-69a8-45a6-afa5-0917807efb70",
    "title": "SUNHARBO (ASUNDEXIAN) TABLET, FILM COATED [BAYER HEALTHCARE PHARMACEUTICALS INC.]"
@@ -423,6 +427,14 @@
    "setid": "2cca7226-d8f9-4917-8d10-83e216acf393",
    "title": "HIBSAGO (BEPIROVIRSEN) INJECTION, SOLUTION [GLAXOSMITHKLINE LLC]"
   },
+  "NDA219455": {
+   "setid": "40d419d3-0953-43a8-96d5-bec042364ba5",
+   "title": "CIENBY (TRISODIUM CITRATE DIHYDRATE) SOLUTION [FRESENIUS MEDICAL CARE DE MEXICO, S.A. DE C.V.]"
+  },
+  "NDA219456": {
+   "setid": "495d3b14-daac-4d8f-b491-12d2f4172ff5",
+   "title": "CALREZDY (CALCIUM CHLORIDE) SOLUTION [FRESENIUS MEDICAL CARE DE MEXICO, S.A. DE C.V.]"
+  },
   "NDA220963": {
    "setid": "48d9faab-9c60-4abd-b4b9-97ffa778c944",
    "title": "EMCITATE (TIRATRICOL) TABLET, FOR SUSPENSION [RARE THYROID THERAPEUTICS INTERNATIONAL AB]"
@@ -430,6 +442,10 @@
   "NDA220415": {
    "setid": "1ae6df6e-6ca0-420f-bec9-effa7acdd085",
    "title": "JUVMO (TAVAPADON) TABLET JUVMO (TAVAPADON) KIT [ABBVIE INC.]"
+  },
+  "NDA221109": {
+   "setid": "c76f2f82-bc61-4bb6-9f7b-3ccbdd4ba2df",
+   "title": "LAMLIQUE (LAMOTRIGINE) SUSPENSION [AZURITY PHARMACEUTICALS, INC.]"
   },
   "NDA221198": {
    "setid": "f542e4b0-072a-42c6-80c9-5977054971e0",
@@ -450,10 +466,6 @@
   "NDA220359": {
    "setid": "c54223d3-f3c7-4186-afa0-429d84805826",
    "title": "ETCAMAH (CAMIZESTRANT) TABLET, FILM COATED [ASTRAZENECA PHARMACEUTICALS LP]"
-  },
-  "NDA220210": {
-   "setid": "af6ca330-46d3-4ed6-b2af-bd6db3133fd1",
-   "title": "ZANVASTRO (ZILGANERSEN) KIT [IONIS PHARMACEUTICALS INC.]"
   }
  }
 }
