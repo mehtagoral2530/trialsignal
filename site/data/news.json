@@ -1,14 +1,132 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T19:43:14.796Z",
- "dataTimestamp": "2026-12-03T10:00:05",
+ "generatedAt": "2026-12-04T19:17:27.465Z",
+ "dataTimestamp": "2026-12-04T10:00:05",
  "fdaUpdated": "2026-12-02",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "0b9002420acde2c3c0bf5ef4bd9a2315",
+ "contentHash": "7d7354c756d68e874bf5144c06ca8c9b",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT04114981",
+   "kind": "results",
+   "date": "2026-12-04",
+   "level": 6,
+   "nct": "NCT04114981",
+   "title": "Results posted for a study about Metastatic Malignant Neoplasm in the Brain",
+   "summary": "Alliance for Clinical Trials in Oncology ran this final-stage test (phase 3) with 242 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04114981) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04114981"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05587322",
+   "kind": "results",
+   "date": "2026-12-04",
+   "level": 6,
+   "nct": "NCT05587322",
+   "drug": "BLI5100",
+   "title": "Results posted for a study of BLI5100 for Non-erosive Reflux Disease",
+   "summary": "Braintree Laboratories ran this final-stage test (phase 3) with 788 people. The registry lists its end date as 23 Apr 2024. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05587322) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05587322"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05620823",
+   "kind": "results",
+   "date": "2026-12-04",
+   "level": 7,
+   "nct": "NCT05620823",
+   "drug": "Povorcitinib",
+   "title": "Results posted for a study of Povorcitinib for Hidradenitis Suppurativa (HS)",
+   "summary": "Incyte Corporation ran this final-stage test (phase 3) with 608 people. The registry lists its end date as 23 Dec 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05620823"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42493571/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42493571"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT05924594",
+   "kind": "stopped",
+   "date": "2026-12-04",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT05924594",
+   "drug": "CTx-1301 - Dexmethylphenidate 6.25mg",
+   "title": "A study of CTx-1301 - Dexmethylphenidate 6.25mg for ADHD is paused",
+   "summary": "Cingulate Therapeutics leads this final-stage test (phase 3). The study team’s reason: “Continuation of the study is not required for NDA submission via the 505(b)(2) pathway”. It may start again. The registry doesn’t say when it was paused. The date above is when its record was last updated.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05924594"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT06608472",
+   "kind": "stopped",
+   "date": "2026-12-04",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT06608472",
+   "drug": "N0877",
+   "title": "A study of N0877 for Essential Arterial Hypertension was cancelled before it began",
+   "summary": "Eurofarma Laboratorios S.A. planned this final-stage test (phase 3). The study team’s reason: “Strategic change in development priorities”. The registry doesn’t say when it was cancelled. The date above is when its record was last updated.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06608472"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT07517263",
+   "kind": "stopped",
+   "date": "2026-12-04",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT07517263",
+   "drug": "Pelacarsen",
+   "title": "A study of Pelacarsen for Cardiovascular Disease and Lipoprotein(a) was stopped early",
+   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 4,309 people. The study team’s reason: “Study terminated by sponsor following the outcome of the Lp(a)HORIZON study (NCT04023552), which did not meet its primary endpoint”. The registry lists its end date as 30 Oct 2026.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT07517263"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT04157985",
@@ -84,25 +202,6 @@
   },
   {
    "live": true,
-   "id": "stopped:NCT06450886",
-   "kind": "stopped",
-   "date": "2026-12-03",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT06450886",
-   "drug": "Ulviprubart",
-   "title": "A study of Ulviprubart for Inclusion Body Myositis (IBM) was stopped early",
-   "summary": "Abcuro, Inc. ran this combined mid-stage and final-stage test (phase 2/3) with 275 people. The study team’s reason: “Sponsor decision, unrelated to safety”. The registry lists its end date as 15 Jul 2026.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06450886"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "stopped:NCT06830798",
    "kind": "stopped",
    "date": "2026-12-03",
@@ -153,106 +252,6 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT05729373"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05999747",
-   "kind": "results",
-   "date": "2026-12-02",
-   "level": 6,
-   "nct": "NCT05999747",
-   "drug": "pudexacianinium chloride",
-   "title": "Results posted for a study of pudexacianinium chloride for Intraoperative Ureter Visualization",
-   "summary": "Astellas Pharma Global Development, Inc. ran this final-stage test (phase 3) with 95 people. The registry lists its end date as 13 Oct 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05999747) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05999747"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT04700124",
-   "kind": "results",
-   "date": "2026-12-01",
-   "level": 7,
-   "nct": "NCT04700124",
-   "drug": "Pembrolizumab",
-   "title": "Results posted for a study of Pembrolizumab for Bladder Cancer",
-   "summary": "Merck Sharp & Dohme LLC ran this final-stage test (phase 3) with 808 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT04700124"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42485627/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42485627"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT06890416",
-   "kind": "results",
-   "date": "2026-12-01",
-   "level": 6,
-   "nct": "NCT06890416",
-   "drug": "RESPIRATORY SYNCYTIAL VIRUS PREFUSION F SUBUNIT VACCINE",
-   "title": "Results posted for a study of RESPIRATORY SYNCYTIAL VIRUS PREFUSION F SUBUNIT VACCINE for Respiratory Syncytial Virus (RSV)",
-   "summary": "Pfizer ran this final-stage test (phase 3) with 526 people. The registry lists its end date as 30 Sep 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT06890416) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06890416"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT05378763",
-   "kind": "stopped",
-   "date": "2026-12-01",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT05378763",
-   "drug": "Poziotinib",
-   "title": "A study of Poziotinib for NSCLC is paused",
-   "summary": "Spectrum Pharmaceuticals, Inc leads this final-stage test (phase 3). The study team’s reason: “The study has not enrolled any patients. The study design is under discussion and will likely be redesigned in consultation with the FDA”. It may start again. The registry doesn’t say when it was paused. The date above is when its record was last updated.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05378763"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT07318350",
-   "kind": "stopped",
-   "date": "2026-12-01",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT07318350",
-   "drug": "N0783",
-   "title": "A study of N0783 for Moderate Asthma was cancelled before it began",
-   "summary": "Eurofarma Laboratorios S.A. planned this final-stage test (phase 3). The study team’s reason: “Strategic change in development priorities”. The registry doesn’t say when it was cancelled. The date above is when its record was last updated.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT07318350"
     ]
    ]
   },
@@ -462,10 +461,6 @@
   "NDA218592": {
    "setid": "dc78b128-3768-4448-b019-61574db05714",
    "title": "PIXCLARA (FLORETYROSINE F18) SOLUTION [TELIX PHARMACEUTICALS (US) INC.]"
-  },
-  "NDA220359": {
-   "setid": "c54223d3-f3c7-4186-afa0-429d84805826",
-   "title": "ETCAMAH (CAMIZESTRANT) TABLET, FILM COATED [ASTRAZENECA PHARMACEUTICALS LP]"
   }
  }
 }
