@@ -1,14 +1,32 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T11:47:04.406Z",
- "dataTimestamp": "2026-12-04T10:00:05",
- "fdaUpdated": "2026-12-04",
+ "generatedAt": "2026-12-08T02:20:03.738Z",
+ "dataTimestamp": "2026-12-07T10:00:05",
+ "fdaUpdated": "2026-12-07",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "44e384833954516655205eba4a5fab37",
+ "contentHash": "419796786564d68a1baf5917e46fbe59",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT07648628",
+   "kind": "results",
+   "date": "2026-12-07",
+   "level": 6,
+   "nct": "NCT07648628",
+   "drug": "Ferric Carboxymaltose",
+   "title": "Results posted for a study of Ferric Carboxymaltose for Anemia",
+   "summary": "ESI-PGIMSR, Basaidarapur ran this combined mid-stage and final-stage test (phase 2/3) with 200 people. The registry lists its end date as 16 Aug 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT07648628) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT07648628"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT04114981",
@@ -17,7 +35,7 @@
    "level": 6,
    "nct": "NCT04114981",
    "title": "Results posted for a study about Metastatic Malignant Neoplasm in the Brain",
-   "summary": "Alliance for Clinical Trials in Oncology ran this final-stage test (phase 3) with 242 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04114981) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Alliance for Clinical Trials in Oncology ran this final-stage test (phase 3) with 242 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT04114981) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -35,7 +53,7 @@
    "nct": "NCT05587322",
    "drug": "BLI5100",
    "title": "Results posted for a study of BLI5100 for Non-erosive Reflux Disease",
-   "summary": "Braintree Laboratories ran this final-stage test (phase 3) with 788 people. The registry lists its end date as 23 Apr 2024. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05587322) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Braintree Laboratories ran this final-stage test (phase 3) with 788 people. The registry lists its end date as 23 Apr 2024. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05587322) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -53,8 +71,8 @@
    "nct": "NCT05620823",
    "drug": "Povorcitinib",
    "title": "Results posted for a study of Povorcitinib for Hidradenitis Suppurativa (HS)",
-   "summary": "Incyte Corporation ran this final-stage test (phase 3) with 608 people. The registry lists its end date as 23 Dec 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "summary": "Incyte Corporation ran this final-stage test (phase 3) with 608 people. The registry lists its end date as 23 Dec 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed",
    "links": [
     [
      "Official study record",
@@ -63,10 +81,6 @@
     [
      "Journal article on PubMed",
      "https://pubmed.ncbi.nlm.nih.gov/42493571/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42493571"
     ]
    ]
   },
@@ -136,7 +150,7 @@
    "nct": "NCT04157985",
    "drug": "Continue PD-1/PD-L1 Inhibitors treatment",
    "title": "Results posted for a study of Continue PD-1/PD-L1 Inhibitors treatment for Advanced Solid Tumors",
-   "summary": "Dan Zandberg ran this final-stage test (phase 3) with 161 people. It was stopped early. The study team’s reason: “Poor accrual and funding issues”. The registry lists its end date as 7 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04157985) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Dan Zandberg ran this final-stage test (phase 3) with 161 people. It was stopped early. The study team’s reason: “Poor accrual and funding issues”. The registry lists its end date as 7 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT04157985) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -154,7 +168,7 @@
    "nct": "NCT05853354",
    "drug": "LY06006",
    "title": "Results posted for a study of LY06006 for Postmenopausal Osteoporosis",
-   "summary": "Shandong Boan Biotechnology Co., Ltd ran this final-stage test (phase 3) with 530 people. The registry lists its end date as 22 Jul 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05853354) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Shandong Boan Biotechnology Co., Ltd ran this final-stage test (phase 3) with 530 people. The registry lists its end date as 22 Jul 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05853354) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -172,7 +186,7 @@
    "nct": "NCT05979844",
    "drug": "3",
    "title": "Results posted for a study of 3 for PTSD",
-   "summary": "Dr. Leslie Morland ran this final-stage test (phase 3) with 16 people. The registry lists its end date as 14 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05979844) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Dr. Leslie Morland ran this final-stage test (phase 3) with 16 people. The registry lists its end date as 14 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05979844) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -183,20 +197,20 @@
   },
   {
    "live": true,
-   "id": "stopped:NCT05426733",
+   "id": "stopped:NCT06450886",
    "kind": "stopped",
    "date": "2026-12-03",
    "datePrefix": "Registry record updated ",
    "level": 0,
-   "nct": "NCT05426733",
-   "drug": "Odevixibat",
-   "title": "A study of Odevixibat for Biliary Atresia was stopped early",
-   "summary": "Albireo, an Ipsen Company ran this final-stage test (phase 3) with 108 people. The study team’s reason: “Terminated due to BOLD study top-line results”. The registry lists its end date as 27 Oct 2026.",
+   "nct": "NCT06450886",
+   "drug": "Ulviprubart",
+   "title": "A study of Ulviprubart for Inclusion Body Myositis (IBM) was stopped early",
+   "summary": "Abcuro, Inc. ran this combined mid-stage and final-stage test (phase 2/3) with 275 people. The study team’s reason: “Sponsor decision, unrelated to safety”. The registry lists its end date as 15 Jul 2026.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
      "Official study record",
-     "https://clinicaltrials.gov/study/NCT05426733"
+     "https://clinicaltrials.gov/study/NCT06450886"
     ]
    ]
   },
@@ -216,24 +230,6 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT06830798"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT04109950",
-   "kind": "results",
-   "date": "2026-12-02",
-   "level": 6,
-   "nct": "NCT04109950",
-   "drug": "SEP-363856",
-   "title": "Results posted for a study of SEP-363856 for Schizophrenia",
-   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 463 people. It was stopped early. The study team’s reason: “Study terminated early, main goals achieved”. The registry lists its end date as 9 Nov 2023. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT04109950) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT04109950"
     ]
    ]
   },
@@ -293,11 +289,15 @@
    ],
    "title": "FDA approved Infilbray (venglustat malate)",
    "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
-   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
+   "sourcesLabel": "Confirmed by Drugs@FDA + RxNorm + DailyMed",
    "links": [
     [
      "FDA drug record",
      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221144"
+    ],
+    [
+     "RxNorm entry",
+     "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2756688"
     ],
     [
      "DailyMed label",
@@ -318,11 +318,15 @@
    ],
    "title": "FDA approved Livsayis (cemdisiran sodium)",
    "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
-   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
+   "sourcesLabel": "Confirmed by Drugs@FDA + RxNorm + DailyMed",
    "links": [
     [
      "FDA drug record",
      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221251"
+    ],
+    [
+     "RxNorm entry",
+     "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2756673"
     ],
     [
      "DailyMed label",
@@ -343,11 +347,15 @@
    ],
    "title": "FDA approved Nelkarmi (neladalkib)",
    "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
-   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
+   "sourcesLabel": "Confirmed by Drugs@FDA + RxNorm + DailyMed",
    "links": [
     [
      "FDA drug record",
      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220936"
+    ],
+    [
+     "RxNorm entry",
+     "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2756707"
     ],
     [
      "DailyMed label",
