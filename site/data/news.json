@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T13:28:19.256Z",
+ "generatedAt": "2026-12-09T00:51:21.629Z",
  "dataTimestamp": "2026-12-08T10:00:05",
- "fdaUpdated": "2026-12-07",
+ "fdaUpdated": "2026-12-08",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "f1b8534563810e75efc58768a1c52c97",
+ "contentHash": "7a379d5731e3d09d23bfc6b0be7c7c61",
  "items": [
   {
    "live": true,
@@ -18,7 +18,7 @@
    "nct": "NCT05222906",
    "drug": "Venglustat",
    "title": "Results posted for a study of Venglustat for Gaucher's Disease Type III",
-   "summary": "Sanofi ran this final-stage test (phase 3) with 43 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05222906) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Sanofi ran this final-stage test (phase 3) with 43 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05222906) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -36,8 +36,8 @@
    "nct": "NCT05662241",
    "drug": "Obexelimab",
    "title": "Results posted for a study of Obexelimab for IgG4 Related Disease",
-   "summary": "Zenas BioPharma (USA), LLC ran this final-stage test (phase 3) with 194 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed",
+   "summary": "Zenas BioPharma (USA), LLC ran this final-stage test (phase 3) with 194 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
    "links": [
     [
      "Official study record",
@@ -46,6 +46,10 @@
     [
      "Journal article on PubMed",
      "https://pubmed.ncbi.nlm.nih.gov/42233621/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42233621"
     ]
    ]
   },
@@ -84,7 +88,7 @@
    "nct": "NCT07648628",
    "drug": "Ferric Carboxymaltose",
    "title": "Results posted for a study of Ferric Carboxymaltose for Anemia",
-   "summary": "ESI-PGIMSR, Basaidarapur ran this combined mid-stage and final-stage test (phase 2/3) with 200 people. The registry lists its end date as 16 Aug 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT07648628) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "ESI-PGIMSR, Basaidarapur ran this combined mid-stage and final-stage test (phase 2/3) with 200 people. The registry lists its end date as 16 Aug 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT07648628) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -119,7 +123,7 @@
    "nct": "NCT05587322",
    "drug": "BLI5100",
    "title": "Results posted for a study of BLI5100 for Non-erosive Reflux Disease",
-   "summary": "Braintree Laboratories ran this final-stage test (phase 3) with 788 people. The registry lists its end date as 23 Apr 2024. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05587322) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Braintree Laboratories ran this final-stage test (phase 3) with 788 people. The registry lists its end date as 23 Apr 2024. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05587322) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -204,6 +208,31 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT07517263"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "approval:NDA219758",
+   "kind": "approval",
+   "date": "2026-12-03",
+   "level": 4,
+   "app": "NDA219758",
+   "brand": "Velexbru",
+   "generics": [
+    "tirabrutinib"
+   ],
+   "title": "FDA approved Velexbru (tirabrutinib)",
+   "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
+   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
+   "links": [
+    [
+     "FDA drug record",
+     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758"
+    ],
+    [
+     "DailyMed label",
+     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=619b658a-c202-48d7-9b4c-0c0891e52cca"
     ]
    ]
   },
@@ -374,34 +403,13 @@
      "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbfdd79a-13c5-42f4-b8a2-4586f5b32c7b"
     ]
    ]
-  },
-  {
-   "live": true,
-   "id": "approval:NDA220996",
-   "kind": "approval",
-   "date": "2026-11-17",
-   "level": 4,
-   "app": "NDA220996",
-   "brand": "Lembaz",
-   "generics": [
-    "adrabetadex"
-   ],
-   "title": "FDA approved Lembaz (adrabetadex)",
-   "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
-   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
-   "links": [
-    [
-     "FDA drug record",
-     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220996"
-    ],
-    [
-     "DailyMed label",
-     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff86030c-1e66-41b7-8b1f-d1397e94d81c"
-    ]
-   ]
   }
  ],
  "dailymed": {
+  "NDA219758": {
+   "setid": "619b658a-c202-48d7-9b4c-0c0891e52cca",
+   "title": "VELEXBRU (TIRABRUTINIB) TABLET, FILM COATED [DECIPHERA PHARMACEUTICALS, LLC]"
+  },
   "NDA220905": {
    "setid": "50260739-5e9d-4a53-b245-6ca348d49fbf",
    "title": "WELGEMDA (RIBITOL) FOR SOLUTION [BRIDGEBIO PHARMA, INC.]"
