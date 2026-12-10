@@ -1,5 +1,5 @@
 {
- "seq": 188,
+ "seq": 197,
  "entries": [
   {
    "seq": 1,
@@ -3580,6 +3580,177 @@
     "pcd": "2030-12-01",
     "cd": "2031-12-01",
     "enroll": 32,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 189,
+   "nct": "NCT05642195",
+   "hash": "2869486a45014810cb33cc1ec23c8abd",
+   "prev": "f5b55c5cc9c6a896d1b8439025d1c7a6",
+   "lup": "2026-12-10",
+   "at": "2026-12-10T19:54:46.979Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "SUSPENDED",
+    "start": "2026-12-15",
+    "pcd": "2033-12-30",
+    "cd": "2035-12-30",
+    "enroll": 30,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 190,
+   "nct": "NCT05713799",
+   "hash": "dd6637a97735106bccb431adf635e753",
+   "prev": "428a012932a31f24c16ebfcaa2431538",
+   "lup": "2026-12-10",
+   "at": "2026-12-10T19:54:46.979Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-15",
+    "pcd": "2030-03-01",
+    "cd": "2030-03-01",
+    "enroll": 60,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 191,
+   "nct": "NCT06303193",
+   "hash": "6bb9442358aa5fb0151ed269259ec69f",
+   "prev": "9dcc6301969d97a4641464d6b4de7ecc",
+   "lup": "2026-12-10",
+   "at": "2026-12-10T19:54:46.979Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "RECRUITING",
+    "start": "2026-12-15",
+    "pcd": "2030-01-01",
+    "cd": "2035-01-01",
+    "enroll": 160,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 192,
+   "nct": "NCT06312176",
+   "hash": "adcc7fc269c35ea0589f391eeac73ecc",
+   "prev": "afa96aac75f7789143c4cd26520aefe3",
+   "lup": "2026-12-10",
+   "at": "2026-12-10T19:54:46.979Z",
+   "fields": [
+    "status"
+   ],
+   "state": {
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-04-14",
+    "pcd": "2027-07-11",
+    "cd": "2032-06-11",
+    "enroll": 1320,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 193,
+   "nct": "NCT07524530",
+   "hash": "021550e1c733099f6f20081afc10e325",
+   "prev": "54f8df2588c9444e73ac3ae0b2db32e7",
+   "lup": "2026-12-10",
+   "at": "2026-12-10T19:54:46.979Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-15",
+    "pcd": "2033-06-01",
+    "cd": "2036-06-01",
+    "enroll": 102,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 194,
+   "nct": "NCT07721467",
+   "hash": "ec05dc817ee6023e4777c6f7191dff56",
+   "prev": "e354d4bffd8cf9ca9ad6117c1704f3af",
+   "lup": "2026-12-10",
+   "at": "2026-12-10T19:54:46.979Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "RECRUITING",
+    "start": "2026-12-15",
+    "pcd": "2030-12-31",
+    "cd": "2030-12-31",
+    "enroll": 200,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 195,
+   "nct": "NCT07756840",
+   "hash": "2d2e9fa8c79afe64e51241941d588d79",
+   "prev": "5a7936b513a30b5f8fc6b5633ff90dd0",
+   "lup": "2026-12-10",
+   "at": "2026-12-10T19:54:46.979Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-15",
+    "pcd": "2029-07-01",
+    "cd": "2030-07-01",
+    "enroll": 50,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 196,
+   "nct": "NCT07796373",
+   "hash": "9130da622fb309dfa081612efb849629",
+   "prev": "f6d084c8ffcef775c18948dcf9200dda",
+   "lup": "2026-12-10",
+   "at": "2026-12-10T19:54:46.979Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-15",
+    "pcd": "2030-12-01",
+    "cd": "2031-12-01",
+    "enroll": 32,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 197,
+   "nct": "NCT07882173",
+   "hash": "2a32935512f87006ffc28deff615d149",
+   "prev": "3d7d4eed8a06253fe5f806fe8377b47d",
+   "lup": "2026-12-10",
+   "at": "2026-12-10T19:54:46.979Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-15",
+    "pcd": "2030-11-01",
+    "cd": "2033-11-01",
+    "enroll": 24,
     "enrollType": "ESTIMATED"
    }
   }

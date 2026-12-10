@@ -1,14 +1,113 @@
 {
  "version": 1,
- "generatedAt": "2026-12-10T04:18:48.588Z",
- "dataTimestamp": "2026-12-09T10:00:05",
+ "generatedAt": "2026-12-10T19:54:54.996Z",
+ "dataTimestamp": "2026-12-10T10:00:05",
  "fdaUpdated": "2026-12-08",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "ab668f7893da3b95c815a0607f7940f4",
+ "contentHash": "52a2763bae9d26adb378e993e9baaf9f",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT04578756",
+   "kind": "results",
+   "date": "2026-12-10",
+   "level": 6,
+   "nct": "NCT04578756",
+   "drug": "Cariprazine Flexible Dose",
+   "title": "Results posted for a study of Cariprazine Flexible Dose for Schizophrenia",
+   "summary": "AbbVie ran this final-stage test (phase 3) with 308 people. The registry lists its end date as 6 Oct 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04578756) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04578756"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT04760275",
+   "kind": "results",
+   "date": "2026-12-10",
+   "level": 6,
+   "nct": "NCT04760275",
+   "drug": "Fluoxetine",
+   "title": "Results posted for a study of Fluoxetine for Anxiety Disorders",
+   "summary": "Children's Hospital Los Angeles ran this final-stage test (phase 3) with 316 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04760275) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04760275"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05767034",
+   "kind": "results",
+   "date": "2026-12-10",
+   "level": 7,
+   "nct": "NCT05767034",
+   "drug": "Secukinumab 300 mg",
+   "title": "Results posted for a study of Secukinumab 300 mg for Polymyalgia Rheumatica",
+   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 381 people. The registry lists its end date as 16 Feb 2026. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05767034"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42234540/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42234540"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT06144840",
+   "kind": "results",
+   "date": "2026-12-10",
+   "level": 6,
+   "nct": "NCT06144840",
+   "drug": "Dersimelagon",
+   "title": "Results posted for a study of Dersimelagon for Erythropoietic Protoporphyria (EPP)",
+   "summary": "Tanabe Pharma America, Inc. ran this final-stage test (phase 3) with 165 people. The registry lists its end date as 19 May 2026. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT06144840) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06144840"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT07797283",
+   "kind": "stopped",
+   "date": "2026-12-10",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT07797283",
+   "drug": "INCB123667",
+   "title": "A study of INCB123667 for Ovarian Cancer was cancelled before it began",
+   "summary": "Incyte Corporation planned this final-stage test (phase 3). The study team’s reason: “Business decision; no safety concerns”. The registry doesn’t say when it was cancelled. The date above is when its record was last updated.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT07797283"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT02566395",
@@ -118,94 +217,6 @@
   },
   {
    "live": true,
-   "id": "results:NCT05222906",
-   "kind": "results",
-   "date": "2026-12-08",
-   "level": 6,
-   "nct": "NCT05222906",
-   "drug": "Venglustat",
-   "title": "Results posted for a study of Venglustat for Gaucher's Disease Type III",
-   "summary": "Sanofi ran this final-stage test (phase 3) with 43 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05222906) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05222906"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05662241",
-   "kind": "results",
-   "date": "2026-12-08",
-   "level": 7,
-   "nct": "NCT05662241",
-   "drug": "Obexelimab",
-   "title": "Results posted for a study of Obexelimab for IgG4 Related Disease",
-   "summary": "Zenas BioPharma (USA), LLC ran this final-stage test (phase 3) with 194 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05662241"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42233621/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42233621"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT06588296",
-   "kind": "results",
-   "date": "2026-12-08",
-   "level": 7,
-   "nct": "NCT06588296",
-   "drug": "Ixekizumab",
-   "title": "Results posted for a study of Ixekizumab for Psoriatic Arthritis",
-   "summary": "Eli Lilly and Company ran this final-stage test (phase 3) with 279 people. The registry lists its end date as 23 Apr 2026. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06588296"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/43012507/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/43012507"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT07648628",
-   "kind": "results",
-   "date": "2026-12-07",
-   "level": 6,
-   "nct": "NCT07648628",
-   "drug": "Ferric Carboxymaltose",
-   "title": "Results posted for a study of Ferric Carboxymaltose for Anemia",
-   "summary": "ESI-PGIMSR, Basaidarapur ran this combined mid-stage and final-stage test (phase 2/3) with 200 people. The registry lists its end date as 16 Aug 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT07648628) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT07648628"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "stopped:NCT05924594",
    "kind": "stopped",
    "date": "2026-12-04",
@@ -283,25 +294,6 @@
     [
      "DailyMed label",
      "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=619b658a-c202-48d7-9b4c-0c0891e52cca"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT06450886",
-   "kind": "stopped",
-   "date": "2026-12-03",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT06450886",
-   "drug": "Ulviprubart",
-   "title": "A study of Ulviprubart for Inclusion Body Myositis (IBM) was stopped early",
-   "summary": "Abcuro, Inc. ran this combined mid-stage and final-stage test (phase 2/3) with 275 people. The study team’s reason: “Sponsor decision, unrelated to safety”. The registry lists its end date as 15 Jul 2026.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06450886"
     ]
    ]
   },
