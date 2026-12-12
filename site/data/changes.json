@@ -1,5 +1,5 @@
 {
- "seq": 197,
+ "seq": 203,
  "entries": [
   {
    "seq": 1,
@@ -3748,6 +3748,120 @@
    "state": {
     "status": "NOT_YET_RECRUITING",
     "start": "2026-12-15",
+    "pcd": "2030-11-01",
+    "cd": "2033-11-01",
+    "enroll": 24,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 198,
+   "nct": "NCT05713799",
+   "hash": "3d95966bc5e27530b72e599d5d78af97",
+   "prev": "dd6637a97735106bccb431adf635e753",
+   "lup": "2026-12-11",
+   "at": "2026-12-12T04:21:12.417Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-16",
+    "pcd": "2030-03-01",
+    "cd": "2030-03-01",
+    "enroll": 60,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 199,
+   "nct": "NCT06303193",
+   "hash": "cfec78803ab21a1a2e3d06a37974d8e0",
+   "prev": "6bb9442358aa5fb0151ed269259ec69f",
+   "lup": "2026-12-11",
+   "at": "2026-12-12T04:21:12.417Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "RECRUITING",
+    "start": "2026-12-16",
+    "pcd": "2030-01-01",
+    "cd": "2035-01-01",
+    "enroll": 160,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 200,
+   "nct": "NCT07524530",
+   "hash": "7b4d73830cf03a02d852fdd5e6ef8ac8",
+   "prev": "021550e1c733099f6f20081afc10e325",
+   "lup": "2026-12-11",
+   "at": "2026-12-12T04:21:12.417Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-16",
+    "pcd": "2033-06-01",
+    "cd": "2036-06-01",
+    "enroll": 102,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 201,
+   "nct": "NCT07721467",
+   "hash": "f570cd7982479d77d23e2d1df5284bfe",
+   "prev": "ec05dc817ee6023e4777c6f7191dff56",
+   "lup": "2026-12-11",
+   "at": "2026-12-12T04:21:12.417Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "RECRUITING",
+    "start": "2026-12-16",
+    "pcd": "2030-12-31",
+    "cd": "2030-12-31",
+    "enroll": 200,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 202,
+   "nct": "NCT07756840",
+   "hash": "6b8b9d14f2a3fd6ed2fd47c7c4cdc298",
+   "prev": "2d2e9fa8c79afe64e51241941d588d79",
+   "lup": "2026-12-11",
+   "at": "2026-12-12T04:21:12.417Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-16",
+    "pcd": "2029-07-01",
+    "cd": "2030-07-01",
+    "enroll": 50,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 203,
+   "nct": "NCT07882173",
+   "hash": "0ce18c6b389e76dba5054b94aa521c3b",
+   "prev": "2a32935512f87006ffc28deff615d149",
+   "lup": "2026-12-11",
+   "at": "2026-12-12T04:21:12.417Z",
+   "fields": [
+    "start"
+   ],
+   "state": {
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12-16",
     "pcd": "2030-11-01",
     "cd": "2033-11-01",
     "enroll": 24,

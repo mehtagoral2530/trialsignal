@@ -1,14 +1,91 @@
 {
  "version": 1,
- "generatedAt": "2026-12-10T19:54:54.996Z",
- "dataTimestamp": "2026-12-10T10:00:05",
- "fdaUpdated": "2026-12-08",
+ "generatedAt": "2026-12-12T04:21:20.054Z",
+ "dataTimestamp": "2026-12-11T10:00:07",
+ "fdaUpdated": "2026-12-11",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "52a2763bae9d26adb378e993e9baaf9f",
+ "contentHash": "6bb1a416d301bc756a5aec20399f4965",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT00811785",
+   "kind": "results",
+   "date": "2026-12-11",
+   "level": 6,
+   "nct": "NCT00811785",
+   "drug": "Copper Histidine",
+   "title": "Results posted for a study of Copper Histidine for Menkes Disease",
+   "summary": "Sentynl Therapeutics, Inc. ran this final-stage test (phase 3) with 113 people. The registry lists its end date as 28 Aug 2020. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT00811785) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT00811785"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05450692",
+   "kind": "results",
+   "date": "2026-12-11",
+   "level": 6,
+   "nct": "NCT05450692",
+   "drug": "Ceralasertib",
+   "title": "Results posted for a study of Ceralasertib for Advanced or Metastatic Non-Small Cell Lung Cancer",
+   "summary": "AstraZeneca ran this final-stage test (phase 3) with 594 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05450692) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05450692"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT06584916",
+   "kind": "results",
+   "date": "2026-12-11",
+   "level": 7,
+   "nct": "NCT06584916",
+   "drug": "Orforglipron",
+   "title": "Results posted for a study of Orforglipron for Obesity",
+   "summary": "Eli Lilly and Company ran this final-stage test (phase 3) with 376 people. The registry lists its end date as 21 Nov 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06584916"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42120723/"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT05696717",
+   "kind": "stopped",
+   "date": "2026-12-11",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT05696717",
+   "drug": "Ampreloxetine",
+   "title": "A study of Ampreloxetine for Symptomatic Neurogenic Orthostatic Hypotension was stopped early",
+   "summary": "Theravance Biopharma ran this final-stage test (phase 3) with 131 people. The study team’s reason: “The study was fully enrolled, but the LTE Period of the study was terminated early based on the primary results of the randomized withdrawal Period of the study which completed previously”. The registry lists its end date as 6 Aug 2026. The study team has also posted results on ClinicalTrials.gov.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05696717"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT04578756",
@@ -18,7 +95,7 @@
    "nct": "NCT04578756",
    "drug": "Cariprazine Flexible Dose",
    "title": "Results posted for a study of Cariprazine Flexible Dose for Schizophrenia",
-   "summary": "AbbVie ran this final-stage test (phase 3) with 308 people. The registry lists its end date as 6 Oct 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04578756) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "AbbVie ran this final-stage test (phase 3) with 308 people. The registry lists its end date as 6 Oct 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT04578756) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -36,7 +113,7 @@
    "nct": "NCT04760275",
    "drug": "Fluoxetine",
    "title": "Results posted for a study of Fluoxetine for Anxiety Disorders",
-   "summary": "Children's Hospital Los Angeles ran this final-stage test (phase 3) with 316 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04760275) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Children's Hospital Los Angeles ran this final-stage test (phase 3) with 316 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT04760275) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -54,8 +131,8 @@
    "nct": "NCT05767034",
    "drug": "Secukinumab 300 mg",
    "title": "Results posted for a study of Secukinumab 300 mg for Polymyalgia Rheumatica",
-   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 381 people. The registry lists its end date as 16 Feb 2026. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 381 people. The registry lists its end date as 16 Feb 2026. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed",
    "links": [
     [
      "Official study record",
@@ -64,10 +141,6 @@
     [
      "Journal article on PubMed",
      "https://pubmed.ncbi.nlm.nih.gov/42234540/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42234540"
     ]
    ]
   },
@@ -80,7 +153,7 @@
    "nct": "NCT06144840",
    "drug": "Dersimelagon",
    "title": "Results posted for a study of Dersimelagon for Erythropoietic Protoporphyria (EPP)",
-   "summary": "Tanabe Pharma America, Inc. ran this final-stage test (phase 3) with 165 people. The registry lists its end date as 19 May 2026. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT06144840) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Tanabe Pharma America, Inc. ran this final-stage test (phase 3) with 165 people. The registry lists its end date as 19 May 2026. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT06144840) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -110,24 +183,6 @@
   },
   {
    "live": true,
-   "id": "results:NCT02566395",
-   "kind": "results",
-   "date": "2026-12-09",
-   "level": 6,
-   "nct": "NCT02566395",
-   "drug": "Cyclophosphamide",
-   "title": "Results posted for a study of Cyclophosphamide for Acute Lymphoblastic Leukemia",
-   "summary": "Northwell Health ran this final-stage test (phase 3) with 16 people. The registry lists its end date as 14 Feb 2022. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT02566395) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT02566395"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "results:NCT05741476",
    "kind": "results",
    "date": "2026-12-09",
@@ -135,64 +190,12 @@
    "nct": "NCT05741476",
    "drug": "DBV712",
    "title": "Results posted for a study of DBV712 for Allergy, Peanut",
-   "summary": "DBV Technologies ran this final-stage test (phase 3) with 654 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05741476) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "DBV Technologies ran this final-stage test (phase 3) with 654 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05741476) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT05741476"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05917509",
-   "kind": "results",
-   "date": "2026-12-09",
-   "level": 7,
-   "nct": "NCT05917509",
-   "drug": "DTG/3TC",
-   "title": "Results posted for a study of DTG/3TC for HIV Infections",
-   "summary": "ViiV Healthcare ran this final-stage test (phase 3) with 171 people. The registry lists its end date as 20 Apr 2026. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05917509"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42812355/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42812355"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05931367",
-   "kind": "results",
-   "date": "2026-12-09",
-   "level": 7,
-   "nct": "NCT05931367",
-   "drug": "Retatrutide",
-   "title": "Results posted for a study of Retatrutide for Obesity",
-   "summary": "Eli Lilly and Company ran this final-stage test (phase 3) with 445 people. The registry lists its end date as 14 Nov 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05931367"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/43001755/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/43001755"
     ]
    ]
   },
@@ -250,25 +253,6 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT06608472"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT07517263",
-   "kind": "stopped",
-   "date": "2026-12-04",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT07517263",
-   "drug": "Pelacarsen",
-   "title": "A study of Pelacarsen for Cardiovascular Disease and Lipoprotein(a) was stopped early",
-   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 4,309 people. The study team’s reason: “Study terminated by sponsor following the outcome of the Lp(a)HORIZON study (NCT04023552), which did not meet its primary endpoint”. The registry lists its end date as 30 Oct 2026.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT07517263"
     ]
    ]
   },
@@ -491,13 +475,9 @@
    "setid": "6e02229e-262c-4e25-9240-9e9de4eb7c1d",
    "title": "ONSWIK KWIKPEN (INSULIN EFSITORA ALFA-GOBE) INJECTION, SOLUTION [ELI LILLY AND COMPANY]"
   },
-  "BLA761463": {
-   "setid": "b1cd8ab8-8a10-48ed-9806-75a44f22b963",
-   "title": "ISEMBYLD (APITEGROMAB-MSTN) INJECTION [SCHOLAR ROCK, INC.]"
-  },
-  "NDA218592": {
-   "setid": "dc78b128-3768-4448-b019-61574db05714",
-   "title": "PIXCLARA (FLORETYROSINE F18) SOLUTION [TELIX PHARMACEUTICALS (US) INC.]"
+  "NDA220425": {
+   "setid": "c68ab3d3-c6ef-4a73-8021-d80aa1be22a9",
+   "title": "LYRFIGTU (LIRAFUGRATINIB) CAPSULE LYRFIGTU (LIRAFUGRATINIB) KIT [ELEVAR THERAPEUTICS, INC.]"
   }
  }
 }
