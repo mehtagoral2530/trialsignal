@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-12-14T15:51:19.871Z",
+ "generatedAt": "2026-12-15T12:50:19.163Z",
  "dataTimestamp": "2026-12-14T10:00:04",
- "fdaUpdated": "2026-12-11",
+ "fdaUpdated": "2026-12-14",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "af8f5f0d3b5b67bb5ae8098a20e41e17",
+ "contentHash": "befd78fc7f527a7df12c4d9a42d10bf2",
  "items": [
   {
    "live": true,
@@ -18,7 +18,7 @@
    "nct": "NCT03393520",
    "drug": "AVP-786",
    "title": "Results posted for a study of AVP-786 for Agitation in Patients With Dementia of the Alzheimer's Type",
-   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 601 people. The registry lists its end date as 14 Dec 2023. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT03393520) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 601 people. The registry lists its end date as 14 Dec 2023. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT03393520) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -32,20 +32,16 @@
    "id": "results:NCT04686136",
    "kind": "results",
    "date": "2026-12-14",
-   "level": 7,
+   "level": 6,
    "nct": "NCT04686136",
    "drug": "Atogepant 60 mg",
    "title": "Results posted for a study of Atogepant 60 mg for Episodic Migraine",
-   "summary": "AbbVie ran this final-stage test (phase 3) with 596 people. The registry lists its end date as 20 Oct 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + Europe PMC",
+   "summary": "AbbVie ran this final-stage test (phase 3) with 596 people. The registry lists its end date as 20 Oct 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT04686136) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT04686136"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/43100057"
     ]
    ]
   },
@@ -58,7 +54,7 @@
    "nct": "NCT04877691",
    "drug": "Medi-546",
    "title": "Results posted for a study of Medi-546 for Systemic Lupus Erythematosus",
-   "summary": "AstraZeneca ran this final-stage test (phase 3) with 367 people. The registry lists its end date as 3 Nov 2026. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04877691) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "AstraZeneca ran this final-stage test (phase 3) with 367 people. The registry lists its end date as 3 Nov 2026. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT04877691) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -76,7 +72,7 @@
    "nct": "NCT05130866",
    "drug": "REC-2282",
    "title": "Results posted for a study of REC-2282 for Neurofibromatosis Type 2",
-   "summary": "Recursion Pharmaceuticals Inc. ran this combined mid-stage and final-stage test (phase 2/3) with 25 people. It was stopped early. The study team’s reason: “Study was terminated due to sponsor decision. This decision was not related to safety concerns with REC-2282”. The registry lists its end date as 18 Aug 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05130866) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Recursion Pharmaceuticals Inc. ran this combined mid-stage and final-stage test (phase 2/3) with 25 people. It was stopped early. The study team’s reason: “Study was terminated due to sponsor decision. This decision was not related to safety concerns with REC-2282”. The registry lists its end date as 18 Aug 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05130866) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -94,8 +90,8 @@
    "nct": "NCT05428033",
    "drug": "centanafadine capsule",
    "title": "Results posted for a study of centanafadine capsule for Attention Deficit/Hyperactivity Disorder",
-   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 574 people. The registry lists its end date as 17 Mar 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 574 people. The registry lists its end date as 17 Mar 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed",
    "links": [
     [
      "Official study record",
@@ -104,10 +100,6 @@
     [
      "Journal article on PubMed",
      "https://pubmed.ncbi.nlm.nih.gov/42779129/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42779129"
     ]
    ]
   },
@@ -120,7 +112,7 @@
    "nct": "NCT06121063",
    "drug": "CCT-102 A and CCT-102 B",
    "title": "Results posted for a study of CCT-102 A and CCT-102 B for Early Pregnancy Loss, Delayed Pregnancy Loss",
-   "summary": "Conceptra Biosciences, LLC ran this final-stage test (phase 3) with 181 people. The registry lists its end date as 10 Jun 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT06121063) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Conceptra Biosciences, LLC ran this final-stage test (phase 3) with 181 people. The registry lists its end date as 10 Jun 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT06121063) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -291,6 +283,31 @@
   },
   {
    "live": true,
+   "id": "approval:NDA221283",
+   "kind": "approval",
+   "date": "2026-11-24",
+   "level": 4,
+   "app": "NDA221283",
+   "brand": "Ekitna",
+   "generics": [
+    "bezuclastinib"
+   ],
+   "title": "FDA approved Ekitna (bezuclastinib)",
+   "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
+   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
+   "links": [
+    [
+     "FDA drug record",
+     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283"
+    ],
+    [
+     "DailyMed label",
+     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5c4298b3-7bf5-41c9-b595-4c01c7e9252b"
+    ]
+   ]
+  },
+  {
+   "live": true,
    "id": "approval:NDA220905",
    "kind": "approval",
    "date": "2026-11-23",
@@ -371,41 +388,16 @@
      "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf"
     ]
    ]
-  },
-  {
-   "live": true,
-   "id": "approval:NDA220936",
-   "kind": "approval",
-   "date": "2026-11-17",
-   "level": 4,
-   "app": "NDA220936",
-   "brand": "Nelkarmi",
-   "generics": [
-    "neladalkib"
-   ],
-   "title": "FDA approved Nelkarmi (neladalkib)",
-   "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
-   "sourcesLabel": "Confirmed by Drugs@FDA + RxNorm + DailyMed",
-   "links": [
-    [
-     "FDA drug record",
-     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220936"
-    ],
-    [
-     "RxNorm entry",
-     "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2756707"
-    ],
-    [
-     "DailyMed label",
-     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbfdd79a-13c5-42f4-b8a2-4586f5b32c7b"
-    ]
-   ]
   }
  ],
  "dailymed": {
   "NDA219758": {
    "setid": "619b658a-c202-48d7-9b4c-0c0891e52cca",
    "title": "VELEXBRU (TIRABRUTINIB) TABLET, FILM COATED [DECIPHERA PHARMACEUTICALS, LLC]"
+  },
+  "NDA221283": {
+   "setid": "5c4298b3-7bf5-41c9-b595-4c01c7e9252b",
+   "title": "EKITNA (BEZUCLASTINIB) TABLET [COGENT BIOSCIENCES INC.]"
   },
   "NDA220905": {
    "setid": "50260739-5e9d-4a53-b245-6ca348d49fbf",
