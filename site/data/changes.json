@@ -1,5 +1,5 @@
 {
- "seq": 211,
+ "seq": 212,
  "entries": [
   {
    "seq": 1,
@@ -4017,6 +4017,25 @@
     "pcd": "2029-12-31",
     "cd": "2030-06-30",
     "enroll": 67,
+    "enrollType": "ESTIMATED"
+   }
+  },
+  {
+   "seq": 212,
+   "nct": "NCT07598396",
+   "hash": "1419d0545e26e4d3c5fac4bc5f0242b9",
+   "prev": "5178c055528719e86c3559ce8c5d6ad9",
+   "lup": "2026-12-16",
+   "at": "2026-12-16T18:07:56.190Z",
+   "fields": [
+    "cd"
+   ],
+   "state": {
+    "status": "RECRUITING",
+    "start": "2026-05-25",
+    "pcd": "2028-08-11",
+    "cd": "2029-08-31",
+    "enroll": 30,
     "enrollType": "ESTIMATED"
    }
   }
