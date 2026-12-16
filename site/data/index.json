@@ -1,44 +1,45 @@
 {
- "generatedAt": "2026-12-14T15:51:11.852Z",
+ "generatedAt": "2026-12-16T02:38:24.547Z",
  "docs": [
   {
-   "nct": "NCT00186992",
-   "title": "Radiation Therapy to Treat Musculoskeletal Tumors",
+   "nct": "NCT00065676",
+   "title": "Investigating the Use of Quercetin on Glucose Absorption in Obesity, and Obesity With Type 2 Diabetes",
+   "acronym": null,
+   "status": "COMPLETED",
+   "phase": "PHASE2",
+   "sponsor": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+   "conditions": [
+    "Obesity",
+    "Diabetes"
+   ],
+   "interventions": [
+    "Placebo",
+    "Quercetin"
+   ],
+   "summary": "Quercetin is a compound naturally found in various foods. It may have some role in the treatment of obesity and diabetes.\n\nThe purpose of this study is to investigate research volunteers with obesity or obesity with type 2 diabetes to determine whether quercetin affects the way glucose is absorbed by the body.\n\nThirty two participants aged 19 to 65 who are considered to be medically obese or obese with type 2 diabetes will be enrolled in this study. Before the onset of treatment, they will undergo a medical history, physical exam, blood work, and urinalysis. During the study, participants will",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 24
+  },
+  {
+   "nct": "NCT00739362",
+   "title": "Effects of Brain Stimulation on Food Intake and Behavioral Weight Loss Treatment",
    "acronym": null,
    "status": "ACTIVE_NOT_RECRUITING",
    "phase": "PHASE2",
-   "sponsor": "St. Jude Children's Research Hospital",
+   "sponsor": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
    "conditions": [
-    "Sarcoma, Ewing's",
-    "Rhabdomyosarcoma",
-    "Soft Tissue Sarcoma",
-    "Musculoskeletal Tumors"
+    "Electric Stimulation Therapy",
+    "Obesity",
+    "Weight Loss",
+    "Eating"
    ],
    "interventions": [
-    "image-guided radiotherapy"
+    "Transcranial Direct Current Stimulation (TDCS)",
+    "Sham/no-stimulation"
    ],
-   "summary": "Researchers at St. Jude Children's Research Hospital are looking for more effective ways to deliver radiation therapy to pediatric tumors of the bone and soft tissues. The goal of the study is to improve local control of musculoskeletal tumors with image-guided radiation therapy (IGRT) while minimizing radiation related side effects. IGRT uses computed tomography (CT), magnetic resonance imaging (MRI) and positron emission tomography (PET) images to precisely define tumor location and to carefully plan radiation treatment. This approach allows doctors to deliver highly conformal radiation ther",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 202
-  },
-  {
-   "nct": "NCT00518869",
-   "title": "Complementary Treatment of PG2 to Improve Clinical Benefit Response and Quality of Life in Fatigue",
-   "acronym": null,
-   "status": "TERMINATED",
-   "phase": "PHASE2, PHASE3",
-   "sponsor": "PhytoHealth Corporation",
-   "conditions": [
-    "Quality of Life",
-    "Fatigue",
-    "Complementary"
-   ],
-   "interventions": [
-    "PG2"
-   ],
-   "summary": "The objective of this study is to evaluate the efficacy and safety of PG2 as a complementary treatment to conventional chemotherapy among NSCLC patients. In reference to previous studies, \"Clinical Benefit Response\" and \"Incidence of Grade III plus VI Neutropenia\" will be used as the primary endpoints in this study. Clinical Benefit Response is a metric measurement including change in cancer or cancer treatment related \"fatigue\" which is related to chronic fatigue syndrome (CFS), change in karnofsky performance status and change in weight. The secondary endpoints include patient's global quali",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 15
+   "summary": "This study will determine whether electrical stimulation of an area of the brain called the dorsolateral prefrontal cortex, which is important in determining the feeling of fullness after eating, affects how much food a person eats and weight loss over 4 weeks. It will also compare weight changes in people who attend weight loss counseling sessions and those who do not over this period of time.\n\nObese, non-diabetic people between 18 and 60 years of age who are in good health and who live in the Phoenix, AZ, metropolitan area are eligible for this study. Candidates must have a body mass index o",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 126
   },
   {
    "nct": "NCT01035255",
@@ -76,6 +77,93 @@
    "summary": "Background:\n\n* Stem cell transplants from related donors (allogenic stem cell transplants) can be used to treat individuals with certain kinds of severe blood diseases or cancers, such as severe anemia. Allogenic stem cell transplants encourage the growth of new bone marrow to replace that of the recipient. Because stem cell transplants can have serious complications, researchers are interested in developing new approaches to stem cell transplants that will reduce the likelihood of these complications.\n* By reducing the number of white blood cells included in the blood taken during the stem ce",
    "lastUpdate": "2026-12-14",
    "enrollment": 120
+  },
+  {
+   "nct": "NCT01174121",
+   "title": "Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer",
+   "acronym": null,
+   "status": "RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Metastatic Colorectal Cancer",
+    "Metastatic Pancreatic Cancer",
+    "Metastatic Ovarian Cancer",
+    "Metastatic Breast Carcinoma",
+    "Metastatic Endocrine Tumors/ Neuroendocrine Tumors"
+   ],
+   "interventions": [
+    "Pembrolizumab (Keytruda)",
+    "Fludarabine",
+    "Cyclophosphamide",
+    "Aldesleukin",
+    "Young TIL"
+   ],
+   "summary": "Background:\n\nThe NCI Surgery Branch has developed an experimental therapy that involves taking white blood cells from patients' tumors, growing them in the laboratory in large numbers, and then giving the cells back to the patient. These cells are called Tumor Infiltrating Lymphocytes, or TIL and we have given this type of treatment to over 200 patients with melanoma. Researchers want to know if TIL shrink s tumors in people with digestive tract, urothelial, breast, or ovarian/endometrial cancers. In this study, we are selecting a specific subset of white blood cells from the tumor that we thi",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 332
+  },
+  {
+   "nct": "NCT01459003",
+   "title": "Evaluation of Beauty Care Before Chemotherapy in Women With Breast Cancer",
+   "acronym": "BEAUTY",
+   "status": "COMPLETED",
+   "phase": "PHASE3",
+   "sponsor": "Gustave Roussy, Cancer Campus, Grand Paris",
+   "conditions": [
+    "Breast Cancer"
+   ],
+   "interventions": [
+    "beauty care"
+   ],
+   "summary": "Evaluation of beauty care in women receiving adjuvant chemotherapy for breast cancer",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 400
+  },
+  {
+   "nct": "NCT01812694",
+   "title": "Lifestyle Interventions for Expectant Mothers (LIFE-Moms Phoenix) - Phoenix",
+   "acronym": null,
+   "status": "COMPLETED",
+   "phase": "PHASE3",
+   "sponsor": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+   "conditions": [
+    "Obesity",
+    "Diet Therapy",
+    "Diabetes Type 2"
+   ],
+   "interventions": [
+    "Enhanced standard care",
+    "Intensive lifestyle intervention"
+   ],
+   "summary": "Background:\n\n\\- LIFE-Moms (Lifestyle Interventions for Expectant Moms) is a national project that is studying pregnant women who are overweight or obese. It is looking at ways they can manage their weight gain in pregnancy and how this may affect them and their babies health at birth and through the first year. Researchers want to recruit pregnant women who are being treated at the Phoenix Indian Medical Center. They will participate in a two-part study.\n\nObjectives:\n\n\\- To study pregnant women who are in the LIFE-Moms project at the Phoenix Indian Medical Center.\n\nEligibility:\n\n* Pregnant wom",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 123
+  },
+  {
+   "nct": "NCT02048813",
+   "title": "Ibrutinib and Rituximab Compared With Fludarabine Phosphate, Cyclophosphamide, and Rituximab in Treating Patients With Untreated Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
+   "acronym": null,
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Anemia",
+    "Chronic Lymphocytic Leukemia",
+    "Small Lymphocytic Lymphoma"
+   ],
+   "interventions": [
+    "Cyclophosphamide",
+    "Fludarabine Phosphate",
+    "Ibrutinib",
+    "Laboratory Biomarker Analysis",
+    "Pharmacogenomic Study",
+    "Quality-of-Life Assessment",
+    "Rituximab"
+   ],
+   "summary": "This phase III trial studies ibrutinib and rituximab to see how well they work compared to fludarabine phosphate, cyclophosphamide, and rituximab in treating patients with untreated chronic lymphocytic leukemia or small lymphocytic lymphoma. Ibrutinib may stop the growth of cancer cells by blocking some of the enzymes needed for cell growth. Chemotherapy drugs, such as fludarabine phosphate and cyclophosphamide, work in different ways to stop the growth of cancer cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Rituximab is a monoclonal an",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 529
   },
   {
    "nct": "NCT02511106",
@@ -119,6 +207,62 @@
    "lastUpdate": "2024-09-20",
    "sponsor": "Merck Sharp & Dohme LLC",
    "enrollment": 616
+  },
+  {
+   "nct": "NCT02579967",
+   "title": "Pilot Trial of Allogeneic Blood or Marrow Transplantation for Primary Immunodeficiencies",
+   "acronym": null,
+   "status": "RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Primary T-cell Immunodeficiency Disorders",
+    "Common Variable Immunodeficiency",
+    "Immune System Diseases",
+    "Autoimmune Lymphoproliferative",
+    "Lymphoproliferative Disorders"
+   ],
+   "interventions": [
+    "Immunosuppression Only Conditioning -Closed with amendment L",
+    "Reduced Intensity Conditioning",
+    "Myeloablative Conditioning-Closed with amendment L",
+    "GVHD Prophylaxis",
+    "Allo BMT"
+   ],
+   "summary": "Background:\n\nAllogeneic blood or marrow transplant is when stem cells are taken from one person s blood or bone marrow and given to another person. Researchers think this may help people with immune system problems.\n\nObjective:\n\nTo see if allogeneic blood or bone marrow transplant is safe and effective in treating people with primary immunodeficiencies.\n\nEligibility:\n\nDonors: Healthy people ages 4 or older\n\nRecipients: People ages 4-75 with a primary immunodeficiency that may be treated with allogeneic blood or marrow transplant\n\nDesign:\n\nParticipants will be screened with medical history, phy",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 354
+  },
+  {
+   "nct": "NCT02849496",
+   "title": "Testing Olaparib Either Alone or in Combination With Atezolizumab in BRCA Mutant Non-HER2-positive Breast Cancer",
+   "acronym": null,
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Anatomic Stage III Breast Cancer AJCC v8",
+    "Anatomic Stage IV Breast Cancer AJCC v8",
+    "Locally Advanced Unresectable Breast Carcinoma",
+    "Metastatic Breast Carcinoma"
+   ],
+   "interventions": [
+    "Atezolizumab",
+    "Biopsy Procedure",
+    "Biospecimen Collection",
+    "Bone Marrow Aspiration",
+    "Bone Marrow Biopsy",
+    "Bone Scan",
+    "Computed Tomography",
+    "Magnetic Resonance Imaging",
+    "Olaparib",
+    "Positron Emission Tomography",
+    "Questionnaire Administration",
+    "X-Ray Imaging"
+   ],
+   "summary": "This randomized phase II trial studies how well olaparib with or without atezolizumab work in treating patients with non-HER2-positive breast cancer that has spread to nearby tissue or lymph nodes (locally advanced), that cannot be removed by surgery (unresectable), or that has spread from where it first started (primary site) to other places in the body (metastatic). Olaparib is an inhibitor of PARP, an enzyme that helps repair deoxyribonucleic acid (DNA) when it becomes damaged. Blocking PARP may help keep cancer cells from repairing their damaged DNA, causing them to die. PARP inhibitors ar",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 93
   },
   {
    "nct": "NCT02993198",
@@ -199,29 +343,62 @@
    "enrollment": 3730
   },
   {
-   "nct": "NCT03223753",
-   "title": "Web-Based Physical Activity Intervention in Improving Long Term Health in Children and Adolescents With Cancer",
+   "nct": "NCT03202316",
+   "title": "Atezolizumab, Cobimetinib, and Eribulin in Treating Patients With Chemotherapy Resistant Metastatic Inflammatory Breast Cancer",
    "acronym": null,
    "status": "COMPLETED",
-   "phase": "PHASE3",
-   "sponsor": "Children's Oncology Group",
+   "phase": "PHASE2",
+   "sponsor": "M.D. Anderson Cancer Center",
    "conditions": [
-    "Carcinoma In Situ",
-    "Hematopoietic and Lymphatic System Neoplasm",
-    "Malignant Solid Neoplasm"
+    "Recurrent Breast Inflammatory Carcinoma",
+    "Stage IV Breast Inflammatory Carcinoma"
    ],
    "interventions": [
-    "Educational Intervention",
-    "Internet-Based Intervention",
-    "Internet-Based Intervention",
+    "Atezolizumab",
+    "Cobimetinib",
+    "Eribulin",
     "Laboratory Biomarker Analysis",
-    "Medical Device Usage and Evaluation",
+    "Pharmacological Study"
+   ],
+   "summary": "This phase II trial studies how well atezolizumab, cobimetinib, and eribulin work in treating patients with inflammatory breast cancer that has spread to other places in the body (metastatic). Immunotherapy with monoclonal antibodies, such as atezolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Cobimetinib may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. Drugs used in chemotherapy, such as eribulin, work in different ways to stop the growth of tumor cells, either by kil",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 27
+  },
+  {
+   "nct": "NCT03244384",
+   "title": "Testing MK-3475 (Pembrolizumab) After Surgery for Localized Muscle-Invasive Bladder Cancer and Locally Advanced Urothelial Cancer",
+   "acronym": "AMBASSADOR",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Localized Renal Pelvis and Ureter Urothelial Carcinoma",
+    "Locally Advanced Bladder Urothelial Carcinoma",
+    "Locally Advanced Renal Pelvis and Ureter Urothelial Carcinoma",
+    "Locally Advanced Ureter Urothelial Carcinoma",
+    "Locally Advanced Urothelial Carcinoma",
+    "Stage II Bladder Urothelial Carcinoma AJCC v6 and v7",
+    "Stage II Renal Pelvis and Ureter Cancer AJCC v7",
+    "Stage II Ureter Cancer AJCC v7",
+    "Stage III Bladder Urothelial Carcinoma AJCC v6 and v7",
+    "Stage III Renal Pelvis and Ureter Cancer AJCC v7",
+    "Stage III Ureter Cancer AJCC v7"
+   ],
+   "interventions": [
+    "Biospecimen Collection",
+    "Clinical Observation",
+    "Computed Tomography",
+    "CT Urography",
+    "Cystoscopy",
+    "Magnetic Resonance Imaging",
+    "Pembrolizumab",
+    "Pharmacological Study",
     "Quality-of-Life Assessment",
     "Questionnaire Administration"
    ],
-   "summary": "This randomized clinical phase III trial studies how well web-based physical activity intervention works in improving long term health in children and adolescents with cancer. Regular physical activity after receiving treatment for cancer may help to maintain a healthy weight and improve energy levels and overall health.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 299
+   "summary": "This phase III trial studies how well pembrolizumab works in treating patients with bladder cancer that has spread into the deep muscle of the bladder wall (muscle-invasive) or urothelial cancer that has spread from where it started to nearby tissue or lymph nodes (locally advanced). Monoclonal antibodies recognizing and blocking checkpoint molecules can enhance the patient's immune response and therefore help fight cancer. Pembrolizumab is one of the monoclonal antibodies that block the PD-1 axis and can interfere with the ability of tumor cells to grow.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 739
   },
   {
    "nct": "NCT03263559",
@@ -264,26 +441,6 @@
    "summary": "This study was conducted to evaluate the efficacy, safety, and tolerability of AVP-786 compared to placebo, for the treatment of agitation in participants with dementia of the Alzheimer's type.",
    "lastUpdate": "2026-12-14",
    "enrollment": 601
-  },
-  {
-   "nct": "NCT03520647",
-   "title": "Haplo-identical Transplantation for Severe Aplastic Anemia, Hypo-plastic MDS and PNH Using Peripheral Blood Stem Cells and Post-transplant Cyclophosphamide for GVHD Prophylaxis",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "National Heart, Lung, and Blood Institute (NHLBI)",
-   "conditions": [
-    "Severe Aplastic Anemia (SAA)",
-    "Hypo-Plastic Myelodysplastic Syndrome (MDS)",
-    "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
-   ],
-   "interventions": [
-    "Cyclophosphamide",
-    "Peripheral Blood Stem Cells"
-   ],
-   "summary": "Background:\n\nSevere aplastic anemia (SAA), and myelodysplastic syndrome (MDS), and paroxysmal nocturnal hemoglobinuria\n\n(PNH) cause serious blood problems. Stem cell transplants using bone marrow or blood plus chemotherapy can help. Researchers want to see if using peripheral blood stem cells (PBSCs) rather than bone marrow cells works too. PBSCs are easier to collect and have more cells that help transplants.\n\nObjectives:\n\nTo see how safely and effectively SAA, MDS and PNH are treated using peripheral blood hematopoietic stem cells from a family member plus chemotherapy.\n\nEligibility:\n\nRecipi",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 56
   },
   {
    "nct": "NCT03529110",
@@ -364,32 +521,6 @@
    "enrollment": 557
   },
   {
-   "nct": "NCT03793179",
-   "title": "Testing the Timing of Pembrolizumab Alone or With Chemotherapy as First Line Treatment and Maintenance in Non-small Cell Lung Cancer",
-   "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Lung Non-Squamous Non-Small Cell Carcinoma",
-    "Stage IIIB Lung Cancer AJCC v8",
-    "Stage IIIC Lung Cancer AJCC v8",
-    "Stage IV Lung Cancer AJCC v8"
-   ],
-   "interventions": [
-    "Biospecimen Collection",
-    "Carboplatin",
-    "Computed Tomography",
-    "Magnetic Resonance Imaging",
-    "Pembrolizumab",
-    "Pemetrexed",
-    "Positron Emission Tomography"
-   ],
-   "summary": "This phase III trial studies whether pembrolizumab alone as a first-line treatment, followed by pemetrexed and carboplatin with or without pembrolizumab after disease progression is superior to induction with pembrolizumab, pemetrexed and carboplatin followed by pembrolizumab and pemetrexed maintenance in treating patients with stage IV non-squamous non-small cell lung cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Chemotherapy drugs, such as peme",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 600
-  },
-  {
    "nct": "NCT03811561",
    "title": "A Research Study to Look at How Semaglutide Compared to Placebo Affects Diabetic Eye Disease in People With Type 2 Diabetes",
    "acronym": "FOCUS",
@@ -426,6 +557,25 @@
    "enrollment": 3533
   },
   {
+   "nct": "NCT03885245",
+   "title": "Supplementing L-citrulline to Overweight Late Asthma oNset Phenotypes",
+   "acronym": "SANDIA",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "University of Colorado, Denver",
+   "conditions": [
+    "Asthma",
+    "Obesity"
+   ],
+   "interventions": [
+    "L-ctirulline",
+    "Matching Placebo"
+   ],
+   "summary": "Patients with obese late onset (after childhood) asthma can have lower FeNO levels, yet be highly symptomatic and poorly responsive to inhaled steroids. This is a common asthma phenotype, particularly among females. This reduction of NO occurs through increased arginase activity and uncoupling of NO synthase (NOS), by accumulation of asymmetric di-methyl arginine (ADMA), which further lowers the L-arginine/ADMA ratio, preferentially promoting reactive oxygen species (ROS) formation and inflammation at the expense of NO. Indeed, in patients with obese late onset asthma, lower L-arginine/ADMA pl",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 60
+  },
+  {
    "nct": "NCT03887455",
    "title": "A Study to Confirm Safety and Efficacy of Lecanemab in Participants With Early Alzheimer's Disease",
    "acronym": "Clarity AD",
@@ -443,23 +593,6 @@
    "lastUpdate": "2026-10-06",
    "sponsor": "Eisai Inc.",
    "enrollment": 1906
-  },
-  {
-   "nct": "NCT04123613",
-   "title": "Multiple Doses of DM199 in Patients With Chronic Kidney Disease (REDUX)",
-   "acronym": null,
-   "status": "COMPLETED",
-   "phase": "PHASE2",
-   "sponsor": "DiaMedica Therapeutics Inc",
-   "conditions": [
-    "Kidney Diseases"
-   ],
-   "interventions": [
-    "DM199"
-   ],
-   "summary": "An open-label, Phase II, multi-center study evaluating multiple doses of DM199 in participants with chronic kidney disease.",
-   "lastUpdate": "2026-12-10",
-   "enrollment": 84
   },
   {
    "nct": "NCT04166409",
@@ -486,7 +619,7 @@
     "Vincristine Sulfate"
    ],
    "summary": "This phase III trial compares the effect of selumetinib versus the standard of care treatment with carboplatin and vincristine (CV) in treating patients with newly diagnosed or previously untreated low-grade glioma (LGG) that does not have a genetic abnormality called BRAFV600E mutation and is not associated with systemic neurofibromatosis type 1. Selumetinib works by blocking some of the enzymes needed for cell growth and may kill tumor cells. Carboplatin is in a class of medications known as platinum-containing compounds. It works in a way similar to the anticancer drug cisplatin, but may be",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 170
   },
   {
@@ -509,23 +642,59 @@
    "enrollment": 2539
   },
   {
-   "nct": "NCT04335721",
-   "title": "A Voxelotor for Sickle Cell Anemia Patients at Highest Risk for Progression of Chronic Kidney Disease",
-   "acronym": null,
-   "status": "TERMINATED",
-   "phase": "PHASE1, PHASE2",
-   "sponsor": "University of Illinois Chicago",
+   "nct": "NCT04221750",
+   "title": "Diet and Exercise Plus Metformin to Treat Frailty in Obese Seniors",
+   "acronym": "DEMFOS",
+   "status": "COMPLETED",
+   "phase": "PHASE3",
+   "sponsor": "VA Office of Research and Development",
    "conditions": [
-    "Sickle Cell Disease",
-    "Sickle Cell Nephropathy"
+    "Frailty",
+    "Sarcopenic Obesity",
+    "Aging"
    ],
    "interventions": [
-    "Voxelotor",
-    "No Voxelotor"
+    "Lifestyle therapy",
+    "Metformin Hydrochloride",
+    "Placebo",
+    "Healthy Lifestyle"
    ],
-   "summary": "This study is a single center, prospective exploratory pilot study of Sickle Cell Anemia (SCA) participants. The study will enroll patients with early stages of sickle cell nephropathy (Chronic Kidney Disease (CKD) stage 1 or 2) who are at the highest risk of CKD progression (presence of both hemoglobinuria and urine albumin concentration ≥ 30 mg/g creatinin",
-   "lastUpdate": "2026-12-10",
-   "enrollment": 8
+   "summary": "The continuing increase in prevalence of obesity in older adults including many older Veterans has become a major health concern. The clinical trial will test the central hypothesis that a multicomponent intervention consisting of lifestyle therapy (diet-induced weight loss and exercise training) plus metformin will be the most effective strategy for reversing sarcopenic obesity and frailty in older Veterans with obesity.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 114
+  },
+  {
+   "nct": "NCT04267848",
+   "title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
+   "acronym": null,
+   "status": "RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Lung Non-Small Cell Carcinoma",
+    "Lung Non-Small Cell Squamous Carcinoma",
+    "Lung Non-Squamous Non-Small Cell Carcinoma",
+    "Stage II Lung Cancer AJCC v8",
+    "Stage IIIA Lung Cancer AJCC v8",
+    "Stage IIIB Lung Cancer AJCC v8"
+   ],
+   "interventions": [
+    "Biospecimen Collection",
+    "Carboplatin",
+    "Cisplatin",
+    "Computed Tomography",
+    "Echocardiography Test",
+    "Gemcitabine Hydrochloride",
+    "Magnetic Resonance Imaging",
+    "Observation Activity",
+    "Paclitaxel",
+    "Pembrolizumab",
+    "Pemetrexed Disodium",
+    "Questionnaire Administration"
+   ],
+   "summary": "This phase III ALCHEMIST treatment trial tests the addition of pembrolizumab to usual chemotherapy for the treatment of stage IIA, IIB, IIIA or IIIB non-small cell lung cancer that has been removed by surgery. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Chemotherapy drugs, such as cisplatin, pemetrexed, carboplatin, gemcitabine hydrochloride, and paclitaxel, work in different ways to stop the growth of tumor cells, either by killing the cells, by stopp",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 1210
   },
   {
    "nct": "NCT04437511",
@@ -546,94 +715,27 @@
    "enrollment": 1736
   },
   {
-   "nct": "NCT04439292",
-   "title": "Testing Trametinib and Dabrafenib as a Potential Targeted Treatment in Cancers With BRAF Genetic Changes (MATCH-Subprotocol H)",
+   "nct": "NCT04503265",
+   "title": "A Trial of AMXI-5001 for Treatment in Patients With Advanced Malignancies",
    "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "National Cancer Institute (NCI)",
+   "status": "RECRUITING",
+   "phase": "PHASE1, PHASE2",
+   "sponsor": "AtlasMedx, Incorporated",
    "conditions": [
-    "Advanced Lymphoma",
-    "Advanced Malignant Solid Neoplasm",
-    "Hematopoietic and Lymphoid Cell Neoplasm",
-    "Refractory Lymphoma",
-    "Refractory Malignant Solid Neoplasm",
-    "Refractory Multiple Myeloma"
+    "Advanced Malignant Neoplasm",
+    "Breast Cancer",
+    "Ovarian Cancer",
+    "Homologous Recombination Deficiency",
+    "Prostate Cancer",
+    "Pancreatic Cancer"
    ],
    "interventions": [
-    "Dabrafenib Mesylate",
-    "Trametinib Dimethyl Sulfoxide"
+    "AMXI-5001:Dose Escalation Phase I",
+    "AMXI-5001:Dose Expansion Phase II"
    ],
-   "summary": "This phase II MATCH treatment trial identifies the effects of trametinib and dabrafenib in patients whose cancer has genetic changes called BRAF V600 mutations. Dabrafenib may stop the growth of cancer by blocking BRAF proteins which may be needed for cell growth. Trametinib may stop the growth of cancer cells by blocking MEK proteins which, in addition to BRAF proteins, may also be needed for cell growth. Researchers hope to learn if giving trametinib with dabrafenib will shrink this type of cancer or stop its growth.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 44
-  },
-  {
-   "nct": "NCT04462406",
-   "title": "Using Biomarkers to Help Guide Safe Immunotherapy Discontinuation in Patients With Unresectable Stage IIIB-IV Melanoma, The PET-Stop Trial",
-   "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "ECOG-ACRIN Cancer Research Group",
-   "conditions": [
-    "Advanced Melanoma",
-    "Clinical Stage III Cutaneous Melanoma AJCC v8",
-    "Clinical Stage IV Cutaneous Melanoma AJCC v8",
-    "Melanoma of Unknown Primary",
-    "Pathologic Stage IIIB Cutaneous Melanoma AJCC v8",
-    "Pathologic Stage IIIC Cutaneous Melanoma AJCC v8",
-    "Pathologic Stage IIID Cutaneous Melanoma AJCC v8",
-    "Pathologic Stage IV Cutaneous Melanoma AJCC v8",
-    "Unresectable Acral Lentiginous Melanoma",
-    "Unresectable Melanoma",
-    "Unresectable Mucosal Melanoma"
-   ],
-   "interventions": [
-    "Ipilimumab",
-    "Nivolumab",
-    "Patient Observation",
-    "Pembrolizumab"
-   ],
-   "summary": "This phase II trial investigates how well biomarkers on PET/CT imaging drive early discontinuation of anti-PD-1 therapy in patients with stage IIIB-IV melanoma that cannot be removed by surgery (unresectable). Anti-PD-1 therapy has become a standard therapy option for patients with unresectable melanoma. This trial is being done to determine if doctors can safely shorten the use of standard of care anti-PD1 therapy for melanoma by using biomarkers seen on PET/CT imaging and tumor biopsy.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 150
-  },
-  {
-   "nct": "NCT04514419",
-   "title": "Treatment of Breast Cancer With Trastuzumab + HS627/ Pertuzumab + Docetaxel",
-   "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "BioRay Pharmaceutical Co., Ltd.",
-   "conditions": [
-    "Breast Cancer"
-   ],
-   "interventions": [
-    "HS627",
-    "Pertuzumab"
-   ],
-   "summary": "The trial included screening period (4 weeks) and treatment period (4 treatment cycles, at least 12 weeks).",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 408
-  },
-  {
-   "nct": "NCT04576455",
-   "title": "A Study Evaluating the Efficacy and Safety of Giredestrant Compared With Physician's Choice of Endocrine Monotherapy in Participants With Previously Treated Estrogen Receptor-Positive, HER2-Negative Locally Advanced or Metastatic Breast Cancer (acelERA Breast Cancer)",
-   "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "Hoffmann-La Roche",
-   "conditions": [
-    "Estrogen Receptor-Positive, HER2-Negative, Locally Advanced or Metastatic Breast Cancer"
-   ],
-   "interventions": [
-    "Giredestrant",
-    "Fulvestrant or an Aromatase Inhibitor (Physician Choice)",
-    "LHRH Agonist"
-   ],
-   "summary": "This Phase II, randomized, open-label, multicenter study will evaluate the efficacy and safety of giredestrant compared with physician's choice of endocrine monotherapy in participants with estrogen receptor (ER)-positive, human epidermal growth factor receptor 2 (HER2)-negative locally advanced or metastatic breast cancer who have received one or two prior lines of systemic therapy in the locally advanced or metastatic setting.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 303
+   "summary": "ATLAS-101 is a Phase I/II clinical trial of AMXI-5001 in adult participants with advanced malignancies who have previously failed other therapies. The study has two phases. The purpose of Phase I (Dose Escalation) is to confirm the appropriate treatment dose and Phase II (Dose Expansion) is to characterize the safety and efficacy of AMXI-5001.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 122
   },
   {
    "nct": "NCT04639050",
@@ -671,24 +773,48 @@
    "enrollment": 240
   },
   {
-   "nct": "NCT04696575",
-   "title": "Lamivudine in Combination With Chemoimmunotherapy for the Treatment of Extensive Stage Small Cell Lung Cancer",
+   "nct": "NCT04692103",
+   "title": "Serial FES PET/CT to Measure Hormone Expression in Patients Undergoing Endocrine Targeted Therapy",
    "acronym": null,
    "status": "ACTIVE_NOT_RECRUITING",
    "phase": "PHASE2",
-   "sponsor": "Roswell Park Cancer Institute",
+   "sponsor": "University of Washington",
    "conditions": [
-    "Extensive Stage Lung Small Cell Carcinoma"
+    "Estrogen Receptor Positive",
+    "Primary or Recurrent Breast Carcinoma",
+    "Stage IV Breast Cancer AJCC v6 and v7"
    ],
    "interventions": [
-    "Atezolizumab",
-    "Carboplatin",
-    "Etoposide",
-    "Lamivudine"
+    "F-18 16 Alpha-Fluoroestradiol",
+    "Positron Emission Tomography",
+    "Computed Tomography",
+    "Fludeoxyglucose F-18",
+    "Positron Emission Tomography",
+    "Computed Tomography",
+    "Laboratory Biomarker Analysis"
    ],
-   "summary": "This phase II trial studies the effect of lamivudine in combination with standard of care chemoimmunotherapy in treating patients with extensive stage small cell lung cancer. Even though small cell lung cancer is initially highly responsive to first-line chemotherapy treatment, treatment resistance inevitably emerges; treatment resistance is when tumor cells stop responding to a drug treatment that they had previously responded to. Lamivudine is an oral antiviral a drug that may be able to reduce the ability of tumors to develop drug resistance. Chemotherapy drugs, such as carboplatin and etop",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 36
+   "summary": "This clinical trial studies use of F-18 16 alpha-fluoroestradiol (\\[F-18\\] FES) positron emission tomography (PET)/computed tomography (CT) in measuring tumor hormone receptor expression in patients undergoing endocrine-targeted therapy for newly diagnosed breast cancer or breast cancer that has come back or spread to other places in the body. Comparing results of diagnostic procedures done before, during, and after hormone therapy may help measure a patient's response to treatment.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 2
+  },
+  {
+   "nct": "NCT04715022",
+   "title": "Sympathetic-vascular Dysfunction in Obesity and Insulin Resistance (Vitamin C Study)",
+   "acronym": null,
+   "status": "RECRUITING",
+   "phase": "PHASE1, PHASE2",
+   "sponsor": "University of Kansas Medical Center",
+   "conditions": [
+    "Hypertension",
+    "Cardiovascular Diseases"
+   ],
+   "interventions": [
+    "Ascorbic acid solution (American Regent Laboratories Inc.)",
+    "Saline"
+   ],
+   "summary": "The main purpose of research is to examine and understanding the development of hypertension in obese adults with insulin resistance. Findings from our studies will identify unique mechanisms that can be targeted to limit increases in vascular dysfunction and reduce the excessively high prevalence of hypertension and risk for cardiovascular disease (CVD).\n\nThis study is testing the health of the blood vessels and the activity of the nerves that control the blood vessels in adults with insulin resistance. The extent to which ascorbic acid (Vitamin C) improves the function of the blood vessels w",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 23
   },
   {
    "nct": "NCT04840602",
@@ -713,8 +839,35 @@
     "Zanubrutinib"
    ],
    "summary": "This phase II trial studies the effects of venetoclax and rituximab in comparison to ibrutinib and rituximab or zanubrutinib in treating patients with previously untreated Waldenstrom's macroglobulinemia/lymphoplasmacytic lymphoma. Ibrutinib may stop the growth of cancer cells by blocking some of the enzymes needed for cell growth. Rituximab is a monoclonal antibody. It binds to a protein called CD20, which is found on B cells (a type of white blood cell) and some types of cancer cells. This may help the immune system kill cancer cells. Venetoclax is in a class of medications called B-cell lym",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 92
+  },
+  {
+   "nct": "NCT04858334",
+   "title": "APOLLO: A Randomized Phase II Double-Blind Study of Olaparib Versus Placebo Following Curative Intent Therapy in Patients With Resected Pancreatic Cancer and a Pathogenic BRCA1, BRCA2 or PALB2 Mutation",
+   "acronym": null,
+   "status": "RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Pancreatic Acinar Cell Carcinoma",
+    "Pancreatic Adenosquamous Carcinoma",
+    "Pancreatic Squamous Cell Carcinoma",
+    "Resectable Pancreatic Acinar Cell Carcinoma",
+    "Resectable Pancreatic Adenocarcinoma",
+    "Resectable Pancreatic Adenosquamous Carcinoma",
+    "Resectable Pancreatic Carcinoma"
+   ],
+   "interventions": [
+    "Biospecimen Collection",
+    "Computed Tomography",
+    "Magnetic Resonance Imaging",
+    "Olaparib",
+    "Placebo Administration"
+   ],
+   "summary": "This phase II trial investigates how well the addition of olaparib following completion of surgery and chemotherapy works in treating patients with pancreatic cancer that has been surgically removed (resected) and has a pathogenic mutation in BRCA1, BRCA2, or PALB2. Olaparib is an inhibitor of PARP, an enzyme that helps repair deoxyribonucleic acid (DNA) when it becomes damaged. Blocking PARP may help keep tumor cells from repairing their damaged DNA, causing them to die. PARP inhibitors are a type of targeted therapy.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 152
   },
   {
    "nct": "NCT04881760",
@@ -736,21 +889,59 @@
    "enrollment": 338
   },
   {
-   "nct": "NCT04941274",
-   "title": "Abemaciclib in Patients With HIV-associated and HIV-negative Kaposi Sarcoma",
+   "nct": "NCT04886596",
+   "title": "Efficacy Study of GSK's Investigational Respiratory Syncytial Virus (RSV) Vaccine in Adults Aged 60 Years and Above",
    "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE1, PHASE2",
-   "sponsor": "National Cancer Institute (NCI)",
+   "status": "COMPLETED",
+   "phase": "PHASE3",
+   "sponsor": "GlaxoSmithKline",
    "conditions": [
-    "Kaposi Sarcoma"
+    "Respiratory Syncytial Virus Infections"
    ],
    "interventions": [
-    "Abemaciclib"
+    "Placebo",
+    "RSVPreF3 OA vaccine"
    ],
-   "summary": "Background:\n\nKaposi Sarcoma (KS) is common in people with human immunodeficiency virus (HIV) but can also occur in people who do not have HIV. KS tumors usually involve the skin, but may also involve lymph nodes, lungs, bone, and gastrointestinal tract. Researchers want to see if a drug that is currently used to treat a type of breast cancer can help.\n\nObjective:\n\nTo find a safe dose of abemaciclib to treat KS and to see if it can shrink lesions or tumors.\n\nEligibility:\n\nPeople ages 18 and older with KS.\n\nDesign:\n\nParticipants will be screened with some or all of the following:\n\nMedical histor",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 111
+   "summary": "This study will evaluate the efficacy of the RSVPreF3 OA investigational vaccine in preventing Lower Respiratory Tract Disease (LRTD) caused by RSV in adults ≥60 years of age following a single dose of the RSVPreF3 OA vaccine and following annual revaccination doses in Northern Hemisphere (NH) and in Southern Hemisphere (SH). This study will also assess if the vaccine is safe and induces an immune response.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 26675
+  },
+  {
+   "nct": "NCT04944706",
+   "title": "Efficacy and Safety of Qishenyiqi Dripping Pills for Treating Chronic Heart Failure With Preserved Ejection Fraction",
+   "acronym": null,
+   "status": "COMPLETED",
+   "phase": "PHASE2",
+   "sponsor": "Tasly Pharmaceutical Group Co., Ltd",
+   "conditions": [
+    "Chronic Heart Failure With Preserved Ejection Fraction"
+   ],
+   "interventions": [
+    "Qishen Yiqi dripping pills 2 bags/time + Qishen Yiqi dripping pills placebo 2 bags/time",
+    "Qishen Yiqi dripping pills 4 bags/time",
+    "Qishen Yiqi dripping pills placebo 4 bags/time"
+   ],
+   "summary": "Main objective: To evaluate the efficacy, safety and clinical dose exploration of Qishen Yiqi dripping pills in the treatment of chronic heart failure with preserved ejection fraction.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 225
+  },
+  {
+   "nct": "NCT05138133",
+   "title": "Phase 3 Study of Anifrolumab in Adult Patients With Active Proliferative Lupus Nephritis",
+   "acronym": "IRIS",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "AstraZeneca",
+   "conditions": [
+    "Lupus Nephritis"
+   ],
+   "interventions": [
+    "Anifrolumab",
+    "Placebo"
+   ],
+   "summary": "The purpose of this study is to evaluate the efficacy and safety of IV antifrolumab in adult patients with Active Proliferative Lupus Nephritis",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 363
   },
   {
    "nct": "NCT05201144",
@@ -772,44 +963,22 @@
    "enrollment": 18
   },
   {
-   "nct": "NCT05327010",
-   "title": "Testing the Combination of the Anti-cancer Drugs ZEN003694 (ZEN-3694) and Talazoparib in Patients With Advanced Solid Tumors, The ComBET Trial",
-   "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "National Cancer Institute (NCI)",
+   "nct": "NCT05251402",
+   "title": "Addressing Quality of Life, Clinical Outcomes, and Mechanisms in Uncontrolled Asthma Following the DASH Dietary Pattern",
+   "acronym": "ALOHA",
+   "status": "COMPLETED",
+   "phase": "PHASE2, PHASE3",
+   "sponsor": "University of Illinois Chicago",
    "conditions": [
-    "Advanced Malignant Solid Neoplasm",
-    "Metastatic Malignant Solid Neoplasm",
-    "Unresectable Malignant Solid Neoplasm"
+    "Asthma"
    ],
    "interventions": [
-    "BET Bromodomain Inhibitor ZEN-3694",
-    "Biopsy Procedure",
-    "Biospecimen Collection",
-    "Diagnostic Imaging Testing",
-    "Talazoparib"
+    "Group A - Patient Education",
+    "Group B - Patient Education with Nutrition Counseling"
    ],
-   "summary": "This phase II trial tests whether ZEN003694 (ZEN-3694) in combination with talazoparib works to shrink tumors in patients with solid tumors that are unlikely to be cured or controlled with treatment and that may have spread from where it first started to nearby tissue, lymph nodes, or distant parts of the body (advanced). Another aim of this study is to find out if, and how, patients' genes influence their response to this specific drug combination. For this part of the study, investigators will run tests using samples of patients' tumor tissue and blood that will be collected during the study",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 36
-  },
-  {
-   "nct": "NCT05358379",
-   "title": "A Study to Investigate THT140, in Subjects With Advanced Solid Tumors and Lymphoma",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE1, PHASE2",
-   "sponsor": "Tethra Biosciences Inc.",
-   "conditions": [
-    "Solid Tumor, Adult Lymphoma"
-   ],
-   "interventions": [
-    "THT140"
-   ],
-   "summary": "This is a 2-part, phase 1/2, open-label, multicenter study designed to evaluate the safety, tolerability, pharmacokinetics, pharmacodynamics, pharmacogenomics, and efficacy of THT140 administered orally daily. This study consists of Phase 1 and Phase 2 components in subjects with advanced solid tumors and lymphoma with a focus on tumors with ARID1A and similar mutations who have progressed despite having received standard therapy or for whom no standard therapy exists.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 330
+   "summary": "The goal of the ALOHA trial is to investigate the efficacy of improved diet quality following a DASH behavioral intervention that has shown promising results in adults with uncontrolled asthma. DASH stands for Dietary Approaches to Stop Hypertension. This healthy diet is known to help people with high blood pressure manage their health. But physicians do not know if the DASH diet can also benefit patients with uncontrolled asthma. Researchers in the ALOHA study are trying to find out the answer to this important question.\n\nResearchers at UIC are studying how 2 asthma care programs compare in t",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 323
   },
   {
    "nct": "NCT05382338",
@@ -840,29 +1009,25 @@
    "enrollment": 225
   },
   {
-   "nct": "NCT05386108",
-   "title": "Study of Abemaciclib and Elacestrant in Participants With Brain Metastasis Due to ER+/HER-2- Breast Cancer",
-   "acronym": "ELECTRA",
+   "nct": "NCT05417594",
+   "title": "Study of AZD9574 as Monotherapy and in Combination With Anti-cancer Agents in Participants With Advanced Solid Malignancies",
+   "acronym": "CERTIS1",
    "status": "RECRUITING",
    "phase": "PHASE1, PHASE2",
-   "sponsor": "Stemline Therapeutics, Inc.",
+   "sponsor": "AstraZeneca",
    "conditions": [
-    "Breast Neoplasms",
-    "Brain Neoplasms",
-    "Neoplasms by Site",
-    "Neoplasms",
-    "Breast Diseases",
-    "Central Nervous System Neoplasms",
-    "Brain Diseases",
-    "Central Nervous System Diseases"
+    "Advanced Solid Malignancies"
    ],
    "interventions": [
-    "Elacestrant",
-    "Abemaciclib"
+    "AZD9574",
+    "Temozolomide (TMZ)",
+    "[11C]AZ1419 3391",
+    "Trastuzumab Deruxtecan (T-DXd)",
+    "Datopotamab Deruxtecan (Dato-DXd)"
    ],
-   "summary": "This is a multi-site, global, open-label study that includes a phase 1b evaluation of elacestrant in combination with abemaciclib in women and men with brain metastases from estrogen receptor (ER)-positive, human epidermal growth factor receptor-2 (HER-2) negative breast cancer. Phase 1b was designed to select the recommended phase 2 dose (RP2D) and is followed by an ongoing phase 2 evaluation of elacestrant in combination with abemaciclib in participants with active brain metastases from ER-positive, HER-2 negative breast cancer.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 73
+   "summary": "This study will assess the safety, tolerability, pharmacokinetics (PK), pharmacodynamics (PD), and preliminary efficacy of AZD9574 individually and in combination with anti-cancer agents in participants with advanced cancer that has recurred/progressed.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 695
   },
   {
    "nct": "NCT05422534",
@@ -883,6 +1048,25 @@
    "summary": "Frailty and sarcopenia are modifiable risk factors for morbidity and mortality in patients with ESRD. Exercise is the recommended intervention to prevent frailty and sarcopenia, however, many clinical trials have shown limited clinical improvement in muscle mass and physical function. We propose that mitochondrial dysfunction is one of the deterrents to the effectiveness of the exercise. We plan to evaluate the additive effect of HIIT and CoQ10, a mitochondrial-targeted therapy, on mitochondrial function and physical performance. Understanding the interplay among CoQ10, exercise, and mitochond",
    "lastUpdate": "2026-12-14",
    "enrollment": 156
+  },
+  {
+   "nct": "NCT05457283",
+   "title": "A Study to Learn More About How Safe the Study Treatment Finerenone is in Long-term Use When Taken With an ACE Inhibitor or Angiotensin Receptor Blocker Over 18 Months of Use in Children and Young Adults From 1 to 18 Years of Age With Chronic Kidney Disease and Proteinuria",
+   "acronym": "FIONA OLE",
+   "status": "RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "Bayer",
+   "conditions": [
+    "Chronic Kidney Disease",
+    "Proteinuria",
+    "Children"
+   ],
+   "interventions": [
+    "Finerenone (Kerendia, BAY94-8862)"
+   ],
+   "summary": "Researchers are looking for a better way to treat children who have chronic kidney disease (CKD), which is long-term kidney disease, and proteinuria, a condition in which a person´s kidneys leak protein into the urine.\n\nThe kidneys filter waste and fluid from the blood to form urine. In children with CKD, the kidney´s filters do not work as well as they should. This can lead to accumulation of waste and fluid in the body and proteinuria. CKD can lead to other medical problems, such as high blood pressure, also known as hypertension. Vice versa, hypertension and proteinuria can also contribute ",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 100
   },
   {
    "nct": "NCT05508789",
@@ -911,140 +1095,46 @@
    "enrollment": 1500
   },
   {
-   "nct": "NCT05564377",
-   "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Locally Advanced or Advanced Solid Tumors, The ComboMATCH Screening Trial",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Advanced Malignant Solid Neoplasm",
-    "Anatomic Stage III Breast Cancer AJCC v8",
-    "Anatomic Stage IV Breast Cancer AJCC v8",
-    "Locally Advanced Malignant Solid Neoplasm",
-    "Malignant Female Reproductive System Neoplasm",
-    "Metastatic HER2-Negative Breast Carcinoma",
-    "Metastatic Malignant Solid Neoplasm",
-    "Recurrent Endometrial Carcinoma",
-    "Recurrent Fallopian Tube Carcinoma",
-    "Recurrent Malignant Female Reproductive System Neoplasm",
-    "Recurrent Malignant Solid Neoplasm",
-    "Recurrent Ovarian Carcinoma",
-    "Recurrent Primary Peritoneal Carcinoma",
-    "Unresectable HER2-Negative Breast Carcinoma",
-    "Unresectable Malignant Solid Neoplasm"
-   ],
-   "interventions": [
-    "Alpelisib",
-    "Binimetinib",
-    "Biopsy Procedure",
-    "Biospecimen Collection",
-    "Bone Marrow Aspiration",
-    "Bone Marrow Biopsy",
-    "Bone Scan",
-    "Computed Tomography",
-    "Echocardiography Test",
-    "Fluorouracil",
-    "Fulvestrant",
-    "Ipatasertib",
-    "Leucovorin",
-    "Magnetic Resonance Imaging",
-    "Multigated Acquisition Scan",
-    "Mutation Carrier Screening",
-    "Neratinib Maleate",
-    "Nilotinib Hydrochloride Monohydrate",
-    "Olaparib",
-    "Oxaliplatin",
-    "Paclitaxel",
-    "Palbociclib",
-    "Panitumumab",
-    "Positron Emission Tomography",
-    "Selumetinib Sulfate",
-    "Sotorasib"
-   ],
-   "summary": "This ComboMATCH patient screening trial is the gateway to a coordinated set of clinical trials to study cancer treatment directed by genetic testing. Patients with solid tumors that have spread to nearby tissue or lymph nodes (locally advanced) or have spread to other places in the body (advanced) and have progressed on at least one line of standard systemic therapy or have no standard treatment that has been shown to prolong overall survival may be candidates for these trials. Genetic tests look at the unique genetic material (genes) of patients' tumor cells. Patients with some genetic change",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 2900
-  },
-  {
-   "nct": "NCT05579366",
-   "title": "Rinatabart Sesutecan (Rina-S, PRO1184, GEN1184) for Advanced Solid Tumors (GCT1184-01/ PRO1184-001)",
-   "acronym": "RAINFOL-01",
-   "status": "RECRUITING",
-   "phase": "PHASE1, PHASE2",
-   "sponsor": "Genmab",
-   "conditions": [
-    "High Grade Epithelial Ovarian Cancer",
-    "High Grade Serous Ovarian Cancer",
-    "Primary Peritoneal Carcinoma",
-    "Fallopian Tube Cancer",
-    "Endometrial Cancer",
-    "Non-small Cell Lung Cancer",
-    "Epidermal Growth Factor Receptor (EGFR)-Mutated Non-Small Cell Lung Cancer (NSCLC)",
-    "Mesothelioma",
-    "Breast Adenocarcinoma",
-    "Triple Negative Breast Cancer",
-    "Hormone Receptor-positive/Her2 Negative Breast Cancer",
-    "Platinum-resistant Ovarian Cancer (PROC)",
-    "Platinum Sensitive Ovarian Cancer (PSOC)",
-    "Primary Refractory Ovarian Cancer",
-    "Uterine Cancer",
-    "Cervical Cancer"
-   ],
-   "interventions": [
-    "Rina-S",
-    "Carboplatin",
-    "Bevacizumab",
-    "Pembrolizumab",
-    "Erythromycin",
-    "Itraconazole"
-   ],
-   "summary": "This study will test the safety, including side effects, and determine the characteristics of a drug called Rina-S in participants with solid tumors.\n\nParticipants will have solid tumor cancer that has spread through the body (metastatic) or cannot be removed with surgery (unresectable).",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 952
-  },
-  {
-   "nct": "NCT05601440",
-   "title": "Liquid-biopsy to Evaluate CDK4/6-inhibitor Resistant ER+/HER2- Metastatic Breast Cancer",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "Canadian Cancer Trials Group",
-   "conditions": [
-    "Breast Cancer"
-   ],
-   "interventions": [
-    "RP-6306",
-    "Gemcitabine",
-    "Observation",
-    "Niraparib",
-    "Fulvestrant",
-    "RP-3500",
-    "CFI-402257",
-    "CFI-400945",
-    "Sacituzumab govitecan"
-   ],
-   "summary": "This study is being done to answer the following question: Can testing breast cancer for DNA abnormalities or \"biomarkers\" help predict which patients are most likely to be helped by certain treatments? The pre-study screening is being done to test a sample of blood (or tumour tissue) for biomarkers to see if patients can participate in the study",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 484
-  },
-  {
-   "nct": "NCT05636176",
-   "title": "A Research Study to Look at How Ziltivekimab Works Compared to Placebo in People With Heart Failure and Inflammation",
-   "acronym": "HERMES",
-   "status": "TERMINATED",
+   "nct": "NCT05556720",
+   "title": "Bringing Optimised COVID-19 Vaccine Schedules To ImmunoCompromised Populations (BOOST-IC): an Adaptive Randomised Controlled Clinical Trial",
+   "acronym": "BOOST-IC",
+   "status": "ACTIVE_NOT_RECRUITING",
    "phase": "PHASE3",
-   "sponsor": "Novo Nordisk A/S",
+   "sponsor": "Monash University",
    "conditions": [
-    "Heart Failure"
+    "HIV",
+    "Organ Transplantation",
+    "Lymphoma, Non-Hodgkin",
+    "Chronic Lymphocytic Leukemia",
+    "Multiple Myeloma",
+    "COVID-19 Vaccines"
    ],
    "interventions": [
-    "Ziltivekimab",
-    "Placebo"
+    "Pfizer Bivalent COVID-19 Vaccine",
+    "Moderna Bivalent mRNA vaccine"
    ],
-   "summary": "This study will be done to see if ziltivekimab can be used to treat people living with heart failure and inflammation. Participants will either get ziltivekimab or placebo. Participants will get study medicine for once-monthly injections either in a pre-filled syringe to inject the study medicine into a skinfold or a pen-injector to inject the study medicine into flat skin. The study is expected to last for up to 4 years. Participants will have up to 20 clinic visits. Participants will have to use a study app on their phone to record and share information about all their injections of study me",
-   "lastUpdate": "2026-12-09",
-   "enrollment": 4874
+   "summary": "Despite the greater risk of adverse COVID-19 outcomes, antibody and cell-mediated immune responses to COVID-19 vaccines vary amongst immunocompromised (IC) people and are poorly defined. IC hosts were largely excluded from the COVID-19 vaccine registration trials, though many countries recommend additional and booster doses of vaccination in this group.\n\nBOOST-IC is an adaptive randomised clinical trial (RCT) to assess the immunogenicity and safety of additional COVID-19 vaccine doses in immunocompromised (IC) people, including people with HIV, solid organ transplants (SOT) recipients or those",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 960
+  },
+  {
+   "nct": "NCT05633654",
+   "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have Residual Invasive Disease After Surgery and Neoadjuvant Therapy (ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63)",
+   "acronym": null,
+   "status": "RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "Gilead Sciences",
+   "conditions": [
+    "Triple Negative Breast Cancer"
+   ],
+   "interventions": [
+    "Sacituzumab govitecan-hziy (SG)",
+    "Pembrolizumab",
+    "Capecitabine"
+   ],
+   "summary": "The goal of this study is to find out if the experimental product, sacituzumab govitecan-hziy (SG) in combination with pembrolizumab given after surgery, is effective and safe compared to the treatment of physician's choice (TPC) which includes either pembrolizumab or pembrolizumab plus capecitabine in participants with triple negative breast cancer that still remains after surgery and pre-surgical treatment.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 1514
   },
   {
    "nct": "NCT05713799",
@@ -1063,29 +1153,8 @@
     "Placebo"
    ],
    "summary": "Background:\n\nObesity and related illnesses cause at least 2.8 million deaths each year worldwide. Few treatments exist for obesity that are safe and widely available. A study drug (mirabegron \\[MG\\]) combined with a supplement (alpha-lipoic acid \\[ALA\\]) may help.\n\nObjective:\n\nTo learn how MG and ALA can help the body process food.\n\nEligibility:\n\nPeople aged 18 to 65 years with a body mass index between 30 and 45 kg/m2.\n\nDesign:\n\nParticipants will be screened. They will have a physical exam. They will have blood and urine tests and a test of their heart function. They will speak with a dietici",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 60
-  },
-  {
-   "nct": "NCT05714085",
-   "title": "Efficacy, Safety, and Pharmacokinetics of Vericiguat in Pediatric Participants With Heart Failure Due to Left Ventricular Systolic Dysfunction (MK-1242-036)",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE2, PHASE3",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Heart Failure",
-    "Left Ventricular Systolic Dysfunction"
-   ],
-   "interventions": [
-    "Vericiguat tablet",
-    "Vericiguat suspension",
-    "Placebo tablet",
-    "Placebo suspension"
-   ],
-   "summary": "This study aims to compare the efficacy of vericiguat versus placebo on change in n-terminal pro-brain natriuretic peptide (NTproBNP) from baseline to Week 16 of the Base Period. The primary hypothesis is that vericiguat is superior to placebo in reducing NT-proBNP at Week 16 of the Base Period.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 342
   },
   {
    "nct": "NCT05738486",
@@ -1131,6 +1200,26 @@
    "enrollment": 10
   },
   {
+   "nct": "NCT05925803",
+   "title": "Determine Effectiveness of Anifrolumab In SYstemic Sclerosis (DAISY)",
+   "acronym": "DAISY",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "AstraZeneca",
+   "conditions": [
+    "Systemic Sclerosis",
+    "Scleroderma"
+   ],
+   "interventions": [
+    "Anifrolumab (blinded)",
+    "Placebo (blinded)",
+    "Anifrolumab (unblinded, open label)"
+   ],
+   "summary": "The purpose of this study is to evaluate the efficacy and safety of treatment with subcutaneous anifrolumab versus placebo in adult participants with systemic sclerosis. The target population for this study includes patients who meet the 2013 American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) classification for systemic sclerosis, either limited or diffuse cutaneous subsets, with a disease duration of less than 6 years from first non-Raynaud's phenomenon symptom.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 314
+  },
+  {
    "nct": "NCT05929066",
    "title": "A Study of Retatrutide (LY3437943) in Participants Who Have Obesity or Overweight",
    "acronym": "TRIUMPH-1",
@@ -1150,85 +1239,6 @@
    "lastUpdate": "2026-08-21",
    "sponsor": "Eli Lilly and Company",
    "enrollment": 2335
-  },
-  {
-   "nct": "NCT05929768",
-   "title": "Shorter Chemo-Immunotherapy Without Anthracycline Drugs for Early-Stage Triple Negative Breast Cancer",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "SWOG Cancer Research Network",
-   "conditions": [
-    "Anatomic Stage I Breast Cancer AJCC v8",
-    "Anatomic Stage II Breast Cancer AJCC v8",
-    "Anatomic Stage IIIA Breast Cancer AJCC v8",
-    "Anatomic Stage IIIB Breast Cancer AJCC v8",
-    "Early Stage Triple-Negative Breast Carcinoma"
-   ],
-   "interventions": [
-    "Biospecimen Collection",
-    "Carboplatin",
-    "Cyclophosphamide",
-    "Docetaxel",
-    "Doxorubicin",
-    "Paclitaxel",
-    "Pembrolizumab",
-    "Quality-of-Life Assessment",
-    "Questionnaire Administration",
-    "Surgical Procedure"
-   ],
-   "summary": "This phase III trial compares the effects of shorter chemotherapy (chemo)-immunotherapy without anthracyclines to usual chemo-immunotherapy for the treatment of early-stage triple negative breast cancer. Paclitaxel is in a class of medications called anti-microtubule agents. It stops cancer cells from growing and dividing and may kill them. Carboplatin is in a class of medications known as platinum-containing compounds. It works in a way similar to the anticancer drug cisplatin, but may be better tolerated than cisplatin. Carboplatin works by killing, stopping or slowing the growth of cancer c",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 2400
-  },
-  {
-   "nct": "NCT06067503",
-   "title": "Biomarkers to Detect Endocrine Therapy Resistance",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "University of Wisconsin, Madison",
-   "conditions": [
-    "Metastatic Cancer",
-    "Breast Cancer",
-    "Lobular Breast Carcinoma"
-   ],
-   "interventions": [
-    "18F-fluorofuranylnorprogesterone",
-    "Liquid Biopsy",
-    "Positron Emission Tomography/Computed Tomography"
-   ],
-   "summary": "This pilot observational study is being done to identify possible biomarkers of response to endocrine therapy in patients with ER/PR+ metastatic lobular breast cancer (LBC) starting new endocrine therapy. 18F-fluorofuranylnorprogesterone Positron Emission Tomography/Computed Tomography (FFNP-PET/CT) and liquid biopsies will be performed at baseline and after 4 weeks of treatment. Baseline levels and dynamic on-treatment changes in estrogen signaling as measured by FFNP-PET/CT and circulating tumor cell (CTC) liquid biopsy will be correlated with clinical response to endocrine therapy and progr",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 8
-  },
-  {
-   "nct": "NCT06096844",
-   "title": "Chemotherapy Combined With Immunotherapy Versus Immunotherapy Alone for Older Adults With Stage IIIB-IV Lung Cancer, The ACHIEVE Trial",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Advanced Lung Non-Small Cell Carcinoma",
-    "Stage IIIB Lung Cancer AJCC v8",
-    "Stage IIIC Lung Cancer AJCC v8",
-    "Stage IV Lung Cancer AJCC v8"
-   ],
-   "interventions": [
-    "Carboplatin",
-    "Computed Tomography",
-    "Magnetic Resonance Imaging",
-    "Nab-paclitaxel",
-    "Paclitaxel",
-    "Pembrolizumab",
-    "Pemetrexed",
-    "Positron Emission Tomography",
-    "Questionnaire Administration"
-   ],
-   "summary": "This phase III trial compares the effect of adding chemotherapy to immunotherapy (pembrolizumab) versus immunotherapy alone in treating patients with stage IIIB-IV lung cancer. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Chemotherapy drugs work in different ways to stop the growth of tumor cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Giving pembrolizumab and chemotherapy may help stabilize lung",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 304
   },
   {
    "nct": "NCT06124157",
@@ -1268,23 +1278,22 @@
    "enrollment": 222
   },
   {
-   "nct": "NCT06131437",
-   "title": "A Research Study to See How Well CagriSema Compared to Tirzepatide Helps People With Obesity Lose Weight",
+   "nct": "NCT06126380",
+   "title": "Long-Term Safety and Efficacy of Tegoprubart in Kidney Transplant Recipients",
    "acronym": null,
-   "status": "COMPLETED",
-   "phase": "PHASE3",
-   "sponsor": "Novo Nordisk A/S",
+   "status": "ENROLLING_BY_INVITATION",
+   "phase": "PHASE2",
+   "sponsor": "Eledon Pharmaceuticals",
    "conditions": [
-    "Obesity"
+    "Kidney Transplant Rejection"
    ],
    "interventions": [
-    "Cagrilintide",
-    "Semaglutide",
-    "Tirzepatide"
+    "AT-1501",
+    "Tacrolimus"
    ],
-   "summary": "This study will look at how well CagriSema compared to Tirzepatide helps people lower their body weight. CagriSema is a new investigational medicine developed by Novo Nordisk that combines Cagrilintide and Semaglutide. CagriSema is not yet being prescribed by doctors. Participant will get injections once a week throughout the treatment period. Participant will inject the study medicine under the skin with a pen injector in the thigh, stomach, or upper arm. After a first low dose, the study medicine will be gradually increased until reaching the planned dose (2.4 mg CagriSema or 15 mg Tirzepati",
-   "lastUpdate": "2026-12-11",
-   "enrollment": 809
+   "summary": "This study will evaluate the long term safety and efficacy of AT-1501 (tegoprubart) compared with tacrolimus in patients undergoing kidney transplantation.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 132
   },
   {
    "nct": "NCT06172296",
@@ -1327,8 +1336,27 @@
     "Vincristine"
    ],
    "summary": "This phase III trial tests how well the addition of dinutuximab to Induction chemotherapy along with standard of care surgical resection of the primary tumor, radiation, stem cell transplantation, and immunotherapy works for treating children with newly diagnosed high-risk neuroblastoma. Dinutuximab is a monoclonal antibody that binds to a molecule called GD2, which is found on the surface of neuroblastoma cells, but is not present on many healthy or normal cells in the body. When dinutuximab binds to the neuroblastoma cells, it helps signal the immune system to kill the tumor cells. This help",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 478
+  },
+  {
+   "nct": "NCT06274528",
+   "title": "DORA and LP in Alzheimer's Disease Biomarkers",
+   "acronym": null,
+   "status": "RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "University of Minnesota",
+   "conditions": [
+    "Alzheimer Disease"
+   ],
+   "interventions": [
+    "Lemborexant 10 mg",
+    "Lemborexant 20mg",
+    "Placebo"
+   ],
+   "summary": "The purpose of this study is to see if the sleep aid, lemborexant, can decrease the amount of amyloid-beta and tau in the blood. Amyloid-beta and tau are proteins involved in the disease process leading to Alzheimer's disease.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 201
   },
   {
    "nct": "NCT06303193",
@@ -1344,7 +1372,7 @@
     "pacritinib"
    ],
    "summary": "Background:\n\nMyelodysplastic syndrome (MDS) and myelodysplastic/myeloproliferative neoplasm (MDS/MPN) are blood disorders that can cause serious complications in children and adults. MDS and MDS/MPN can also progress to acute myeloid leukemia. Treatments for these disorders are risky and not always effective. Better treatments are needed.\n\nObjective:\n\nTo test a study drug (pacritinib) in adults and children with MDS or MDS/MPN.\n\nEligibility:\n\nChildren (aged 12 to 17 years) and adults (aged 18 years and older) with MDS or MDS/MPN.\n\nDesign:\n\nParticipants will be screened. They will have a physic",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 160
   },
   {
@@ -1388,7 +1416,7 @@
     "Vincristine"
    ],
    "summary": "This phase II trial tests the addition of venetoclax and/or blinatumomab to usual chemotherapy for treating infants with newly diagnosed acute lymphoblastic leukemia (ALL) with a KMT2A gene rearrangement (KMT2A-rearranged \\[R\\]) or without a KMT2A gene rearrangement (KMT2A-germline \\[G\\]). Venetoclax is in a class of medications called B-cell lymphoma-2 (Bcl-2) inhibitors. It may stop the growth of cancer cells by blocking Bcl-2, a protein needed for cancer cell survival. Blinatumomab is a monoclonal antibody that may interfere with the ability of cancer cells to grow and spread. Chemotherapy ",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 153
   },
   {
@@ -1409,64 +1437,64 @@
    "enrollment": 104
   },
   {
-   "nct": "NCT06393374",
-   "title": "Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did Not Achieve pCR (MK-2870-012)",
+   "nct": "NCT06345729",
+   "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
    "acronym": null,
    "status": "RECRUITING",
    "phase": "PHASE3",
    "sponsor": "Merck Sharp & Dohme LLC",
    "conditions": [
-    "Triple-Negative Breast Cancer"
+    "Non-small Cell Lung Cancer"
    ],
    "interventions": [
-    "Pembrolizumab",
-    "Sacituzumab tirumotecan",
-    "Capecitabine"
+    "Calderasib",
+    "Placebo",
+    "Pembrolizumab"
    ],
-   "summary": "This is a randomized, open-label study comparing the efficacy and safety of adjuvant sacituzumab tirumotecan (MK-2870) in combination with pembrolizumab compared to treatment of physician's choice (TPC) in participants with triple-negative breast cancer (TNBC) who received neoadjuvant therapy and did not achieve a pathological complete response (pCR) at surgery. The primary objective is to compare sacituzumab tirumotecan plus pembrolizumab to TPC (pembrolizumab or pembrolizumab plus capecitabine) with respect to invasive disease-free survival (iDFS) per investigator assessment. It is hypothesi",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 1530
+   "summary": "This is a study evaluating the efficacy and safety of calderasib with pembrolizumab as first-line treatment in participants with locally advanced or metastatic non-small cell lung cancer (NSCLC) with identified Kirsten rat sarcoma viral oncogene homolog G12C (KRAS G12C) mutation and programmed cell death ligand 1 (PD-L1) tumor proportion score (TPS) ≥50%. There is one primary study hypothesis:\n\nCombination of calderasib and pembrolizumab is superior to placebo plus pembrolizumab with respect to progression free survival (PFS) per Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 348
   },
   {
-   "nct": "NCT06452277",
-   "title": "A Study to Learn More About How Well Sevabertinib Works and How Safe it is Compared With Standard Treatment, in Participants Who Have Advanced Non-small Cell Lung Cancer (NSCLC) With Mutations of the Human Epidermal Growth Factor Receptor 2 (HER2)",
-   "acronym": "SOHO-02",
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Bayer",
-   "conditions": [
-    "Advanced Non-small Cell Lung Cancer, HER2 Mutation"
-   ],
-   "interventions": [
-    "Sevabertinib",
-    "Pembrolizumab",
-    "Cisplatin",
-    "Carboplatin",
-    "Pemetrexed"
-   ],
-   "summary": "Researchers are looking for a better way to treat people who have advanced non-small cell lung cancer (NSCLC) with specific genetic changes called human epidermal growth factor receptor 2 (HER2) mutations. Advanced NSCLC means lung cancer that has spread nearby or to other parts of the body or is unlikely to be controlled with current treatments. HER2 is a protein that helps cells to grow and divide. Sometimes, cancer cells have a damaged HER2 gene. This is called a mutation. This mutation can lead to an abnormal HER2 protein which may cause cancer cells to grow and divide too quickly.\n\nThe st",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 444
-  },
-  {
-   "nct": "NCT06523673",
-   "title": "Stereotactic Body Radiotherapy for Oligo-Progression Metastatic Non-Small Cell Lung Cancer",
-   "acronym": "OPPRESS",
+   "nct": "NCT06497556",
+   "title": "A Study Evaluating the Efficacy and Safety of Divarasib Versus Sotorasib or Adagrasib in Participants With Previously Treated KRAS G12C-positive Advanced or Metastatic Non-Small Cell Lung Cancer",
+   "acronym": "Krascendo 1",
    "status": "ACTIVE_NOT_RECRUITING",
    "phase": "PHASE3",
-   "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+   "sponsor": "Hoffmann-La Roche",
    "conditions": [
-    "Metastatic Non-Small Cell Lung Cancer",
-    "NSCLC Stage IV",
-    "OligoProgressive Metastatic Disease"
+    "Non-Small Cell Lung Cancer",
+    "KRAS G12C Lung Cancer"
    ],
    "interventions": [
-    "Stereotactic Body Radiotherapy",
-    "second-line systemic therapy"
+    "Divarasib",
+    "Sotorasib",
+    "Adagrasib"
    ],
-   "summary": "The goal of this clinical trial is to learn if Stereotactic Body Radiotherapy (SBRT) can treat the oligo-progressive metastatic non-small cell lung cancer (NSCLC) after first-line chemotherapy. The main questions it aims to answer are:\n\nDoes SBRT improve progression-free survival in oligo-progressive metastatic non-small cell lung cancer after first-line chemotherapy? Does SBRT improve overall survival and quality of life in oligo-progressive metastatic non-small cell lung cancer after first-line chemotherapy?\n\nResearchers will compare SBRT in combination with standard of care (SOC) and SOC on",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 104
+   "summary": "The purpose of this study is to assess the safety and efficacy of divarasib compared to locally approved KRAS G12C inhibitors (sotorasib or adagrasib) in participants with KRAS G12C-positive (KRAS G12C +) advanced or metastatic non-small cell lung cancer (NSCLC).",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 338
+  },
+  {
+   "nct": "NCT06519370",
+   "title": "FDA018-ADC vs Investigator's Choice Chemotherapy to Treat Locally Advanced, Recurrent or Metastatic Triple-negative Breast Cancer",
+   "acronym": null,
+   "status": "ACTIVE_NOT_RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "Shanghai Fudan-Zhangjiang Bio-Pharmaceutical Co., Ltd.",
+   "conditions": [
+    "Triple Negative Breast Cancer"
+   ],
+   "interventions": [
+    "FDA018-ADC",
+    "Eribulin",
+    "Capecitabine",
+    "Gemcitabine",
+    "Vinorelbine"
+   ],
+   "summary": "This is a Phase III, randomized, open-label, 2-arm, multicentre, international study assessing the efficacy and safety of FDA018-ADC compared with Investigator's Choice Chemotherapy(ICC) in participants with locally recurrent inoperable or metastatic Triple-negative Breast Cancer(TNBC) who are resistant to, or recurring during or after taxane therapy.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 350
   },
   {
    "nct": "NCT06528405",
@@ -1508,25 +1536,6 @@
    "enrollment": 370
   },
   {
-   "nct": "NCT06584916",
-   "title": "A Study of Orforglipron for the Maintenance of Body Weight Reduction in Participants Who Have Obesity or Overweight With Weight-Related Comorbidities (ATTAIN-MAINTAIN)",
-   "acronym": null,
-   "status": "COMPLETED",
-   "phase": "PHASE3",
-   "sponsor": "Eli Lilly and Company",
-   "conditions": [
-    "Obesity",
-    "Overweight"
-   ],
-   "interventions": [
-    "Orforglipron",
-    "Placebo"
-   ],
-   "summary": "The main purpose of this study was to evaluate the efficacy and safety of orforglipron on maintenance of body weight reduction in participants who previously completed treatment with injectable tirzepatide (Zepbound) or injectable semaglutide (Wegovy) in the SURMOUNT-5 trial (NCT05822830).",
-   "lastUpdate": "2026-12-11",
-   "enrollment": 376
-  },
-  {
    "nct": "NCT06694454",
    "title": "Neoadjuvant Inhaled Azacytidine With Platinum-Based Chemotherapy and Durvalumab (MEDI4736) - a Combined Epigenetic-Immunotherapy (AZA-AEGEAN) Regimen for Operable Early-Stage Non-Small Cell Lung Cancer (NSCLC)",
    "acronym": null,
@@ -1550,48 +1559,8 @@
     "pemetrexed"
    ],
    "summary": "Background:\n\nLung cancer is the leading cause of cancer-related death worldwide. Non-small cell lung cancer (NSCLC) is the most common type of lung cancer. Surgery to remove the tumors is the standard treatment for people diagnosed with early stages of NSCLC. Despite complete removal of these tumors, many recur (happen again). An FDA-approved drug combination to treat early-stage NSCLC prior to the surgery is durvalumab plus standard chemotherapy. The FDA approved infusion drug azacytidine \\[AZA\\] is used to treat several diseases because it can rapidly kill dividing cells (including cancer ce",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 60
-  },
-  {
-   "nct": "NCT06731894",
-   "title": "Phytocannabinoids for Reducing Chronic Chemotherapy-Induced Peripheral Neuropathy in Breast and Colon Cancer Survivors",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "City of Hope Medical Center",
-   "conditions": [
-    "Breast Carcinoma",
-    "Chemotherapy-Induced Peripheral Neuropathy",
-    "Colon Carcinoma"
-   ],
-   "interventions": [
-    "Biospecimen Collection",
-    "Cannabidiol",
-    "Dronabinol",
-    "Placebo Administration",
-    "Survey Administration"
-   ],
-   "summary": "This phase II trials evaluates how well different types of phytocannabinoids (cannabidiol \\[CBD\\] versus tetrahydrocannabinol \\[THC\\] and CBD formulation \\[THC:CBD\\]) work to reduce chronic chemotherapy-induced peripheral neuropathy among breast and colon cancer survivors. Chemotherapy induced peripheral neuropathy is a set of symptoms that includes pain, tingling, numbness and motor weakness caused by certain types of chemotherapy treatment. Phytocannabinoids are compounds made by the cannabis plant, such as THC and CBD, that have been found to be an effective treatment for chronic pain. Phyt",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 120
-  },
-  {
-   "nct": "NCT06830629",
-   "title": "A Phase 2 Study of MZE829 in Adults With APOL1 Kidney Disease",
-   "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "Maze Therapeutics",
-   "conditions": [
-    "Proteinuric Kidney Disease"
-   ],
-   "interventions": [
-    "MZE829"
-   ],
-   "summary": "The purpose of this study is to evaluate the safety, tolerability, and effect on Albuminuria of MZE829 in Adults with APOL1 Kidney Disease.",
-   "lastUpdate": "2026-12-09",
-   "enrollment": 74
   },
   {
    "nct": "NCT06833190",
@@ -1651,6 +1620,26 @@
    "enrollment": 300
   },
   {
+   "nct": "NCT06885268",
+   "title": "Noradrenaline Versus Standard Blood Pressure Management for Perioperative Hypotension in Non-cardiac Surgery",
+   "acronym": "HYP-NOR",
+   "status": "RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "Jagiellonian University",
+   "conditions": [
+    "Blood Pressure Management",
+    "Intraoperative Hypotension",
+    "Non-cardiac Surgery"
+   ],
+   "interventions": [
+    "noradrenaline infusion for management blood pressure",
+    "standard blood pressure management"
+   ],
+   "summary": "The effect of noradrenaline infusion versus standard blood pressure management on perioperative HYPotension in NOn-caRdiac surgery.\n\nThe study aims to determine whether perioperative noradrenaline infusion is superior to standard blood pressure management for the occurrence of perioperative hypotension.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 750
+  },
+  {
    "nct": "NCT06917911",
    "title": "Testing the Addition of Venetoclax or Gemtuzumab Ozogamicin (GO) to Usual Treatment Regimen (Cytarabine and Daunorubicin, \"7+3\") for Core Binding Factor Acute Myeloid Leukemia (CBF-AML) to Improve Response (A MYELOMATCH Treatment Trial)",
    "acronym": null,
@@ -1673,23 +1662,6 @@
    "summary": "This phase II MYELOMATCH treatment trial compares the effect of venetoclax to gemtuzumab ozogamicin, when given with cytarabine and daunorubicin (\"7+3\" regimen), for the treatment of patients with core binding factor acute myeloid leukemia (CBF-AML). Venetoclax is in a class of medications called B-cell lymphoma-2 (BCL-2) inhibitors. It may stop the growth of cancer cells by blocking Bcl-2, a protein needed for cancer cell survival. Gemtuzumab ozogamicin is a monoclonal antibody, called gemtuzumab, linked to an antitumor antibiotic drug, called ozogamicin. Gemtuzumab is a form of targeted ther",
    "lastUpdate": "2026-12-14",
    "enrollment": 162
-  },
-  {
-   "nct": "NCT06931717",
-   "title": "A Clinical Study to Assess the Efficacy of Adjuvant Immunotherapy With Cemiplimab in Patients With Surgically Removed Non-small Cell Lung Cancer Who Have Not Received Prior Chemotherapy",
-   "acronym": "ARCH",
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "ETOP IBCSG Partners Foundation",
-   "conditions": [
-    "Non-Small Cell Lung Cancer"
-   ],
-   "interventions": [
-    "Cemiplimab"
-   ],
-   "summary": "ARCH is a randomised, stratified, multicentre, phase III trial. Protocol treatment consists of cemiplimab, 350 mg i.v., every 3 weeks, for 4 cycles, followed by 700 mg i.v., every 6 weeks for 6 cycles or until relapse or unacceptable toxicities, whichever occurs first. The primary objective of the study is to determine the efficacy of adjuvant cemiplimab, as measured by disease-free survival, in patients without prior adjuvant platinum-based chemotherapy, compared to observation without adjuvant treatment. The primary objective will be assessed in patients with tumours with centrally confirmed",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 390
   },
   {
    "nct": "NCT06934720",
@@ -1715,131 +1687,22 @@
    "enrollment": 100
   },
   {
-   "nct": "NCT06937229",
-   "title": "A Study to Evaluate the Long-term Efficacy and Safety of KarXT + KarX-EC for Agitation in Alzheimer's Disease (ADAGIO-3)",
+   "nct": "NCT07085039",
+   "title": "Ruxolitinib in Previously Treated Idiopathic Multicentric Castleman Disease",
    "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Bristol-Myers Squibb",
-   "conditions": [
-    "Alzheimer Disease",
-    "Agitation"
-   ],
-   "interventions": [
-    "KarXT",
-    "KarX-EC"
-   ],
-   "summary": "The purpose of this study is to evaluate the long-term efficacy and safety of combined formulation of xanomeline tartrate/trospium chloride in an immediate release (IR) capsule (KarXT) and xanomeline enteric capsules (KarX-EC) in participants with agitation associated with Alzheimer's Disease who completed the parent studies CN012-0023 or CN012-0024.",
-   "lastUpdate": "2026-12-02",
-   "enrollment": 650
-  },
-  {
-   "nct": "NCT06966700",
-   "title": "A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032)",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Breast Neoplasms",
-    "Triple Negative Breast Neoplasms",
-    "HR Low-Positive/HER2-Negative Breast Neoplasms"
-   ],
-   "interventions": [
-    "Sacituzumab tirumotecan",
-    "Pembrolizumab",
-    "Rescue Medication",
-    "Carboplatin",
-    "Paclitaxel",
-    "Doxorubicin",
-    "Epirubicin",
-    "Cyclophosphamide",
-    "Capecitabine",
-    "Olaparib"
-   ],
-   "summary": "Researchers are looking for new ways to treat types of breast cancer that are both:\n\n* High-risk, which means the cancer may have a higher chance of getting worse or coming back after treatment\n* Early-stage, which means the cancer is in the breast or the lymph nodes around the breast The 2 types of breast cancer in this study are triple-negative breast cancer (TNBC) and hormone receptor (HR)-low positive/human epidermal growth factor receptor-2 (HER2) negative breast cancer. These cancers have zero or a low amount of a protein called HER2 and other proteins that attach to the hormones estroge",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 2400
-  },
-  {
-   "nct": "NCT06976216",
-   "title": "A Study to Evaluate the Efficacy and Safety of KarXT + KarX-EC for Cognitive Impairment in Alzheimer's Disease",
-   "acronym": "MINDSET 1",
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Bristol-Myers Squibb",
-   "conditions": [
-    "Alzheimer's Disease"
-   ],
-   "interventions": [
-    "KarXT",
-    "KarX-EC",
-    "Placebo"
-   ],
-   "summary": "The purpose of this study is to evaluate the efficacy and safety of KarXT + KarX-EC for cognitive impairment in Alzheimer's Disease",
-   "lastUpdate": "2026-12-02",
-   "enrollment": 586
-  },
-  {
-   "nct": "NCT06998407",
-   "title": "ORION-1: Study of AVZO-023 as a Single Agent and in Combination With AVZO-021, and/or Endocrine Therapy in Advanced Solid Tumors",
-   "acronym": "AVZO-023-1001",
-   "status": "RECRUITING",
-   "phase": "PHASE1, PHASE2",
-   "sponsor": "Avenzo Therapeutics, Inc.",
-   "conditions": [
-    "HR+/HER2- Breast Cancer",
-    "HR+, HER2-, Advanced Breast Cancer"
-   ],
-   "interventions": [
-    "AVZO-021",
-    "Fulvestrant",
-    "Letrozole",
-    "AVZO-023"
-   ],
-   "summary": "This study, the first clinical trial of AVZO-023, aims to determine the safety, tolerability, pharmacokinetics (PK), pharmacodynamics, maximum tolerated dose, and anti-tumor effects of AVZO-023 in patients with advanced solid tumors. AVZO-023 is an oral medication that inhibits cyclin-dependent kinase 4 (CDK4).",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 380
-  },
-  {
-   "nct": "NCT07017179",
-   "title": "This is a Multi-centre, Multi-drug, Platform Study in Chinese Participants Living With Obesity / Overweight",
-   "acronym": null,
-   "status": "COMPLETED",
-   "phase": "PHASE2",
-   "sponsor": "AstraZeneca",
-   "conditions": [
-    "Obesity/Overweight"
-   ],
-   "interventions": [
-    "AZD6234",
-    "Placebo",
-    "AZD9550",
-    "Plocebo",
-    "AZD6234 in combination with AZD9550",
-    "Placebo"
-   ],
-   "summary": "This study is to assess the safety and tolerability, PK characterisation, efficacy, and immunogenicity of the study intervention, and it allows assessment of the monotherapy or combination therapy of AZD6234 and AZD9550 in different sub-studies.",
-   "lastUpdate": "2026-12-11",
-   "enrollment": 16
-  },
-  {
-   "nct": "NCT07057791",
-   "title": "Phase II Study of Platinum/Etoposide Plus Ivonescimab for Extensive-Stage Small Cell Lung Cancer",
-   "acronym": "PrE0510",
    "status": "RECRUITING",
    "phase": "PHASE2",
-   "sponsor": "PrECOG, LLC.",
+   "sponsor": "University of Pennsylvania",
    "conditions": [
-    "Extensive Stage Lung Small Cell Cancer"
+    "Castleman's Disease (CD)",
+    "Idiopathic Multicentric Castleman&#39;s Disease"
    ],
    "interventions": [
-    "Ivonescimab 10 mg/kg",
-    "Ivonescimab 20 mg/kg"
+    "Ruxolitinib"
    ],
-   "summary": "Participants must have received 1 cycle of standard chemotherapy (chemotherapy received whether participate in the study or not) for Extensive Stage Small Cell Lung Cancer (ES-SCLC) and are ≥ 18 years of age. Eligible participants will be randomized to receive ivonescimab 10 milligrams per kilogram (mg/kg) or ivonescimab 20 mg/kg in combination with carboplatin and etoposide.\n\nIvonescimab is a type of drug called a bispecific antibody. Antibodies are proteins that specifically recognize and bind to other types of proteins called antigens. Antibodies and antigens can work together to help the i",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 60
+   "summary": "The research study is being done to look at the effects of ruxolitinib in adults with idiopathic Multicentric Castleman Disease (iMCD) that has not gotten better from taking siltuximab or tocilizumab, or who cannot take those medications.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 14
   },
   {
    "nct": "NCT07142954",
@@ -1876,43 +1739,6 @@
    "enrollment": 32
   },
   {
-   "nct": "NCT07188805",
-   "title": "A Study to Learn More About How Well Finerenone Works, How Safe it is, and How it Moves Into, Through, and Out of the Body Compared to Placebo When Taken With Standard Treatment in Children With Heart Failure and Left Ventricular Systolic Dysfunction",
-   "acronym": "FIORE",
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Bayer",
-   "conditions": [
-    "Left Ventricular Systolic Dysfunction",
-    "Heart Failure (Pediatric)"
-   ],
-   "interventions": [
-    "Finerenone (Kerendia, BAY94-8862)",
-    "Placebo"
-   ],
-   "summary": "Researchers are looking for a better way to treat children who have heart failure with left ventricular systolic dysfunction (LVSD). Heart failure is a serious condition where the heart is unable to pump enough blood to meet the body's needs. This can lead to symptoms like shortness of breath, fatigue, and poor growth in children.\n\nThe study treatment, finerenone (also called BAY94-8862), works by blocking a protein involved in inflammation, scarring, and thickening of the heart and blood vessels. This may help the heart to pump blood more effectively. This is the first study to explore its us",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 111
-  },
-  {
-   "nct": "NCT07192952",
-   "title": "A Study to Learn More About How Safe Finerenone is, When it is Taken for a Longer Time With Standard Treatment, in Children and Young Adults With Heart Failure and Left Ventricular Systolic Dysfunction",
-   "acronym": "FIORELLO",
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Bayer",
-   "conditions": [
-    "Left Ventricular Systolic Dysfunction",
-    "Heart Failure (Pediatric)"
-   ],
-   "interventions": [
-    "Finerenone (Kerendia, BAY94-8862)"
-   ],
-   "summary": "Researchers are looking for a better way to treat children and young adults who have heart failure with left ventricular systolic dysfunction (LVSD). Heart failure with left ventricular systolic dysfunction (LVSD) is a condition where the left side of the heart is weak and struggles to pump blood effectively, leading to symptoms like shortness of breath, fatigue, and poor growth.\n\nThe study treatment, finerenone (also called BAY94-8862), is under development to treat newborns, children, and young adults with heart failure and LVSD. It works by blocking a protein that contributes to inflammatio",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 117
-  },
-  {
    "nct": "NCT07205601",
    "title": "Study of Intracerebroventricular Injections of Autologous Adipose-Derived Stem Cells (RB-ADSCs) in Participants With Mild-Moderate Alzheimer's Disease",
    "acronym": null,
@@ -1929,42 +1755,6 @@
    "summary": "The goal of this Phase 2 clinical trial is to learn if repeated dosing of RB-ADSC (an investigational autologous cell product obtained from participant's own adipose tissue) enhances the positive preliminary results seen in Phase 1 for the of treatment for mild to moderate Alzheimer's Disease in adults. The clinical trial will also continue to evaluate the safety of repeated dosing of RB-ADSC. This study will primarily evaluate the effects of repeated dosing of RB-ADSC on cognitive performance compared to placebo control. Participants will receive RB-ADSC every 2 months for a total of 6 doses.",
    "lastUpdate": "2026-12-07",
    "enrollment": 115
-  },
-  {
-   "nct": "NCT07220083",
-   "title": "A Study to Find Out if BI 764198 Helps Adults and Adolescents With a Kidney Condition Called Focal Segmental Glomerulosclerosis (FSGS)",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Boehringer Ingelheim",
-   "conditions": [
-    "Focal Segmental Glomerulosclerosis"
-   ],
-   "interventions": [
-    "BI 764198",
-    "Placebo"
-   ],
-   "summary": "PODOMOUNT-pFSGS\n\nThis study is open to adults and adolescents with a kidney condition called focal segmental glomerulosclerosis (FSGS). The purpose of this study is to find out whether a medicine called BI 764198 helps people with FSGS.\n\nParticipants are put into 2 groups randomly, which means by chance. Every participant has an equal chance of being in each group. One group takes BI 764198 tablets, and the other group takes placebo tablets. Placebo tablets look like BI 764198 tablets but do not contain any medicine.\n\nParticipants take a tablet once a day for up to 2 years. All participants al",
-   "lastUpdate": "2026-12-10",
-   "enrollment": 286
-  },
-  {
-   "nct": "NCT07222488",
-   "title": "A Clinical Study of MK-3120 in People With Bladder Cancer (MK-3120-003)",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE1, PHASE2",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Bladder Cancer",
-    "Urinary Bladder Neoplasms"
-   ],
-   "interventions": [
-    "MK-3120"
-   ],
-   "summary": "Researchers are looking for new ways to treat high-risk non-muscle invasive bladder cancer (HR NMIBC). NMIBC is cancer in the tissue that lines the inside of the bladder and has not spread to the bladder muscle or outside of the bladder. In standard treatment for HR NMIBC, doctors first remove the tumor with a procedure called transurethral resection of the bladder tumor (TURBT). Researchers want to learn if using MK-3120, the study medicine, can treat HR NMIBC after TURBT. The goal of this study is to learn about the safety of MK-3120 and if people tolerate it.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 45
   },
   {
    "nct": "NCT07268638",
@@ -1986,6 +1776,78 @@
    "enrollment": 60
   },
   {
+   "nct": "NCT07276880",
+   "title": "Preoperative Chemotherapy, Pembrolizumab and Low or High Dose RADiation in an Expansion Cohort of Node(+), Triple Negative Breast Cancer",
+   "acronym": "P-RAD(+)TN-DCT",
+   "status": "RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "UNC Lineberger Comprehensive Cancer Center",
+   "conditions": [
+    "Breast Cancer",
+    "Triple Negative Breast Cancer (TNBC)",
+    "HER2-Negative Breast Carcinoma",
+    "Node-positive Breast Cancer"
+   ],
+   "interventions": [
+    "Neoadjuvant Pembrolizumab",
+    "low dose neoadjuvant boost",
+    "High dose neoadjuvant boost"
+   ],
+   "summary": "This is a prospective radiation dose-finding, phase 2 expansion study of the Triple Negative (TN) cohort of the multicenter randomized study P-RAD (A Randomized Study of Preoperative Chemotherapy, Pembrolizumab and No, Low or High Dose RADiation in Node-Positive, HER2-Negative Breast Cancer; NCT04443348) that seeks to establish the optimal dose of radiation therapy (RT) to elicit an immune response when combined with immune checkpoint inhibitor (ICI) in breast cancer patients. Eligible subjects include women or men with operable, lymph node-positive, triple negative (TN) breast cancer who are ",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 32
+  },
+  {
+   "nct": "NCT07340541",
+   "title": "Evolutionary Clinical Trial for Novel Biomarker-Driven Therapies",
+   "acronym": "EVOLVE-BDT",
+   "status": "RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "UNC Lineberger Comprehensive Cancer Center",
+   "conditions": [
+    "Breast Cancer",
+    "Metastatic Breast Cancer",
+    "Triple Negative Breast Cancer",
+    "Estrogen-receptor-positive Breast Cancer",
+    "Hormone Receptor Negative Breast Carcinoma"
+   ],
+   "interventions": [
+    "SERD* + abemaciclib",
+    "SERD* + everolimus",
+    "SERD* + everolimus or capecitabine",
+    "SOC",
+    "Antiandrogen"
+   ],
+   "summary": "This is a multicenter, multi-arm, biomarker-stratified trial designed to evaluate biomarker-directed therapies in patients with estrogen receptor-positive/hormone receptor-negative (ER+/HR-) and triple-negative (TN) metastatic breast cancer (MBC). The trial integrates both retrospective and prospective data collection, including archival tumor tissue, medical record abstraction, and prospective tumor and blood sampling prior to initiation of protocol directed treatment. Based on biomarker subtype, participants will receive standard of care therapy. Liquid biopsy will be collected on Cycle 2 Da",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 700
+  },
+  {
+   "nct": "NCT07415031",
+   "title": "A Solid Tumor Study for Long Term Treatment of Cancer Patients Who Participated in Adagrasib Studies",
+   "acronym": null,
+   "status": "RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "Mirati Therapeutics Inc.",
+   "conditions": [
+    "Solid Tumors"
+   ],
+   "interventions": [
+    "Adagrasib",
+    "Pembrolizumab",
+    "Cetuximab",
+    "Pemetrexed",
+    "Docetaxel",
+    "Irinotecan",
+    "Leucovorin",
+    "Oxaliplatin",
+    "Fluorouracil"
+   ],
+   "summary": "This is an open-label, solid tumor, continuation, rollover trial which enrolls participants from ongoing BMS parent studies that evaluated adagrasib (MRTX849, BMS-986503) either as monotherapy or in combination with other cancer therapies in patients with non-small cell lung cancer (NSCLC), colorectal cancer (CRC) and other advanced solid tumors.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 170
+  },
+  {
    "nct": "NCT07459959",
    "title": "LiO-AD: Lithium Orotate in Alzheimers Disease Feasibility, Biomarker Engagement, and Clinical Response",
    "acronym": "LiO-AD",
@@ -2004,107 +1866,66 @@
    "enrollment": 40
   },
   {
-   "nct": "NCT07461961",
-   "title": "CORTISHOCK-P: Trial of Corticosteroids in Inflammation-Enriched Heart Failure Cardiogenic Shock",
-   "acronym": "CORTISHOCK-P",
-   "status": "RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "Brigham and Women's Hospital",
-   "conditions": [
-    "Cardiogenic Shock",
-    "Heart Failure",
-    "Inflammation"
-   ],
-   "interventions": [
-    "Methylprednisone",
-    "Standard of Care (SOC)"
-   ],
-   "summary": "This pilot study investigates whether giving a short course of intravenous corticosteroids (methylprednisolone) alongside standard medical care can help patients recovering from heart failure-related cardiogenic shock. Heart failure-related cardiogenic shock happens when chronic heart dysfunction causes poor blood circulation and congestion throughout the body. Often, this condition triggers severe inflammation, making it harder for the heart and other organs to recover, even when temporary mechanical heart pumps are used to support blood flow.\n\nThe study aims to see if reducing this inflammat",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 30
-  },
-  {
-   "nct": "NCT07513376",
-   "title": "A Clinical Trial of Adjuvant Intismeran (V940) With or Without Pembrolizumab Coformulated With Berahyaluronidase Alfa (MK-3475A) in High-Risk Stage I Non-Small Cell Lung Cancer (V940-014)",
-   "acronym": "INTerpath-014",
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Non-small Cell Lung Cancer"
-   ],
-   "interventions": [
-    "Intismeran",
-    "Pembrolizumab coformulated with berahyaluronidase alfa",
-    "Placebo"
-   ],
-   "summary": "Researchers are looking for new ways to treat high-risk, localized non-small cell lung cancer (NSCLC) that has been removed with surgery.\n\nPeople with high-risk, localized NSCLC are often treated with surgery. Researchers want to learn if participants can receive 1 or 2 trial treatments to help prevent NSCLC from coming back after surgery. One trial medicine is intismeran (also called V940/mRNA-4157) and the other is subcutaneous pembrolizumab (also called SC pembrolizumab and MK-3475A). Intismeran is designed to help a person's immune system attack their specific cancer. SC pembrolizumab is a",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 876
-  },
-  {
-   "nct": "NCT07541079",
-   "title": "A Study Evaluating Adherence, Tolerability, and Patient Reported Outcomes of Giredestrant in Participants With ER+/HER2- Early Breast Cancer Who Are Intolerant to Adjuvant Aromatase Inhibitor Therapy (novERA Breast Cancer)",
+   "nct": "NCT07491497",
+   "title": "A Phase 1/2 Study of TRI-611 in ALK-Positive NSCLC",
    "acronym": null,
    "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Genentech, Inc.",
+   "phase": "PHASE1, PHASE2",
+   "sponsor": "TRIANA Biomedicines, Inc.",
    "conditions": [
-    "Early Breast Cancer"
+    "ALK-positive NSCLC",
+    "ALK-Positive Lung Cancer",
+    "ALK-positive Non-small Cell Lung Cancer"
    ],
    "interventions": [
-    "Giredestrant"
+    "TRI-611"
    ],
-   "summary": "The purpose of this study is to understand treatment adherence and patient-reported outcomes of switching to giredestrant due to prior aromatase inhibitor (AI) intolerance. Giredestrant will be administered as adjuvant endocrine therapy for participants with low-, medium-, and high-risk, Stage I-III, histologically confirmed, estrogen receptor positive (ER+), human epidermal growth factor receptor 2 negative (HER2-), early breast cancer (eBC), as defined by the investigator. Participants will enroll if considered to be intolerant to a prior adjuvant AI therapy.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 300
+   "summary": "The goal of this clinical trial is to learn about the safety and recommended dose of TRI-611 when administered to adults with ALK-positive non-small cell lung cancer (NSCLC). The trial will also evaluate the antitumor activity of TRI-611 in adults with ALK-positive NSCLC.\n\nThe study will be conducted in two parts. The first part will examine different doses of TRI-611. The second part will look at how well TRI-611 works on ALK-positive NSCLC when administered to three groups of participants that differ based on what type of prior therapy they have received.\n\nIn this study participants will:\n\n*",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 160
   },
   {
-   "nct": "NCT07575932",
-   "title": "A Study of PF-08653945 and PF-08653944 in Adults With Overweight or Obesity",
-   "acronym": "SOLIS-1",
+   "nct": "NCT07524530",
+   "title": "Stem Cell Transplantation for Participants With Germline RUNX1 Associated Blood Cancers",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Core Binding Factor Alpha Subunits",
+    "Hematologic Neoplasms",
+    "Leukemia",
+    "Lymphoma"
+   ],
+   "interventions": [
+    "Cyclophosphamide",
+    "Busulfan",
+    "Fludarabine",
+    "Total Body Irradiation",
+    "Hematopoietic stem cells",
+    "Tacrolimus",
+    "Mycophenolate Mofetil"
+   ],
+   "summary": "Background:\n\nSome blood cancers can be caused by germline variants (changes) in a person s RUNX1 gene. Germline variants are genetic inherited changes a person is born with. Stem cell transplants are used to treat many diseases including blood cancers. Stem cell transplantation for patients with germline RUNX1 mutation driven blood cancers is standard of care and available in most major medical centers. The difference with this transplantation protocol is that it is prospective, only available to participants with germline RUNX1 variants and designed to determine the extent to which tailoring ",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 102
+  },
+  {
+   "nct": "NCT07565701",
+   "title": "Safety and Efficacy of a Phased Transition From Epogen to Three Times Weekly Oral Vadadustat for the Treatment of Anemia in Subjects Receiving In-Center Hemodialysis",
+   "acronym": "VOTE",
    "status": "ACTIVE_NOT_RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "Pfizer",
+   "phase": "PHASE3",
+   "sponsor": "Geoff Block",
    "conditions": [
-    "Overweight",
-    "Obesity",
-    "Overweight and/or Obesity",
-    "Overweight or Obesity",
-    "Overnutrition",
-    "Nutrition Disorders",
-    "Nutritional and Metabolic Diseases",
-    "Body Weight"
+    "Anemia Associated With Chronic Kidney Disease"
    ],
    "interventions": [
-    "PF-08653945",
-    "PF-08653944",
-    "Placebo"
+    "Epoetin alga (Epogen)/vadadustat"
    ],
-   "summary": "This study is being done to learn about the safety and effects of the study drugs, PF-08653945 and PF-08653944, when given alone or together for weight loss, compared to a placebo (a dummy drug that has no active ingredient in it).",
-   "lastUpdate": "2026-12-11",
-   "enrollment": 940
-  },
-  {
-   "nct": "NCT07589595",
-   "title": "A Study of Donanemab (LY3002813) in Participants With Early Cognitive Decline (TRAILBLAZER-ALZ 7)",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "Eli Lilly and Company",
-   "conditions": [
-    "Cognitive Dysfunction",
-    "Lewy Body Disease",
-    "Synucleinopathies",
-    "Amyloid"
-   ],
-   "interventions": [
-    "Donanemab",
-    "Placebo"
-   ],
-   "summary": "The main purpose of this study is to evaluate whether treatment with donanemab slows the progression of cognitive (how we think, learn, remember, pay attention, and make decisions) and functional (how we are able to perform daily activities) decline. For each participant, the study will last one and a half years.",
-   "lastUpdate": "2026-12-03",
-   "enrollment": 350
+   "summary": "The goal of this study is to assess if patients can be retained on long-term vadadustat therapy (and thus potentially benefit from the favorable safety profile) by incorporating a phased transition from Epogen to three times per week vadadustat (TIW-V), reducing the likelihood of GI intolerance through use of a lower vadadustat starting dose, and also reducing or eliminating the initial reduction in hemoglobin through the maintenance of low dose Epogen until target hemoglobin stability is achieved on a tolerable dose of TIW-V.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 100
   },
   {
    "nct": "NCT07592000",
@@ -2240,45 +2061,51 @@
     "Cognitive Training"
    ],
    "summary": "Background:\n\nNormal aging, as well as dementias such as Alzheimer s disease, can cause changes in the brain that affect memory, attention, and thinking. Researchers want to know if regular mental tasks (cognitive training) can improve brain function in older adults. They also want to know if psilocybin, a compound found in certain mushrooms, can further support improved brain function.\n\nObjective:\n\nTo learn how regular cognitive training, with or without psilocybin, can improve brain health in older adults.\n\nEligibility:\n\nPeople aged 65 years and older with mild cognitive impairment or early-s",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 200
   },
   {
-   "nct": "NCT07722611",
-   "title": "A Clinical Trial of Bomedemstat in Participants With Polycythemia Vera (MK-3543-025).",
-   "acronym": null,
+   "nct": "NCT07756294",
+   "title": "Restoring Vascular and Insulin Function To Augment Anti-Amyloid Therapy in Alzheimer's Disease",
+   "acronym": "REVITAA-ALZ",
    "status": "RECRUITING",
-   "phase": "PHASE2, PHASE3",
-   "sponsor": "Merck Sharp & Dohme LLC",
+   "phase": "PHASE2",
+   "sponsor": "Wake Forest University Health Sciences",
    "conditions": [
-    "Polycythemia Vera"
+    "Alzheimer Disease"
    ],
    "interventions": [
-    "Bomedemstat",
-    "Ruxolitinib",
-    "Ropeginterferon alfa-2b"
+    "Empagliflozin",
+    "Insulin",
+    "Insulin Placebo",
+    "Empagliflozin Placebo"
    ],
-   "summary": "Researchers are looking for new ways to treat polycythemia vera (PV). People with PV may receive treatment to lower the number of red blood cells in the blood, but the usual treatments may not work for everyone. Researchers want to learn if a trial medicine called bomedemstat, also called MK-3543, can treat PV. In this study, researchers will compare bomedemstat to 2 usual treatments for PV.\n\nThe goal of this study is to learn if more participants who take bomedemstat reach healthy blood cell counts and avoid major health problems from PV, compared to those who receive a usual treatment.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 380
+   "summary": "The purpose of this study is to find out what effects (good and bad) the study medications (insulin or Empagliflozin) have on adults with mild memory impairment or early Alzheimer's disease who are clinically prescribed an anti-amyloid therapy compared to placebo.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 30
   },
   {
-   "nct": "NCT07754461",
-   "title": "A Study to Test Whether Survodutide Helps People With Type 2 Diabetes Control Their Blood Sugar",
+   "nct": "NCT07756840",
+   "title": "Combination Bevacizumab and PRGN-2012 in Adults With Recurrent Respiratory Papillomatosis (RRP)",
    "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Boehringer Ingelheim",
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "National Cancer Institute (NCI)",
    "conditions": [
-    "Type 2 Diabetes"
+    "Respiratory Recurrent Papillomatosis (RRP)",
+    "Human Papillomavirus (HPV)",
+    "Papillomavirus Infection",
+    "Laryngeal Diseases",
+    "Tracheal Diseases",
+    "Respiratory Tract Neoplasm"
    ],
    "interventions": [
-    "Placebo",
-    "Survodutide"
+    "PRGN-2012",
+    "Bevacizumab"
    ],
-   "summary": "This study aims to find out whether a study medicine called survodutide helps people control their blood sugar. Adults who live with type 2 diabetes and with a body mass index (BMI) of 23 kg/m2 or higher can join.\n\nThe study has 3 parts. In each part the study compares survodutide with placebo. Survodutide is being developed to treat several health problems including type 2 diabetes. Placebo looks like survodutide but does not contain any medicine.\n\nDepending on a person's diabetes treatment, a person will be assigned either to\n\n* Part A: healthy eating and physical activity\n* Part B: diabetes",
-   "lastUpdate": "2026-12-10",
-   "enrollment": 600
+   "summary": "Background:\n\nRecurrent respiratory papillomatosis (RRP) is a rare disease that causes wart-like growths called papillomas to grow in the airway, most often in the voice box, windpipe, or lungs. These growths can make it hard to speak or breathe. Surgery can remove the papillomas, but they often come back. In some cases, they can become cancerous.\n\nObjective:\n\nThis study istesting whether two treatments used together (PRGN-2012, a vaccine-based treatment and bevacizumab, a drug that affects blood vessel growth) can help control RRP and reduce the chance that papillomas will grow back.\n\nEligibil",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 50
   },
   {
    "nct": "NCT07757204",
@@ -2294,81 +2121,53 @@
     "buntanetap/posiphen"
    ],
    "summary": "This study will examine the long-term safety of buntanetap in participants with AD who have participated in a prior study of buntanetap in AD.",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 400
   },
   {
-   "nct": "NCT07792954",
-   "title": "A Study to Learn About the Study Medicine Called PF-08653944 Taken Once-Weekly Compared to Placebo in Chinese Adults With Overweight or Obesity",
-   "acronym": null,
+   "nct": "NCT07777822",
+   "title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
+   "acronym": "RASolve 308",
    "status": "RECRUITING",
    "phase": "PHASE3",
-   "sponsor": "Pfizer",
-   "conditions": [
-    "Obesity",
-    "Overweight"
-   ],
-   "interventions": [
-    "Berobenatide",
-    "Placebo"
-   ],
-   "summary": "Overweight and obesity are long-term health conditions that can increase the risk of serious health problems, including heart disease, type 2 diabetes, and other medical conditions.\n\nThe purpose of this study is to learn whether berobenatide is safe and effective for adults in China who have overweight or obesity. Researchers will compare berobenatide with a placebo, which looks like the study treatment but does not contain active medicine.\n\nPeople may be able to participate if they are adults with obesity or if they have overweight together with certain weight-related health conditions. Some ",
-   "lastUpdate": "2026-12-11",
-   "enrollment": 300
-  },
-  {
-   "nct": "NCT07794774",
-   "title": "A Study to Learn About Safety and Effects of Once-monthly Treatment With Berobenatide in Adults With Obesity Disease in Japan (VESPER-JM)",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Pfizer",
-   "conditions": [
-    "Obesity"
-   ],
-   "interventions": [
-    "Berobenatide",
-    "Placebo"
-   ],
-   "summary": "The purpose of this clinical study is to learn about safety and effects of berobenatide (PF-08653944) in adults with obesity disease, a condition in which a person has too much body fat, which can harm their health and increase the risk of other medical problems. Some participants in this study may also have type 2 diabetes, a condition in which the body does not use insulin properly, causing blood sugar levels to become too high.\n\nThis study is seeking participants in Japan who:\n\n* Have obesity disease.\n* May have type 2 diabetes.\n* Meet the study-specific age, weight, and health requirements",
-   "lastUpdate": "2026-12-11",
-   "enrollment": 197
-  },
-  {
-   "nct": "NCT07806773",
-   "title": "Study of TUB-040 in Participants With Unresectable or Metastatic Nonsquamous Non-small Cell Lung Cancer",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "Gilead Sciences",
+   "sponsor": "Revolution Medicines, Inc.",
    "conditions": [
     "NSCLC",
-    "Non Small Cell Lung Cancer"
+    "Non-small Cell Lung Cancer",
+    "Non-Small Cell Lung Cancer NSCLC",
+    "Non-Squamous Non Small Cell Lung Cancer",
+    "Lung Cancer (NSCLC)",
+    "Metastatic NSCLC - Non-Small Cell Lung Cancer",
+    "Metastatic Non-Squamous Non-Small Cell Lung Cancer"
    ],
    "interventions": [
-    "TUB-040"
+    "zoldonrasib",
+    "Placebo",
+    "pembrolizumab",
+    "pemetrexed + cisplatin /carboplatin"
    ],
-   "summary": "The goal of this clinical study is to learn more about the study drug TUB-040, safety, tolerability, pharmacokinetics (PK), and effectiveness in treating patients with unresectable or metastatic non-small cell lung cancer (NSCLC).\n\nThe primary objectives of this study are to determine the safety and tolerability and effectiveness of TUB-040, and/or recommended Phase 2 dose (RP2D).",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 80
+   "summary": "The purpose of this study is to evaluate the efficacy of an investigational RAS(ON) inhibitor administered in combination with pembrolizumab and platinum-based chemotherapy doublet compared to placebo in combination with pembrolizumab and platinum-based chemotherapy doublet.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 430
   },
   {
-   "nct": "NCT07833202",
-   "title": "A Phase 3 Study of Sosimerasib in Combination With IN10018 Versus Standard Therapy for First Line Non-squamous Non-small Cell Lung Cancer With KRAS G12C Mutation",
-   "acronym": null,
+   "nct": "NCT07827573",
+   "title": "A Study to Learn How Well Participants With a Specific Type of Early Breast Cancer (ER-Positive, HER2-Negative) Tolerate and Stay on Treatment With Giredestrant and How They Feel During Treatment",
+   "acronym": "kalitERA",
    "status": "RECRUITING",
    "phase": "PHASE3",
-   "sponsor": "Shanghai Jeyou Pharmaceutical Co., Ltd.",
+   "sponsor": "Hoffmann-La Roche",
    "conditions": [
-    "NSCLC"
+    "Early Breast Cancer",
+    "Estrogen Receptor-Positive Breast Cancer",
+    "HER2-Negative Breast Cancer"
    ],
    "interventions": [
-    "Sosimerasib in combination with IN10018",
-    "Tislelizumab + Carboplatin + Pemetrexed"
+    "Giredestrant"
    ],
-   "summary": "This is a randomized, positive controlled, open-Label and multicenter phase III study, to evaluate the efficacy and safety of Sosimerasib in combination with IN10018 versus anti-PD-1 monoclonal antibody in combination with carboplatin and pemetrexed as the first-line treatment for the locally advanced or metastatic non-squamous non-small cell lung cancer with KRAS G12C mutation.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 416
+   "summary": "The purpose of this study is to evaluate treatment adherence, tolerability, and patient-reported outcomes of participants with estrogen receptor (ER)-positive, human epidermal growth factor receptor 2 (HER2)-negative early breast cancer (eBC) who are treated with giredestrant.\n\nThe study will have two cohorts. Cohort A will comprise a broad upfront patient population with low-, medium-, or high-risk eBC. Cohort B will comprise patients with medium- or high-risk eBC who have completed adjuvant treatment with cyclin-dependent kinase 4 and 6 inhibitors (CDK4/6i) (abemaciclib or ribociclib) and en",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 1500
   },
   {
    "nct": "NCT07839585",
@@ -2408,139 +2207,79 @@
    "enrollment": 2500
   },
   {
-   "nct": "NCT07850063",
-   "title": "ELEVATE-LIVER: A Study to Test Whether Survodutide Helps Improve Heart Structure and Function in People With Overweight or Obesity and Fatty Liver Disease",
+   "nct": "NCT07845916",
+   "title": "Quad Shot Radiotherapy Combined With Tislelizumab and Platinum-Based Chemotherapy Before Surgery for Stage II-III Non-Small Cell Lung Cancer",
+   "acronym": "QS-NSCLC",
+   "status": "RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+   "conditions": [
+    "Non-Small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "Quad Shot Radiotherapy",
+    "Tislelizumab",
+    "Carboplatin or cisplatin",
+    "Pemetrexed or Paclitaxel"
+   ],
+   "summary": "This study aims to evaluate a new pre-surgery (neoadjuvant) treatment for patients with stage II-III non-small cell lung cancer (NSCLC). Currently, standard pre-surgery treatment involves immunotherapy combined with chemotherapy. While effective, many patients still have residual tumor cells after this standard treatment.\n\nRadiation therapy can not only kill tumor cells but also help the immune system recognize and fight cancer. The type of radiation used in this study is called \"Quad Shot\" (QS) radiotherapy. It is a short, high-dose, cyclical treatment designed to boost the effects of immunot",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 12
+  },
+  {
+   "nct": "NCT07846865",
+   "title": "Tirzepatide Versus Positive Airway Pressure for the Treatment of Obstructive Sleep Apnoea",
+   "acronym": "TIRZE-PAP",
+   "status": "RECRUITING",
+   "phase": "PHASE2, PHASE3",
+   "sponsor": "Woolcock Institute of Medical Research",
+   "conditions": [
+    "Sleep Apnoea",
+    "Obesity & Overweight",
+    "Sleep Apnea Syndrome, Obstructive"
+   ],
+   "interventions": [
+    "Continuous Positive Airway Pressure",
+    "Tirzepatide"
+   ],
+   "summary": "When used, continuous positive airway pressure (CPAP) is an effective treatment for obstructive sleep apnea (OSA), a condition that is mainly caused by overweight and obesity. However, CPAP is plagued by poor adherence and high rates of discontinued use leaving most patients undertreated and at risk of serious health complications. This study aims to test whether new effective weight loss pharmacotherapy is superior to CPAP for alleviating OSA and improving health outcomes.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 256
+  },
+  {
+   "nct": "NCT07850050",
+   "title": "SYNCHRONIZE®-HERA: A Study to Test Whether Survodutide Helps Women Who Are Living With Overweight or Obesity and Are Going Through or Have Finished Menopause, to Lose Weight",
    "acronym": null,
    "status": "RECRUITING",
    "phase": "PHASE3",
    "sponsor": "Boehringer Ingelheim",
    "conditions": [
-    "Obesity",
-    "Metabolic Dysfunction-associated Steatotic Liver Disease"
+    "Obesity"
    ],
    "interventions": [
     "Survodutide",
-    "Placebo matching survodutide"
+    "Placebo"
    ],
-   "summary": "This study is for adults aged 18 years and older who have a type of fatty liver disease called metabolic dysfunction-associated steatotic liver disease (MASLD). People can take part if their body mass index (BMI) is 27 kg/m² or higher, and they have certain heart and blood vessel risk factors. The purpose of this study is to find out how a medicine called survodutide affects heart structure and function in people with MASLD.\n\nParticipants are put into 2 groups randomly, which means by chance. One group gets survodutide as an injection under the skin of the abdomen once a week. The other group ",
-   "lastUpdate": "2026-12-11",
+   "summary": "This study is open to women up to 65 years of age who are living with overweight or obesity and are going through or have finished menopause. People can join this study if they have a Body Mass Index (BMI) of 30 kg/m² or more, or if their BMI is 27 kg/m² or more and they have one or more weight related health problems. Participants must also have tried to lose weight by dieting at least once in the past without success. People with pre-existing diabetes cannot take part in this study. The purpose of this study is to find out whether a medicine called survodutide helps women with overweight or ",
+   "lastUpdate": "2026-12-15",
    "enrollment": 600
   },
   {
-   "nct": "NCT07865988",
-   "title": "Melatonin for Fatigue During Radiotherapy in Women With Breast Cancer",
+   "nct": "NCT07882173",
+   "title": "Epcoritamab as Consolidative Therapy for Waldenstr(SqrRoot)(Delta)m Macroglobulinemia (WM) Treated With a Bruton Tyrosine Kinase Inhibitor (BTKi)",
    "acronym": null,
-   "status": "COMPLETED",
-   "phase": "PHASE2",
-   "sponsor": "Menoufia University",
-   "conditions": [
-    "Breast Cancer",
-    "Radiotherapy Induced Fatigue"
-   ],
-   "interventions": [
-    "Melatonin",
-    "Placebo"
-   ],
-   "summary": "The goal of this clinical trial is to learn whether melatonin taken at bedtime reduces fatigue during radiotherapy in women aged 18 to 70 years with stage II-III breast cancer who are receiving radiotherapy after surgery. The main questions it aims to answer are:\n\nDoes melatonin lower fatigue scores by the end of radiotherapy compared with placebo (a look-alike tablet with no drug)? Does melatonin reduce radiation skin reactions (radiation dermatitis) during and after radiotherapy?\n\nParticipants took melatonin 15 mg or placebo every night, 30 to 60 minutes before bedtime, from the first radiot",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 128
-  },
-  {
-   "nct": "NCT07871890",
-   "title": "A Study to Investigate Small Mobile Stem Cells (SMS) in Moderate to Severe Chronic Obstructive Pulmonary Disease",
-   "acronym": "SORT-COPD II",
-   "status": "RECRUITING",
-   "phase": "PHASE1, PHASE2",
-   "sponsor": "SMSbiotech",
-   "conditions": [
-    "Chronic Obstructive Lung Disease"
-   ],
-   "interventions": [
-    "Stem cells"
-   ],
-   "summary": "This study is a phase 1b/2a, open-label, non-randomized, observation of 125 adults, with moderate to severe chronic obstructive pulmonary disease, treated with SORT-COPD (SMS cells).\n\nThe primary objective of this study is to evaluate the preliminary within-participant changes of SORT-COPD (SMS cells), in suspension, delivered to the lung as an aerosolized mist via a vibrating mesh nebulizer, on respiratory health status in participants with moderate to severe chronic obstructive pulmonary disease.",
-   "lastUpdate": "2026-12-10",
-   "enrollment": 125
-  },
-  {
-   "nct": "NCT07874633",
-   "title": "A Study to Learn About the Study Medicine Called PF-08653944 Taken Once-Monthly Compared to Placebo in Chinese Adults With Overweight or Obesity",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Pfizer",
-   "conditions": [
-    "Obesity",
-    "Overweight"
-   ],
-   "interventions": [
-    "Berobenatide",
-    "Placebo"
-   ],
-   "summary": "Overweight and obesity are long-term health conditions that can increase the possibility of serious health problems. These problems include heart disease, type 2 diabetes (a condition that causes high blood sugar), and other medical conditions. The purpose of this study is to learn whether berobenatide (PF-08653944) is safe and effective for adults in China who are overweight or obese. Researchers will compare berobenatide with a placebo. A placebo looks like study treatment but does not contain active medicine.\n\nAbout 432 adults will take part in this study. This study is seeking adults who\n\n",
-   "lastUpdate": "2026-12-11",
-   "enrollment": 432
-  },
-  {
-   "nct": "NCT07878871",
-   "title": "Firmonertinib Plus Chemotherapy for Unresectable EGFR PACC-Mutant Stage III Lung Cancer: A Phase II Study",
-   "acronym": null,
-   "status": "RECRUITING",
-   "phase": "PHASE2",
-   "sponsor": "Hunan Province Tumor Hospital",
-   "conditions": [
-    "Lung Adenocarcinoma",
-    "Stage III Lung Cancer",
-    "EGFR Positive Non-small Cell Lung Cancer"
-   ],
-   "interventions": [
-    "Firmonertinib",
-    "Platinum-based chemotherapy"
-   ],
-   "summary": "This is a prospective, single-arm, multicenter Phase II clinical study. It aims to evaluate the efficacy and safety of Firmonertinib combined with chemotherapy in patients with unresectable Stage III lung adenocarcinoma harboring EGFR PACC mutations. Participants will receive Firmonertinib combined with standard chemotherapy. The primary objective is to assess the objective response rate (ORR). This study will provide important evidence for a potential new treatment option for this specific patient population.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 27
-  },
-  {
-   "nct": "NCT07881757",
-   "title": "A Study to Learn About the Monthly Dosing Study Medicine Called Berobenatide in Adults With Breathing Problems During Sleep and Overweight or Obesity Who Do Not Use a Breathing Machine (PAP) (VESPER-OSA 2)",
-   "acronym": "VESPER-OSA 2",
-   "status": "RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Pfizer",
-   "conditions": [
-    "Apnea",
-    "Sleep Disorders",
-    "Overweight and/or Obesity"
-   ],
-   "interventions": [
-    "Berobenatide",
-    "Placebo"
-   ],
-   "summary": "This study is being done to learn about the safety and effects of a study medicine called berobenatide (bear-oh-BEN-uh-tide). The study will see if berobenatide can help adults with breathing problems during sleep (obstructive sleep apnea \\[OSA\\]) and overweight or obesity who are not using a breathing machine (positive airway pressure \\[PAP\\] machine).\n\nPeople may be able to take part if they are adults with moderate to severe OSA, have overweight or obesity, and have been unable or unwilling using PAP therapy before joining the study. Participants will be assigned by chance to receive either",
-   "lastUpdate": "2026-12-11",
-   "enrollment": 258
-  },
-  {
-   "nct": "NCT07889232",
-   "title": "Tocilizumab Combined With First-Line Chemo-Immunotherapy in Metastatic Non-Small Cell Lung Cancer",
-   "acronym": "TOCI",
    "status": "NOT_YET_RECRUITING",
-   "phase": "PHASE1, PHASE2",
-   "sponsor": "VA Office of Research and Development",
+   "phase": "PHASE2",
+   "sponsor": "National Heart, Lung, and Blood Institute (NHLBI)",
    "conditions": [
-    "Metastatic Non-Small Cell Lung Cancer",
-    "Cancer-Associated Weight Loss",
-    "Elevated Inflammatory Markers"
+    "Waldenstrom Macroglobulinemia"
    ],
    "interventions": [
-    "Tocilizumab",
-    "Pembrolizumab",
-    "Platinum-Doublet Chemotherapy"
+    "epcoritamab"
    ],
-   "summary": "This is a Phase 1b/2, multi-site, single-arm, open-label, non-randomized study looking at whether adding tocilizumab to standard treatment for metastatic Non-Small Cell Lung Cancer (NSCLC) is safe, possible, and effective. The study includes people with metastatic NSCLC, that is lung cancer that has spread, who have experienced significant loss of weight or muscle mass.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 43
+   "summary": "Background:\n\nWaldenstrom macroglobulinemia (WM) is a type of blood cancer. It causes the blood to get thicker, which slows circulation and makes it harder to carry oxygen and other substances around the body. WM is treated with drugs called Bruton tyrosine kinase inhibitors (BTKi). Although BTKis are effective, it may be possible for someone on a BTKi to get a deeper response to treatment by adding another medication.\n\nObjective:\n\nTo test a new drug (epcoritamab) in people with WM who are currently also on a BTKi.\n\nEligibility:\n\nPeople aged 18 years or older who have WM. They must have been ta",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 24
   },
   {
    "nct": "NCT07900633",
@@ -2587,7 +2326,7 @@
     "Nivolumab"
    ],
    "summary": "Background:\n\nImmunotherapy is a type of treatment that works by making the body s own immune system stronger. These treatments are used for cancers such as non small cell lung cancer (NSCLC); thymic carcinoma (TC); or metastatic castrate-resistant prostate cancer (mCRPC). But these cancers may still come back after treatment.\n\nObjective:\n\nTo test a new immunotherapy drug (STAR0602), alone or combined with an approved drug (nivolumab), in people with NSCLC, mCRPC, or TC.\n\nEligibility:\n\nPeople aged 18 years or older with NSCLC, mCRPC, or TC that did not respond to treatment or returned after tre",
-   "lastUpdate": "2026-12-14",
+   "lastUpdate": "2026-12-15",
    "enrollment": 67
   },
   {
@@ -2610,25 +2349,45 @@
    "enrollment": 450
   },
   {
-   "nct": "NCT07940803",
-   "title": "A Research Study of a New Medicine NNC0662-3168 for Weight Management and Type 2 Diabetes",
-   "acronym": null,
-   "status": "RECRUITING",
+   "nct": "NCT07943741",
+   "title": "Ketamine for Treatment of Alzheimers Disease Related Depression",
+   "acronym": "KeTADiD",
+   "status": "NOT_YET_RECRUITING",
    "phase": "PHASE2",
-   "sponsor": "Novo Nordisk A/S",
+   "sponsor": "Vanderbilt University Medical Center",
    "conditions": [
-    "Overweight",
-    "Obesity",
-    "Type 2 Diabetes Mellitus"
+    "Late Life Depression (LLD)",
+    "MCI",
+    "MCI-AD, Early Stage Alzheimer&#39;s Disease"
    ],
    "interventions": [
-    "NNC0662-3168 (Test product-A)",
-    "Placebo matched to NNC0662-3168 (Test product-A)",
-    "Active Comparator (Product-B)"
+    "Ketamine and saline",
+    "Active Placebo (Midazolam) Infusion"
    ],
-   "summary": "The purpose of this study is to learn more about NNC0662-3168 as a potential treatment for people living with overweight or obesity and/or type 2 diabetes(T2D). The study will investigate its safety, tolerability and its effects in the body. The study will be conducted in four parts. Part A: Single Ascending Dose, Part B: Multiple Ascending Dose: Part C: Dose-finding in Weight Management. Part D: T2D proof-of-concept.",
-   "lastUpdate": "2026-12-14",
-   "enrollment": 300
+   "summary": "Dementia is one of the major causes of disability and among older adults globally, with 6.7 million Americans living with Alzheimer's disease. Depression is common in people with cognitive and memory problems.\n\nDepression in the elderly increases the risk of disability, medical comorbidity, cognitive impairment, and death. Patients with depression are at an increased risk of worsening cognition. Further, patients with depression are traditionally excluded from therapeutic trials in Alzheimer's Disease and other dementias. Current medications to treat depression in patients with dementia haven'",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 30
+  },
+  {
+   "nct": "NCT07962617",
+   "title": "High-Dose Targeted Radiation Followed by Chemoimmunotherapy for Advanced Bile Duct Cancer in Houston's Safety-Net Population",
+   "acronym": "HOPE-CCA",
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "Baylor College of Medicine",
+   "conditions": [
+    "Intrahepatic Cholangiocarcinoma (Icc)",
+    "Bile Duct Adenocarcinoma Non-Resectable",
+    "Unresectable Cholangiocarcinoma"
+   ],
+   "interventions": [
+    "Hypofractionated ablative radiation therapy",
+    "Capecitabine (Xeloda)",
+    "Durvalumab, gemcitabine, and cisplatin"
+   ],
+   "summary": "The purpose of this study is to learn whether a treatment sequence of high-dose radiation followed by chemotherapy and immunotherapy can be delivered safely and on schedule to patients with bile duct cancer (cholangiocarcinoma) inside the liver that cannot be removed with surgery.\n\nParticipants first receive targeted, high-dose radiation therapy to the liver tumor over 15 treatments (about 3 weeks), with capecitabine, an oral chemotherapy pill taken on radiation days to make the radiation more effective. After a 4 to 6 week recovery and restaging period, participants receive the standard combi",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 12
   },
   {
    "nct": "NCT07963462",
@@ -2686,22 +2445,22 @@
    "enrollment": 9
   },
   {
-   "nct": "NCT07989774",
-   "title": "A Study of Bivamelagon in Participants With Acquired Hypothalamic Obesity (BEACON)",
-   "acronym": null,
+   "nct": "NCT07980856",
+   "title": "To Evaluate the Efficacy and Safety of Amimestrocel Injection in Patients With Stage G4 Diabetic Kidney Disease and Heavy Proteinuria",
+   "acronym": "BSSC-DKD001",
    "status": "NOT_YET_RECRUITING",
-   "phase": "PHASE3",
-   "sponsor": "Rhythm Pharmaceuticals, Inc.",
+   "phase": "PHASE2, PHASE3",
+   "sponsor": "Platinum Life Excellence Biotech Co., Ltd.",
    "conditions": [
-    "Hypothalamic Obesity"
+    "Diabetic Kidney Disease (DKD)"
    ],
    "interventions": [
-    "Bivamelagon",
+    "Amimestrocel Injection",
     "Placebo"
    ],
-   "summary": "The purpose of this study is to learn whether bivamelagon reduces body mass index (BMI), hunger, and excessive eating (hyperphagia) and improves quality of life in participants 4 years of age and older with acquired Hypothalamic Obesity (aHO).",
-   "lastUpdate": "2026-12-11",
-   "enrollment": 150
+   "summary": "Diabetic kidney disease (DKD) is the major microvascular complication of diabetes, and approximately 30%-50% of ESRD cases worldwide are attributable to DKD. DKD has become the leading cause of ESRD among middle-aged and older adults in China. Therefore, DKD not only threatens the health of the population but also has a substantial impact on social and economic development.\n\nThis Phase II/III clinical trial uses a multicenter, randomized, double-blind, placebo-controlled design to evaluate the efficacy and safety of Amimestrocel Injection in patients with Stage G4 diabetic kidney disease and h",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 214
   },
   {
    "nct": "NCT07990502",
@@ -2756,6 +2515,183 @@
    "summary": "A Phase III Study Evaluating the Efficacy and Safety of HS-20094 Injection in Subjects with Obstructive Sleep Apnea (OSA) and Obesity",
    "lastUpdate": "2026-12-14",
    "enrollment": 140
+  },
+  {
+   "nct": "NCT07993726",
+   "title": "PROTECT-E: Progesterone Responsiveness for Targeted Endometrial Cancer Prevention",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "University of British Columbia",
+   "conditions": [
+    "Endometrial Cancer"
+   ],
+   "interventions": [
+    "Medroxyprogesterone Acetate (MPA)",
+    "Levonorgestrel Intrauterine System (LNG-IUS)"
+   ],
+   "summary": "This study is testing whether a short course of a hormone pill can identify postmenopausal individuals with obesity who are at higher risk of hormone driven uterine (endometrial) cancer, based on whether they bleed after stopping the pill. Up to 600 people will take part. Everyone provides a blood sample and completes vaginal swabs. Those who bleed are referred for an ultrasound and biopsy and, where suitable, a hormone releasing IUD, and are followed for a year. Those who do not bleed repeat the hormone test after a year. This research builds on the RESToRE study (H22-02290; NCT05651282).",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 600
+  },
+  {
+   "nct": "NCT07994142",
+   "title": "ImmunoPET Imaging of [89Zr]Ris-Rez in Patients Undergoing Ris-Rez Treatment for Advanced Lung Cancer",
+   "acronym": "BREEZE",
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE2, PHASE3",
+   "sponsor": "Amsterdam UMC, location VUmc",
+   "conditions": [
+    "SCLC",
+    "NSCLC"
+   ],
+   "interventions": [
+    "Risvutatug rezetecan",
+    "[89Zr]-DFOstar-NCS-GSK5764227"
+   ],
+   "summary": "The goal of this clinical trial is to investigate the distribution and uptake of the investigational drug risvutatug rezetecan (Ris-Rez, GSK5764227) in patients with advanced non-small cell lung cancer (NSCLC) or small cell lung cancer (SCLC) who are eligible to receive Ris-Rez treatment as second-line therapy or later. The study uses positron emission tomography (PET) imaging with radiolabeled Ris-Rez (\\[89Zr\\]Ris-Rez) and radiolabeled FAPI (\\[68Ga\\]FAPI46) to investigate how the drug distributes throughout the body and accumulates in tumor lesions.\n\nThe main questions it aims to answer are:\n",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 20
+  },
+  {
+   "nct": "NCT07994246",
+   "title": "PET/CT-Guided Neoadjuvant Escalation/De-escalation in HER2+ Breast Cancer",
+   "acronym": null,
+   "status": "RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "Hebei Medical University Fourth Hospital",
+   "conditions": [
+    "HER2-positive Breast Cancer"
+   ],
+   "interventions": [
+    "Treatment is stratified by ⁶⁸Ga PET/CT findings; Truxastrucimab (SHR-A1811) or other anti-HER2 agents combined with chemotherapy will be administered",
+    "⁶⁸Ga-HER2 PET/CT"
+   ],
+   "summary": "This is a multi-center, single-arm, phase II exploratory neoadjuvant study. A total of 137 patients with HER2-positive early-stage breast cancer are planned to be enrolled, with a projected enrollment rate of 10 patients per month. The first subject is expected to be enrolled on Nov 01, 2026, and complete enrollment is anticipated by Dec 01, 2027. The primary endpoint tpCR is a post-surgical pathological endpoint. The longest duration of neoadjuvant therapy, surgery and pathological report review for the last enrolled subject is approximately 22 weeks, and complete collection of pCR data is ex",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 137
+  },
+  {
+   "nct": "NCT07994389",
+   "title": "Impact of Tirzepatide on Breast Tissue Biomarkers in Women",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "Michael Pollak",
+   "conditions": [
+    "Breast Cancer",
+    "Breast Cancer Prevention",
+    "Obesity",
+    "Breast Cancer - Ductal Carcinoma in Situ (DCIS)",
+    "Atypical Ductal Hyperplasia (ADH) of the Breast",
+    "Hereditary Breast and Ovarian Cancer Syndrome"
+   ],
+   "interventions": [
+    "Tirzepatide"
+   ],
+   "summary": "The goal of this clinical trial is to learn whether tirzepatide, a once-weekly injectable medicine approved in Canada for type 2 diabetes and chronic weight management, causes changes in the breast that may influence risk of breast cancer. It will also confirm that tirzepatide is safe in women with and without overweight. The main questions it aims to answer are:\n\n* Does tirzepatide lower the growth (proliferation) of the cells that line the breast ducts, measured by Ki67 staining?\n* Does tirzepatide change the levels of estrogen and progesterone receptors in breast tissue, and/or lower concen",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 100
+  },
+  {
+   "nct": "NCT07994467",
+   "title": "Tetrandrine Tablets Combined With Immunotherapy in Elderly Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "Zhejiang Cancer Hospital",
+   "conditions": [
+    "Non-Small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "Tetrandrine"
+   ],
+   "summary": "This is a single-center, open-label, Phase II clinical study conducted at our hospital, aimed at evaluating the efficacy and safety of Hanfangjisi Tablets combined with immunotherapy in elderly patients with locally advanced or metastatic non-small cell lung cancer (NSCLC).",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 43
+  },
+  {
+   "nct": "NCT07994519",
+   "title": "Canagliflozin Combined With Immunotherapy and Antiangiogenic Therapy in Older Adults With Non-Small Cell Lung Cancer",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "Zhejiang Cancer Hospital",
+   "conditions": [
+    "Non-Small Cell Lung Cancer NSCLC"
+   ],
+   "interventions": [
+    "Endostar",
+    "Pembrolizumab",
+    "Atezolizumab",
+    "Tislelizumab",
+    "Sintilimab",
+    "Bevacizumab",
+    "Anlotinib"
+   ],
+   "summary": "This is a Phase II clinical trial in elderly patients with non-small cell lung cancer (NSCLC), designed to evaluate whether the addition of canagliflozin to the standard regimen of 'immunotherapy plus anti-angiogenic therapy' can further improve efficacy whilst maintaining acceptable safety.\n\nBackground and rationale: Canagliflozin is a commonly used antidiabetic drug (SGLT2 inhibitor). Recent studies suggest that, in addition to lowering blood glucose levels, it may also improve the tumour microenvironment and enhance anti-tumour immunity. This study aims to verify whether adding canagliflozi",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 43
+  },
+  {
+   "nct": "NCT07995533",
+   "title": "A Study to Investigate the Effects of Elecoglipron in Adult Participants With Obesity or Overweight With or Without Type 2 Diabetes Mellitus",
+   "acronym": "ONEGIN",
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE2",
+   "sponsor": "AstraZeneca",
+   "conditions": [
+    "Obesity",
+    "Overweight",
+    "Type 2 Diabetes Mellitus"
+   ],
+   "interventions": [
+    "Elecoglipron",
+    "Placebo"
+   ],
+   "summary": "This Phase II, multicentre, randomised, double-blind, placebo-controlled, parallel-group study will evaluate the efficacy, safety, and tolerability of elecoglipron compared with placebo adjunct to diet and exercise for weight management, in adults living with obesity or overweight, with or without type 2 diabetes mellitus.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 144
+  },
+  {
+   "nct": "NCT07996222",
+   "title": "A Study of Interleukin-15 Armored Glypican-3-Specific Chimeric Antigen Receptor Autologous T-Cell Immunotherapy for Patients With Solid Tumors",
+   "acronym": "CATCH",
+   "status": "RECRUITING",
+   "phase": "PHASE1, PHASE2",
+   "sponsor": "shtemer salomon",
+   "conditions": [
+    "Solid Tumor Malignancies"
+   ],
+   "interventions": [
+    "RMC-GPC3 CART",
+    "Cyclophosphamide (Conditional therapy)",
+    "Fludarabine (Conditional therapy)",
+    "Leukapheresis"
+   ],
+   "summary": "This is a single-site, open-label, non-randomized Phase 1b/2a clinical study evaluating RMC-GPC3 CART, an interleukin-15 armored, autologous chimeric antigen receptor T-cell (CAR-T) therapy directed against glypican-3 (GPC3), in adults (18 years and older) with relapsed or refractory GPC3-positive solid tumors. Eligible solid tumor types include hepatocellular carcinoma (HCC), hepatoblastoma (HB), malignant rhabdoid tumor (MRT), Wilms' tumor, squamous cell carcinoma of the lung, and liposarcoma.\n\nIn Phase 1b, the study evaluates the safety of RMC-GPC3 CART and determines the maximum tolerated ",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 50
+  },
+  {
+   "nct": "NCT07996521",
+   "title": "A Phase III Study of HS-20093 Injection in Combination With Adebrelimab Versus Tislelizumab in Combination With Chemotherapy as First-line Treatment in Patients With Advanced or Metastatic Non-Squamous Non-Small Cell Lung Cancer Without Actionable Genomic Alterations",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "phase": "PHASE3",
+   "sponsor": "Hansoh BioMedical R&D Company",
+   "conditions": [
+    "Non-Small Cell Lung Cancer"
+   ],
+   "interventions": [
+    "HS-20093 for Injection",
+    "Adebrelimab Injection",
+    "Tislelizumab",
+    "Chemotherapy"
+   ],
+   "summary": "This is a multicenter, randomized, open-label, controlled phase 3 clinical study to evaluate the efficacy and safety of HS-20093 injection in combination with adebrelimab versus tislelizumab in combination with chemotherapy in treatment-naïve participants with advanced or metastatic non-squamous non-small cell lung cancer without actionable genomic alterations.",
+   "lastUpdate": "2026-12-15",
+   "enrollment": 450
   }
  ]
 }

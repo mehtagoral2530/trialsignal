@@ -1,14 +1,58 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T12:50:19.163Z",
- "dataTimestamp": "2026-12-14T10:00:04",
- "fdaUpdated": "2026-12-14",
+ "generatedAt": "2026-12-16T02:38:32.732Z",
+ "dataTimestamp": "2026-12-15T10:00:05",
+ "fdaUpdated": "2026-12-15",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "befd78fc7f527a7df12c4d9a42d10bf2",
+ "contentHash": "b40e1d1322f2858d237d4d8aa58a61b2",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT04097730",
+   "kind": "results",
+   "date": "2026-12-15",
+   "level": 7,
+   "nct": "NCT04097730",
+   "drug": "Moxifloxacin Ophthalmic",
+   "title": "Results posted for a study of Moxifloxacin Ophthalmic for Keratitis Bacterial",
+   "summary": "Thomas M. Lietman ran this final-stage test (phase 3) with 280 people. The registry lists its end date as 18 Sep 2024. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04097730"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40705354/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/40705354"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT06397768",
+   "kind": "results",
+   "date": "2026-12-15",
+   "level": 6,
+   "nct": "NCT06397768",
+   "drug": "RSVt vaccine",
+   "title": "Results posted for a study of RSVt vaccine for RSV Immunization",
+   "summary": "Sanofi Pasteur, a Sanofi Company ran this final-stage test (phase 3) with 379 people. It was stopped early. The study team’s reason: “Sponsor decision”. The registry lists its end date as 18 Sep 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT06397768) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06397768"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT03393520",
@@ -18,7 +62,7 @@
    "nct": "NCT03393520",
    "drug": "AVP-786",
    "title": "Results posted for a study of AVP-786 for Agitation in Patients With Dementia of the Alzheimer's Type",
-   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 601 people. The registry lists its end date as 14 Dec 2023. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT03393520) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 601 people. The registry lists its end date as 14 Dec 2023. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT03393520) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
@@ -142,46 +186,6 @@
   },
   {
    "live": true,
-   "id": "results:NCT05450692",
-   "kind": "results",
-   "date": "2026-12-11",
-   "level": 6,
-   "nct": "NCT05450692",
-   "drug": "Ceralasertib",
-   "title": "Results posted for a study of Ceralasertib for Advanced or Metastatic Non-Small Cell Lung Cancer",
-   "summary": "AstraZeneca ran this final-stage test (phase 3) with 594 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT05450692) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05450692"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT06584916",
-   "kind": "results",
-   "date": "2026-12-11",
-   "level": 7,
-   "nct": "NCT06584916",
-   "drug": "Orforglipron",
-   "title": "Results posted for a study of Orforglipron for Obesity",
-   "summary": "Eli Lilly and Company ran this final-stage test (phase 3) with 376 people. The registry lists its end date as 21 Nov 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06584916"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42120723/"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "stopped:NCT05696717",
    "kind": "stopped",
    "date": "2026-12-11",
@@ -239,20 +243,20 @@
   },
   {
    "live": true,
-   "id": "stopped:NCT05924594",
+   "id": "stopped:NCT06608472",
    "kind": "stopped",
    "date": "2026-12-04",
    "datePrefix": "Registry record updated ",
    "level": 0,
-   "nct": "NCT05924594",
-   "drug": "CTx-1301 - Dexmethylphenidate 6.25mg",
-   "title": "A study of CTx-1301 - Dexmethylphenidate 6.25mg for ADHD is paused",
-   "summary": "Cingulate Therapeutics leads this final-stage test (phase 3). The study team’s reason: “Continuation of the study is not required for NDA submission via the 505(b)(2) pathway”. It may start again. The registry doesn’t say when it was paused. The date above is when its record was last updated.",
+   "nct": "NCT06608472",
+   "drug": "N0877",
+   "title": "A study of N0877 for Essential Arterial Hypertension was cancelled before it began",
+   "summary": "Eurofarma Laboratorios S.A. planned this final-stage test (phase 3). The study team’s reason: “Strategic change in development priorities”. The registry doesn’t say when it was cancelled. The date above is when its record was last updated.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
      "Official study record",
-     "https://clinicaltrials.gov/study/NCT05924594"
+     "https://clinicaltrials.gov/study/NCT06608472"
     ]
    ]
   },
