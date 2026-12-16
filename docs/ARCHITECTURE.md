@@ -208,7 +208,7 @@ In browser-direct mode each visitor sends about 12 tiny requests an hour, plus o
 | One news source is unreachable (deployed) | The others carry on. A missing list comes from the saved copy and the intro line says so; a missing journal source leaves the other to decide; a missing approval source leaves only the confirmations that remain |
 | Every news source is unreachable, or live mode is off (deployed) | The hand-picked stories plus the saved copy, under "Live updates are paused, so you're seeing the saved copy from ..." |
 | The news step of the snapshot job fails or stalls (deployed) | Logged as `news: skipped (...)` or `reason: deadline` / `timeout`; the study snapshot and its exit code are unaffected, the step ends within 4 to 5 minutes, and the previous `news.json` stays |
-| Snapshot job fails | `health.yml` opens an issue (with the optional Worker, its daily cron also re-dispatches the job) |
+| Snapshot job fails | `health.yml` opens an issue (late-but-healthy runs >12h are re-dispatched; alerts at >36h or a failed run) (with the optional Worker, its daily cron also re-dispatches the job) |
 | GitHub pauses cron after 60 idle days | `health.yml` re-enables it (with the optional Worker, its `repository_dispatch` still triggers the job meanwhile) |
 
 ## Free-tier budget (estimates; check current limits)
@@ -233,7 +233,7 @@ push/PR ─► ci.yml (Redis service → tests → build → wrangler dry-run)
 main    ─► deploy-pages.yml (app/site/shared/scripts changed)
 main    ─► deploy-worker.yml (worker/shared changed): test → deploy → secrets → smoke → rollback
 cron 1h ─► snapshot.yml → gate on /version → commit data (+ deploy-pages via workflow_call) only on change; stamp-only commit, no deploy, when just the registry timestamp moved
-daily   ─► health.yml → re-enable cron, check API + snapshot age, open/update one issue
+daily   ─► health.yml → re-enable cron, check API + snapshot age (re-dispatch if >12h), open/update one issue
 ```
 
 The deploy jobs use `concurrency` groups that never cancel a deploy in progress. Secrets live only in GitHub Actions secrets and Worker secrets, never in the repository or the static bundle.

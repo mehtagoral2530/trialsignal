@@ -30,20 +30,38 @@ jobs:
           else
             echo "result=down" >> "$GITHUB_OUTPUT"
           fi
+      # GitHub often runs the "hourly" snapshot cron only every 10-15h under load, so a late run is
+      # normal and is not a failure: when the last success is over 12h old, dispatch a run now
+      # (self-heal) and only alert once data is over 36h old or the latest snapshot run failed.
+      # Success is filtered client-side: the API's status=success filter skips runs whose
+      # reusable deploy job ran, which made the check under-count recent successes.
       - name: Snapshot pipeline
         id: snap
         run: |
-          last=$(gh run list --workflow snapshot.yml --status success --limit 1 --json createdAt -q '.[0].createdAt' || true)
-          echo "last successful snapshot run: ${last:-never}"
+          runs=$(gh run list --workflow snapshot.yml --limit 50 --json createdAt,status,conclusion || echo '[]')
+          last=$(echo "$runs" | jq -r '[.[] | select(.conclusion == "success")][0].createdAt // empty')
+          latest=$(echo "$runs" | jq -r '[.[] | select(.status == "completed")][0].conclusion // empty')
+          echo "last successful snapshot run: ${last:-never} | latest completed run: ${latest:-none}"
           if [ -z "$last" ]; then echo "result=no successful run yet" >> "$GITHUB_OUTPUT"; exit 0; fi
           age=$(( ( $(date +%s) - $(date -d "$last" +%s) ) / 3600 ))
-          [ "$age" -le 12 ] && echo "result=ok" >> "$GITHUB_OUTPUT" || echo "result=stale (${age}h since last success)" >> "$GITHUB_OUTPUT"
+          if [ -n "$latest" ] && [ "$latest" != "success" ] && [ "$latest" != "cancelled" ]; then
+            echo "result=failing (latest run: $latest, ${age}h since last success)" >> "$GITHUB_OUTPUT"
+          elif [ "$age" -le 12 ]; then
+            echo "result=ok" >> "$GITHUB_OUTPUT"
+          else
+            gh workflow run snapshot.yml && echo "dispatched a snapshot run" || echo "::warning::could not dispatch snapshot.yml"
+            if [ "$age" -le 36 ]; then
+              echo "result=ok (late: ${age}h since last success, re-dispatched)" >> "$GITHUB_OUTPUT"
+            else
+              echo "result=stale (${age}h since last success)" >> "$GITHUB_OUTPUT"
+            fi
+          fi
       - name: Report
         run: |
           api="${{ steps.api.outputs.result }}"; snap="${{ steps.snap.outputs.result }}"
           echo "API: $api | Snapshot: $snap"
           case "$api" in ok|skipped*) a=0;; *) a=1;; esac
-          case "$snap" in ok|no*) s=0;; *) s=1;; esac
+          case "$snap" in ok*|no*) s=0;; *) s=1;; esac
           [ $a -eq 0 ] && [ $s -eq 0 ] && exit 0
           title="Health check: TrialSignal needs attention"
           body="API: \`$api\`  \nSnapshot: \`$snap\`  \nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
