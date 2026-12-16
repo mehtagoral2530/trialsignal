@@ -30,14 +30,23 @@ jobs:
           else
             echo "result=down" >> "$GITHUB_OUTPUT"
           fi
+      # The Snapshot cron asks for hourly runs, but GitHub drops most of them: in practice it runs two or
+      # three times a day, with gaps of up to about 26h between successes (Nov-Dec 2026). A 12h limit
+      # therefore failed on normal days. 36h still catches a pipeline that has really stopped, and the
+      # registry itself only refreshes about once per weekday.
+      # The runs list is read without the API's status=success filter, which was seen to skip a newer
+      # successful run; the newest success is picked from the latest 50 runs instead.
       - name: Snapshot pipeline
         id: snap
+        env:
+          MAX_AGE_HOURS: "36"
         run: |
-          last=$(gh run list --workflow snapshot.yml --status success --limit 1 --json createdAt -q '.[0].createdAt' || true)
+          last=$(gh api "repos/$GH_REPO/actions/workflows/snapshot.yml/runs?per_page=50" \
+            -q '[.workflow_runs[] | select(.conclusion == "success") | .created_at] | max // empty' || true)
           echo "last successful snapshot run: ${last:-never}"
           if [ -z "$last" ]; then echo "result=no successful run yet" >> "$GITHUB_OUTPUT"; exit 0; fi
           age=$(( ( $(date +%s) - $(date -d "$last" +%s) ) / 3600 ))
-          [ "$age" -le 12 ] && echo "result=ok" >> "$GITHUB_OUTPUT" || echo "result=stale (${age}h since last success)" >> "$GITHUB_OUTPUT"
+          [ "$age" -le "$MAX_AGE_HOURS" ] && echo "result=ok" >> "$GITHUB_OUTPUT" || echo "result=stale (${age}h since last success)" >> "$GITHUB_OUTPUT"
       - name: Report
         run: |
           api="${{ steps.api.outputs.result }}"; snap="${{ steps.snap.outputs.result }}"
