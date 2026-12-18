@@ -1,29 +1,110 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T13:30:12.437Z",
- "dataTimestamp": "2026-12-17T10:00:07",
+ "generatedAt": "2026-12-18T16:22:57.178Z",
+ "dataTimestamp": "2026-12-18T10:00:05",
  "fdaUpdated": "2026-12-16",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "55ce28c59ee3a0c35b84e2aa9cfde31b",
+ "contentHash": "b28c582751909007184611780211d8f2",
  "items": [
   {
    "live": true,
-   "id": "results:NCT03485677",
+   "id": "results:NCT01868061",
    "kind": "results",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
+   "level": 7,
+   "nct": "NCT01868061",
+   "drug": "Lebrikizumab",
+   "title": "Results posted for a study of Lebrikizumab for Asthma",
+   "summary": "Hoffmann-La Roche ran this final-stage test (phase 3) with 1,067 people. The registry lists its end date as 3 Jan 2017. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT01868061"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33217063/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/31803473"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT01941563",
+   "kind": "results",
+   "date": "2026-12-18",
    "level": 6,
-   "nct": "NCT03485677",
-   "drug": "Eliglustat GZ385660",
-   "title": "Results posted for a study of Eliglustat GZ385660 for Gaucher's Disease Type I",
-   "summary": "Sanofi ran this final-stage test (phase 3) with 57 people. The registry lists its end date as 26 Dec 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT03485677) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "nct": "NCT01941563",
+   "drug": "Condoliase",
+   "title": "Results posted for a study of Condoliase for Intervertebral Disc Disease",
+   "summary": "Seikagaku Corporation ran this final-stage test (phase 3) with 385 people. The registry lists its end date as Aug 2017. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT01941563) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
      "Official study record",
-     "https://clinicaltrials.gov/study/NCT03485677"
+     "https://clinicaltrials.gov/study/NCT01941563"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT04210115",
+   "kind": "results",
+   "date": "2026-12-18",
+   "level": 6,
+   "nct": "NCT04210115",
+   "drug": "pembrolizumab",
+   "title": "Results posted for a study of pembrolizumab for Esophageal Squamous Cell Carcinoma (ESCC)",
+   "summary": "Merck Sharp & Dohme LLC ran this final-stage test (phase 3) with 703 people. The registry lists its end date as 26 Jun 2026. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04210115) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04210115"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05511922",
+   "kind": "results",
+   "date": "2026-12-18",
+   "level": 6,
+   "nct": "NCT05511922",
+   "drug": "KVD900 600 mg",
+   "title": "Results posted for a study of KVD900 600 mg for Hereditary Angioedema",
+   "summary": "KalVista Pharmaceuticals, Ltd. ran this final-stage test (phase 3) with 7 people. The registry lists its end date as 27 May 2026. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05511922) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05511922"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT06813911",
+   "kind": "stopped",
+   "date": "2026-12-18",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT06813911",
+   "drug": "Pelacarsen",
+   "title": "A study of Pelacarsen for Atherosclerotic Cardiovascular Disease (ASCVD) was stopped early",
+   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 246 people. The study team’s reason: “Study terminated by sponsor following the outcome of the Lp(a)HORIZON study (NCT04023552), which did not meet its primary endpoint”. The registry lists its end date as 25 Oct 2026.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06813911"
     ]
    ]
   },
@@ -152,68 +233,6 @@
   },
   {
    "live": true,
-   "id": "results:NCT05144854",
-   "kind": "results",
-   "date": "2026-12-16",
-   "level": 6,
-   "nct": "NCT05144854",
-   "drug": "ONO-4538",
-   "title": "Results posted for a study of ONO-4538 for Gastric Cancer",
-   "summary": "Ono Pharmaceutical Co., Ltd. ran this final-stage test (phase 3) with 626 people. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05144854) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05144854"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05556096",
-   "kind": "results",
-   "date": "2026-12-16",
-   "level": 7,
-   "nct": "NCT05556096",
-   "drug": "ALXN1720",
-   "title": "Results posted for a study of ALXN1720 for Generalized Myasthenia Gravis",
-   "summary": "Alexion Pharmaceuticals, Inc. ran this final-stage test (phase 3) with 261 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05556096"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42855714/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42855714"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT06397768",
-   "kind": "results",
-   "date": "2026-12-15",
-   "level": 6,
-   "nct": "NCT06397768",
-   "drug": "RSVt vaccine",
-   "title": "Results posted for a study of RSVt vaccine for RSV Immunization",
-   "summary": "Sanofi Pasteur, a Sanofi Company ran this final-stage test (phase 3) with 379 people. It was stopped early. The study team’s reason: “Sponsor decision”. The registry lists its end date as 18 Sep 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed for this study’s number (NCT06397768) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06397768"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "stopped:NCT06726265",
    "kind": "stopped",
    "date": "2026-12-14",
@@ -266,25 +285,6 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT07797283"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT05636176",
-   "kind": "stopped",
-   "date": "2026-12-09",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT05636176",
-   "drug": "Ziltivekimab",
-   "title": "A study of Ziltivekimab for Heart Failure was stopped early",
-   "summary": "Novo Nordisk A/S ran this final-stage test (phase 3) with 4,874 people. The study team’s reason: “No longer looking for participants”. The registry lists its end date as 3 Sep 2026.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05636176"
     ]
    ]
   },
