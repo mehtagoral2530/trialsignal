@@ -1,14 +1,101 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T01:38:50.499Z",
- "dataTimestamp": "2026-12-21T10:00:04",
+ "generatedAt": "2026-12-22T16:59:01.938Z",
+ "dataTimestamp": "2026-12-22T10:00:05",
  "fdaUpdated": "2026-12-21",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "435b974ff2719bac94028917faf03a2c",
+ "contentHash": "6016cb0c63fde721026e235e68a5369d",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT04629703",
+   "kind": "results",
+   "date": "2026-12-22",
+   "level": 6,
+   "nct": "NCT04629703",
+   "title": "Results posted for a study about Covid19",
+   "summary": "Rigel Pharmaceuticals ran this final-stage test (phase 3) with 280 people. The registry lists its end date as 5 Sep 2022. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04629703) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04629703"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05083169",
+   "kind": "results",
+   "date": "2026-12-22",
+   "level": 7,
+   "nct": "NCT05083169",
+   "drug": "Daratumumab",
+   "title": "Results posted for a study of Daratumumab for Multiple Myeloma",
+   "summary": "Janssen Research & Development, LLC ran this final-stage test (phase 3) with 587 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05083169"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41363801/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42970164"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05257265",
+   "kind": "results",
+   "date": "2026-12-22",
+   "level": 7,
+   "nct": "NCT05257265",
+   "drug": "Centanafadine Hydrochloride",
+   "title": "Results posted for a study of Centanafadine Hydrochloride for Attention-Deficit/Hyperactivity Disorder",
+   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 459 people. The registry lists its end date as 5 Oct 2023. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05257265"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42779129/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42779129"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05934526",
+   "kind": "results",
+   "date": "2026-12-22",
+   "level": 6,
+   "nct": "NCT05934526",
+   "drug": "Seralutinib",
+   "title": "Results posted for a study of Seralutinib for Pulmonary Arterial Hypertension",
+   "summary": "Gossamer Bio USA, Inc. ran this final-stage test (phase 3) with 390 people. The registry lists its end date as 22 Dec 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05934526) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05934526"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT04040946",
@@ -148,60 +235,6 @@
   },
   {
    "live": true,
-   "id": "results:NCT01941563",
-   "kind": "results",
-   "date": "2026-12-18",
-   "level": 6,
-   "nct": "NCT01941563",
-   "drug": "Condoliase",
-   "title": "Results posted for a study of Condoliase for Intervertebral Disc Disease",
-   "summary": "Seikagaku Corporation ran this final-stage test (phase 3) with 385 people. The registry lists its end date as Aug 2017. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT01941563) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT01941563"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT04210115",
-   "kind": "results",
-   "date": "2026-12-18",
-   "level": 6,
-   "nct": "NCT04210115",
-   "drug": "pembrolizumab",
-   "title": "Results posted for a study of pembrolizumab for Esophageal Squamous Cell Carcinoma (ESCC)",
-   "summary": "Merck Sharp & Dohme LLC ran this final-stage test (phase 3) with 703 people. The registry lists its end date as 26 Jun 2026. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04210115) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT04210115"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05511922",
-   "kind": "results",
-   "date": "2026-12-18",
-   "level": 6,
-   "nct": "NCT05511922",
-   "drug": "KVD900 600 mg",
-   "title": "Results posted for a study of KVD900 600 mg for Hereditary Angioedema",
-   "summary": "KalVista Pharmaceuticals, Ltd. ran this final-stage test (phase 3) with 7 people. The registry lists its end date as 27 May 2026. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05511922) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05511922"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "stopped:NCT06813911",
    "kind": "stopped",
    "date": "2026-12-18",
@@ -216,32 +249,6 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT06813911"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT04458051",
-   "kind": "results",
-   "date": "2026-12-17",
-   "level": 7,
-   "nct": "NCT04458051",
-   "drug": "Tolebrutinib",
-   "title": "Results posted for a study of Tolebrutinib for Primary Progressive Multiple Sclerosis",
-   "summary": "Sanofi ran this final-stage test (phase 3) with 767 people. The registry lists its end date as 14 Nov 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT04458051"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42546561/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42546561"
     ]
    ]
   },
