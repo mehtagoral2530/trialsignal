@@ -1,14 +1,125 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T02:21:52.452Z",
- "dataTimestamp": "2026-12-18T10:00:05",
- "fdaUpdated": "2026-12-18",
+ "generatedAt": "2026-12-22T01:38:50.499Z",
+ "dataTimestamp": "2026-12-21T10:00:04",
+ "fdaUpdated": "2026-12-21",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "b28c582751909007184611780211d8f2",
+ "contentHash": "435b974ff2719bac94028917faf03a2c",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT04040946",
+   "kind": "results",
+   "date": "2026-12-21",
+   "level": 7,
+   "nct": "NCT04040946",
+   "title": "Results posted for a study about Parathyroid Adenoma",
+   "summary": "Centre Francois Baclesse ran this final-stage test (phase 3) with 59 people. The registry lists its end date as 30 Jun 2023. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04040946"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38900416/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/38900416"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05111626",
+   "kind": "results",
+   "date": "2026-12-21",
+   "level": 7,
+   "nct": "NCT05111626",
+   "drug": "Bemarituzumab",
+   "title": "Results posted for a study of Bemarituzumab for Gastric Cancer",
+   "summary": "Amgen ran this final-stage test (phase 3) with 515 people. It was stopped early. The study team’s reason: “Study was terminated by sponsor”. The registry lists its end date as 29 Oct 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05111626"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42190313"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT06023459",
+   "kind": "results",
+   "date": "2026-12-21",
+   "level": 7,
+   "nct": "NCT06023459",
+   "drug": "Injectable extended-release buprenorphine",
+   "title": "Results posted for a study of Injectable extended-release buprenorphine for Opioid-Related Disorders",
+   "summary": "Yih-Ing Hser ran this final-stage test (phase 3) with 140 people. The registry lists its end date as 14 Jan 2026. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06023459"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41850520/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/41850520"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT05198557",
+   "kind": "stopped",
+   "date": "2026-12-21",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT05198557",
+   "drug": "Inebilizumab",
+   "title": "A study of Inebilizumab for Systemic Sclerosis was stopped early",
+   "summary": "Tanabe Pharma Corporation ran this final-stage test (phase 3) with 4 people. The study team’s reason: “The study was terminated due to a sponsor decision”. The registry lists its end date as 28 Jul 2026. The study team has also posted results on ClinicalTrials.gov.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05198557"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT05244642",
+   "kind": "stopped",
+   "date": "2026-12-21",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT05244642",
+   "drug": "Penpulimab",
+   "title": "A study of Penpulimab for Hodgkin Disease Lymphoma was stopped early",
+   "summary": "Akeso ran this final-stage test (phase 3) with 1 people. The study team’s reason: “The sponsor decided to close the study due to enrollment difficulties”. The registry lists its end date as 3 Nov 2026.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05244642"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT01868061",
@@ -136,84 +247,6 @@
   },
   {
    "live": true,
-   "id": "results:NCT05505916",
-   "kind": "results",
-   "date": "2026-12-17",
-   "level": 7,
-   "nct": "NCT05505916",
-   "drug": "KVD900 600 mg",
-   "title": "Results posted for a study of KVD900 600 mg for Hereditary Angioedema",
-   "summary": "KalVista Pharmaceuticals, Ltd. ran this final-stage test (phase 3) with 145 people. The registry lists its end date as 27 May 2026. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05505916"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42436759/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42436759"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT06343779",
-   "kind": "results",
-   "date": "2026-12-17",
-   "level": 7,
-   "nct": "NCT06343779",
-   "drug": "Deucrictibant",
-   "title": "Results posted for a study of Deucrictibant for Hereditary Angioedema",
-   "summary": "Pharvaris Netherlands B.V. ran this final-stage test (phase 3) with 134 people. The registry lists its end date as 17 Oct 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06343779"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42849489/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42849489"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT06409663",
-   "kind": "results",
-   "date": "2026-12-17",
-   "level": 7,
-   "nct": "NCT06409663",
-   "drug": "NVX-CoV2705 Vaccine",
-   "title": "Results posted for a study of NVX-CoV2705 Vaccine for Severe Acute Respiratory Syndrome Coronavirus 2 Infection",
-   "summary": "Novavax ran this final-stage test (phase 3) with 60 people. The registry lists its end date as 17 Apr 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06409663"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/41455184/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/41455184"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "stopped:NCT05378763",
    "kind": "stopped",
    "date": "2026-12-17",
@@ -228,6 +261,31 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT05378763"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "approval:BLA761479",
+   "kind": "approval",
+   "date": "2026-12-14",
+   "level": 4,
+   "app": "BLA761479",
+   "brand": "Khondaya",
+   "generics": [
+    "ianalumab-bdux"
+   ],
+   "title": "FDA approved Khondaya (ianalumab-bdux)",
+   "summary": "The FDA’s drug database lists it as approved. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
+   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
+   "links": [
+    [
+     "FDA drug record",
+     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479"
+    ],
+    [
+     "DailyMed label",
+     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b91656b2-3cbd-4b69-a716-80afd2095495"
     ]
    ]
   },
@@ -252,44 +310,6 @@
   },
   {
    "live": true,
-   "id": "stopped:NCT05696717",
-   "kind": "stopped",
-   "date": "2026-12-11",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT05696717",
-   "drug": "Ampreloxetine",
-   "title": "A study of Ampreloxetine for Symptomatic Neurogenic Orthostatic Hypotension was stopped early",
-   "summary": "Theravance Biopharma ran this final-stage test (phase 3) with 131 people. The study team’s reason: “The study was fully enrolled, but the LTE Period of the study was terminated early based on the primary results of the randomized withdrawal Period of the study which completed previously”. The registry lists its end date as 6 Aug 2026. The study team has also posted results on ClinicalTrials.gov.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05696717"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT07797283",
-   "kind": "stopped",
-   "date": "2026-12-10",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT07797283",
-   "drug": "INCB123667",
-   "title": "A study of INCB123667 for Ovarian Cancer was cancelled before it began",
-   "summary": "Incyte Corporation planned this final-stage test (phase 3). The study team’s reason: “Business decision; no safety concerns”. The registry doesn’t say when it was cancelled. The date above is when its record was last updated.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT07797283"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "approval:NDA219758",
    "kind": "approval",
    "date": "2026-12-03",
@@ -297,9 +317,9 @@
    "app": "NDA219758",
    "brand": "Velexbru",
    "generics": [
-    "tirabrutinib"
+    "tirabrutinib hydrochloride"
    ],
-   "title": "FDA approved Velexbru (tirabrutinib)",
+   "title": "FDA approved Velexbru (tirabrutinib hydrochloride)",
    "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
    "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
    "links": [
@@ -391,38 +411,13 @@
      "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=46d0c64b-2eb5-4f3c-b7c2-aaff221b5e8e"
     ]
    ]
-  },
-  {
-   "live": true,
-   "id": "approval:NDA221251",
-   "kind": "approval",
-   "date": "2026-11-18",
-   "level": 4,
-   "app": "NDA221251",
-   "brand": "Livsayis",
-   "generics": [
-    "cemdisiran sodium"
-   ],
-   "title": "FDA approved Livsayis (cemdisiran sodium)",
-   "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
-   "sourcesLabel": "Confirmed by Drugs@FDA + RxNorm + DailyMed",
-   "links": [
-    [
-     "FDA drug record",
-     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221251"
-    ],
-    [
-     "RxNorm entry",
-     "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2756673"
-    ],
-    [
-     "DailyMed label",
-     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf"
-    ]
-   ]
   }
  ],
  "dailymed": {
+  "BLA761479": {
+   "setid": "b91656b2-3cbd-4b69-a716-80afd2095495",
+   "title": "KHONDAYA (IANALUMAB-BDUX) INJECTION [NOVARTIS PHARMACEUTICALS CORPORATION]"
+  },
   "NDA219758": {
    "setid": "619b658a-c202-48d7-9b4c-0c0891e52cca",
    "title": "VELEXBRU (TIRABRUTINIB) TABLET, FILM COATED [DECIPHERA PHARMACEUTICALS, LLC]"
