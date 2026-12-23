@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T16:59:01.938Z",
+ "generatedAt": "2026-12-23T10:29:28.057Z",
  "dataTimestamp": "2026-12-22T10:00:05",
- "fdaUpdated": "2026-12-21",
+ "fdaUpdated": "2026-12-22",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "6016cb0c63fde721026e235e68a5369d",
+ "contentHash": "d560ba25d3cabeb742be8a7d9cb84f29",
  "items": [
   {
    "live": true,
@@ -504,14 +504,6 @@
   "NDA221198": {
    "setid": "f542e4b0-072a-42c6-80c9-5977054971e0",
    "title": "ATEBRIOZ (ZILURGISERTIB) TABLET, FILM COATED [MIRUM PHARMACEUTICALS INC.]"
-  },
-  "BLA761408": {
-   "setid": "6e02229e-262c-4e25-9240-9e9de4eb7c1d",
-   "title": "ONSWIK KWIKPEN (INSULIN EFSITORA ALFA-GOBE) INJECTION, SOLUTION [ELI LILLY AND COMPANY]"
-  },
-  "NDA220425": {
-   "setid": "c68ab3d3-c6ef-4a73-8021-d80aa1be22a9",
-   "title": "LYRFIGTU (LIRAFUGRATINIB) CAPSULE LYRFIGTU (LIRAFUGRATINIB) KIT [ELEVAR THERAPEUTICS, INC.]"
   }
  }
 }
