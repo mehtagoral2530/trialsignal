@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T10:29:28.057Z",
+ "generatedAt": "2026-12-24T11:43:57.801Z",
  "dataTimestamp": "2026-12-22T10:00:05",
  "fdaUpdated": "2026-12-22",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "d560ba25d3cabeb742be8a7d9cb84f29",
+ "contentHash": "ab33665c043973fbbfed7ba3222f39c7",
  "items": [
   {
    "live": true,
@@ -254,6 +254,31 @@
   },
   {
    "live": true,
+   "id": "approval:NDA220573",
+   "kind": "approval",
+   "date": "2026-12-17",
+   "level": 4,
+   "app": "NDA220573",
+   "brand": "Glemway",
+   "generics": [
+    "semaglutide, cagrilintide"
+   ],
+   "title": "FDA approved Glemway (semaglutide, cagrilintide)",
+   "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
+   "sourcesLabel": "Confirmed by Drugs@FDA + DailyMed",
+   "links": [
+    [
+     "FDA drug record",
+     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220573"
+    ],
+    [
+     "DailyMed label",
+     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74b84f50-f8c6-43f9-97a0-5e3f83b4990e"
+    ]
+   ]
+  },
+  {
+   "live": true,
    "id": "stopped:NCT05378763",
    "kind": "stopped",
    "date": "2026-12-17",
@@ -389,38 +414,13 @@
      "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=50260739-5e9d-4a53-b245-6ca348d49fbf"
     ]
    ]
-  },
-  {
-   "live": true,
-   "id": "approval:NDA221144",
-   "kind": "approval",
-   "date": "2026-11-18",
-   "level": 4,
-   "app": "NDA221144",
-   "brand": "Infilbray",
-   "generics": [
-    "venglustat malate"
-   ],
-   "title": "FDA approved Infilbray (venglustat malate)",
-   "summary": "The FDA’s drug database lists it as approved. The FDA classes it as a new drug, with an active ingredient not approved in the US before. This database doesn’t say what it’s used for. The FDA drug record links to its label, which does.",
-   "sourcesLabel": "Confirmed by Drugs@FDA + RxNorm + DailyMed",
-   "links": [
-    [
-     "FDA drug record",
-     "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221144"
-    ],
-    [
-     "RxNorm entry",
-     "https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=2756688"
-    ],
-    [
-     "DailyMed label",
-     "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=46d0c64b-2eb5-4f3c-b7c2-aaff221b5e8e"
-    ]
-   ]
   }
  ],
  "dailymed": {
+  "NDA220573": {
+   "setid": "74b84f50-f8c6-43f9-97a0-5e3f83b4990e",
+   "title": "GLEMWAY (SEMAGLUTIDE AND CAGRILINTIDE) INJECTION [NOVO NORDISK PHARMACEUTICAL INDUSTRIES, LP]"
+  },
   "BLA761479": {
    "setid": "b91656b2-3cbd-4b69-a716-80afd2095495",
    "title": "KHONDAYA (IANALUMAB-BDUX) INJECTION [NOVARTIS PHARMACEUTICALS CORPORATION]"
