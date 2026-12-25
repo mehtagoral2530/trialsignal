@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T11:43:57.801Z",
+ "generatedAt": "2026-12-25T14:55:30.171Z",
  "dataTimestamp": "2026-12-22T10:00:05",
  "fdaUpdated": "2026-12-22",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "ab33665c043973fbbfed7ba3222f39c7",
+ "contentHash": "b406a1a59139853a5d61f3715de49bc4",
  "items": [
   {
    "live": true,
@@ -492,18 +492,6 @@
   "NDA220963": {
    "setid": "48d9faab-9c60-4abd-b4b9-97ffa778c944",
    "title": "EMCITATE (TIRATRICOL) TABLET, FOR SUSPENSION [RARE THYROID THERAPEUTICS INTERNATIONAL AB]"
-  },
-  "NDA220415": {
-   "setid": "1ae6df6e-6ca0-420f-bec9-effa7acdd085",
-   "title": "JUVMO (TAVAPADON) TABLET JUVMO (TAVAPADON) KIT [ABBVIE INC.]"
-  },
-  "NDA221109": {
-   "setid": "c76f2f82-bc61-4bb6-9f7b-3ccbdd4ba2df",
-   "title": "LAMLIQUE (LAMOTRIGINE) SUSPENSION [AZURITY PHARMACEUTICALS, INC.]"
-  },
-  "NDA221198": {
-   "setid": "f542e4b0-072a-42c6-80c9-5977054971e0",
-   "title": "ATEBRIOZ (ZILURGISERTIB) TABLET, FILM COATED [MIRUM PHARMACEUTICALS INC.]"
   }
  }
 }
