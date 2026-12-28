@@ -1,28 +1,206 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T18:57:49.096Z",
- "dataTimestamp": "2026-12-22T10:00:05",
+ "generatedAt": "2026-12-28T22:45:09.921Z",
+ "dataTimestamp": "2026-12-28T10:00:05",
  "fdaUpdated": "2026-12-22",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "b406a1a59139853a5d61f3715de49bc4",
+ "contentHash": "fce8cd3913bd80574c7a2fbc8b96cc02",
  "items": [
   {
    "live": true,
-   "id": "results:NCT04629703",
+   "id": "results:NCT03479476",
    "kind": "results",
-   "date": "2026-12-22",
+   "date": "2026-12-28",
    "level": 6,
-   "nct": "NCT04629703",
-   "title": "Results posted for a study about Covid19",
-   "summary": "Rigel Pharmaceuticals ran this final-stage test (phase 3) with 280 people. The registry lists its end date as 5 Sep 2022. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04629703) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "nct": "NCT03479476",
+   "drug": "Metformin",
+   "title": "Results posted for a study of Metformin for Fragile X Syndrome",
+   "summary": "University of California, Davis ran this combined mid-stage and final-stage test (phase 2/3) with 125 people. The registry lists its end date as 22 May 2024. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT03479476) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
    "sourcesLabel": "Source: ClinicalTrials.gov",
    "links": [
     [
      "Official study record",
-     "https://clinicaltrials.gov/study/NCT04629703"
+     "https://clinicaltrials.gov/study/NCT03479476"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT03555422",
+   "kind": "results",
+   "date": "2026-12-28",
+   "level": 7,
+   "nct": "NCT03555422",
+   "drug": "Selinexor",
+   "title": "Results posted for a study of Selinexor for Endometrial Cancer",
+   "summary": "Karyopharm Therapeutics Inc ran this final-stage test (phase 3) with 263 people. The registry lists its end date as 3 Apr 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT03555422"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37669480/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/37669480"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT04333823",
+   "kind": "results",
+   "date": "2026-12-28",
+   "level": 7,
+   "nct": "NCT04333823",
+   "drug": "Dapagliflozin 5mg",
+   "title": "Results posted for a study of Dapagliflozin 5mg for Diabetes Mellitus, Type 1",
+   "summary": "The Hospital for Sick Children ran this final-stage test (phase 3) with 98 people. The registry lists its end date as 28 Feb 2024. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04333823"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40481206/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42485434"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT04341064",
+   "kind": "results",
+   "date": "2026-12-28",
+   "level": 6,
+   "nct": "NCT04341064",
+   "title": "Results posted for a study about Skin Cancer",
+   "summary": "University of Utah ran this final-stage test (phase 3) with 2,223 people. The registry lists its end date as 21 Jun 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04341064) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04341064"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT05586958",
+   "kind": "results",
+   "date": "2026-12-28",
+   "level": 7,
+   "nct": "NCT05586958",
+   "drug": "Tigulixostat",
+   "title": "Results posted for a study of Tigulixostat for Gout",
+   "summary": "LG Chem ran this final-stage test (phase 3) with 353 people. The registry lists its end date as 16 Dec 2024. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT05586958"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39929260/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/39929260"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT06021457",
+   "kind": "results",
+   "date": "2026-12-28",
+   "level": 6,
+   "nct": "NCT06021457",
+   "drug": "RBT-1",
+   "title": "Results posted for a study of RBT-1 for Post-Operative Complications in Cardiac Surgery",
+   "summary": "Renibus Therapeutics, Inc. ran this final-stage test (phase 3) with 454 people. The registry lists its end date as 17 Jun 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT06021457) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06021457"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT06066515",
+   "kind": "results",
+   "date": "2026-12-28",
+   "level": 7,
+   "nct": "NCT06066515",
+   "drug": "Survodutide",
+   "title": "Results posted for a study of Survodutide for Obesity",
+   "summary": "Boehringer Ingelheim ran this final-stage test (phase 3) with 726 people. The registry lists its end date as 20 Feb 2026. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06066515"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42253238/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42253238"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT04442022",
+   "kind": "stopped",
+   "date": "2026-12-28",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT04442022",
+   "drug": "Selinexor",
+   "title": "A study of Selinexor for Relapsed/Refractory Diffuse Large B-cell Lymphoma was stopped early",
+   "summary": "Karyopharm Therapeutics Inc ran this combined mid-stage and final-stage test (phase 2/3) with 65 people. The study team’s reason: “Terminated in alignment with FDA agreement to withdraw accelerated approval of DLBCL indication. This withdrawal is not due to safety concerns with the DLBCL indication and does not affect the regulatory approval of any other indications for XPOVIO”. The registry lists its end date as 25 Aug 2026.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04442022"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT07517263",
+   "kind": "stopped",
+   "date": "2026-12-28",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT07517263",
+   "drug": "Pelacarsen",
+   "title": "A study of Pelacarsen for Cardiovascular Disease and Lipoprotein(a) was stopped early",
+   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 4,309 people. The study team’s reason: “Study terminated by sponsor following the outcome of the Lp(a)HORIZON study (NCT04023552), which did not meet its primary endpoint”. The registry lists its end date as 18 Nov 2026.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT07517263"
     ]
    ]
   },
@@ -49,123 +227,6 @@
     [
      "Journal article on Europe PMC",
      "https://europepmc.org/article/MED/42970164"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05257265",
-   "kind": "results",
-   "date": "2026-12-22",
-   "level": 7,
-   "nct": "NCT05257265",
-   "drug": "Centanafadine Hydrochloride",
-   "title": "Results posted for a study of Centanafadine Hydrochloride for Attention-Deficit/Hyperactivity Disorder",
-   "summary": "Otsuka Pharmaceutical Development & Commercialization, Inc. ran this final-stage test (phase 3) with 459 people. The registry lists its end date as 5 Oct 2023. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05257265"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/42779129/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42779129"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05934526",
-   "kind": "results",
-   "date": "2026-12-22",
-   "level": 6,
-   "nct": "NCT05934526",
-   "drug": "Seralutinib",
-   "title": "Results posted for a study of Seralutinib for Pulmonary Arterial Hypertension",
-   "summary": "Gossamer Bio USA, Inc. ran this final-stage test (phase 3) with 390 people. The registry lists its end date as 22 Dec 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT05934526) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05934526"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT04040946",
-   "kind": "results",
-   "date": "2026-12-21",
-   "level": 7,
-   "nct": "NCT04040946",
-   "title": "Results posted for a study about Parathyroid Adenoma",
-   "summary": "Centre Francois Baclesse ran this final-stage test (phase 3) with 59 people. The registry lists its end date as 30 Jun 2023. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT04040946"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/38900416/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/38900416"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT05111626",
-   "kind": "results",
-   "date": "2026-12-21",
-   "level": 7,
-   "nct": "NCT05111626",
-   "drug": "Bemarituzumab",
-   "title": "Results posted for a study of Bemarituzumab for Gastric Cancer",
-   "summary": "Amgen ran this final-stage test (phase 3) with 515 people. It was stopped early. The study team’s reason: “Study was terminated by sponsor”. The registry lists its end date as 29 Oct 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05111626"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42190313"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT06023459",
-   "kind": "results",
-   "date": "2026-12-21",
-   "level": 7,
-   "nct": "NCT06023459",
-   "drug": "Injectable extended-release buprenorphine",
-   "title": "Results posted for a study of Injectable extended-release buprenorphine for Opioid-Related Disorders",
-   "summary": "Yih-Ing Hser ran this final-stage test (phase 3) with 140 people. The registry lists its end date as 14 Jan 2026. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06023459"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/41850520/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/41850520"
     ]
    ]
   },
@@ -204,32 +265,6 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT05244642"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT01868061",
-   "kind": "results",
-   "date": "2026-12-18",
-   "level": 7,
-   "nct": "NCT01868061",
-   "drug": "Lebrikizumab",
-   "title": "Results posted for a study of Lebrikizumab for Asthma",
-   "summary": "Hoffmann-La Roche ran this final-stage test (phase 3) with 1,067 people. The registry lists its end date as 3 Jan 2017. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT01868061"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/33217063/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/31803473"
     ]
    ]
   },
@@ -279,25 +314,6 @@
   },
   {
    "live": true,
-   "id": "stopped:NCT05378763",
-   "kind": "stopped",
-   "date": "2026-12-17",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT05378763",
-   "drug": "Poziotinib",
-   "title": "A study of Poziotinib for NSCLC is paused",
-   "summary": "Spectrum Pharmaceuticals, Inc leads this final-stage test (phase 3). The study team’s reason: “The study has not enrolled any patients. The study design is under discussion and will likely be redesigned in consultation with the FDA”. It may start again. The registry doesn’t say when it was paused. The date above is when its record was last updated.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05378763"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "approval:BLA761479",
    "kind": "approval",
    "date": "2026-12-14",
@@ -318,25 +334,6 @@
     [
      "DailyMed label",
      "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b91656b2-3cbd-4b69-a716-80afd2095495"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT06726265",
-   "kind": "stopped",
-   "date": "2026-12-14",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT06726265",
-   "drug": "eftilagimod alfa",
-   "title": "A study of eftilagimod alfa for Advanced/Metastatic Non-Small Cell Lung Cancer (NSCLC) was stopped early",
-   "summary": "Immutep S.A.S. ran this final-stage test (phase 3) with 441 people. The study team’s reason: “TACTI-004 was terminated early due to futility. A non-submission CSR, not intended to support any registration, will be issued; therefore, an abbreviated CSR will be generated”. The registry lists its end date as 17 Nov 2026.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06726265"
     ]
    ]
   },
@@ -488,10 +485,6 @@
   "NDA221154": {
    "setid": "7c1ab798-3544-48b3-a35f-b99f11ac9c9b",
    "title": "HOVILPRI (PRITELIVIR) TABLET, FILM COATED [ASAHI KASEI THERAPEUTICS, INC.]"
-  },
-  "NDA220963": {
-   "setid": "48d9faab-9c60-4abd-b4b9-97ffa778c944",
-   "title": "EMCITATE (TIRATRICOL) TABLET, FOR SUSPENSION [RARE THYROID THERAPEUTICS INTERNATIONAL AB]"
   }
  }
 }
