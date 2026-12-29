@@ -1,14 +1,77 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T13:44:11.052Z",
- "dataTimestamp": "2026-12-28T10:00:05",
+ "generatedAt": "2026-12-29T21:22:20.353Z",
+ "dataTimestamp": "2026-12-29T10:00:05",
  "fdaUpdated": "2026-12-28",
  "windows": {
   "registryDays": 30,
   "fdaDays": 90
  },
- "contentHash": "fce8cd3913bd80574c7a2fbc8b96cc02",
+ "contentHash": "b67df9b4bf33a78f2e4e15855b97e50e",
  "items": [
+  {
+   "live": true,
+   "id": "results:NCT04768062",
+   "kind": "results",
+   "date": "2026-12-29",
+   "level": 6,
+   "nct": "NCT04768062",
+   "drug": "Viltolarsen",
+   "title": "Results posted for a study of Viltolarsen for Duchenne Muscular Dystrophy",
+   "summary": "NS Pharma, Inc. ran this final-stage test (phase 3) with 74 people. The registry lists its end date as 3 Nov 2025. The study team posted its results on ClinicalTrials.gov. Our search of PubMed and Europe PMC for this study’s number (NCT04768062) found no journal article. Searches can miss articles, so one may already exist. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT04768062"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "results:NCT06694389",
+   "kind": "results",
+   "date": "2026-12-29",
+   "level": 7,
+   "nct": "NCT06694389",
+   "drug": "mRNA-1083",
+   "title": "Results posted for a study of mRNA-1083 for COVID-19",
+   "summary": "ModernaTX, Inc. ran this final-stage test (phase 3) with 2,457 people. The registry lists its end date as 17 Nov 2025. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
+   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT06694389"
+    ],
+    [
+     "Journal article on PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42531981/"
+    ],
+    [
+     "Journal article on Europe PMC",
+     "https://europepmc.org/article/MED/42531981"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "id": "stopped:NCT07213960",
+   "kind": "stopped",
+   "date": "2026-12-29",
+   "datePrefix": "Registry record updated ",
+   "level": 0,
+   "nct": "NCT07213960",
+   "drug": "APL2",
+   "title": "A study of APL2 for FSGS was cancelled before it began",
+   "summary": "Apellis Pharmaceuticals, Inc. planned this combined mid-stage and final-stage test (phase 2/3). The study team’s reason: “The sponsor made a strategic decision to discontinue the study prior to participant enrollment”. The registry doesn’t say when it was cancelled. The date above is when its record was last updated.",
+   "sourcesLabel": "Source: ClinicalTrials.gov",
+   "links": [
+    [
+     "Official study record",
+     "https://clinicaltrials.gov/study/NCT07213960"
+    ]
+   ]
+  },
   {
    "live": true,
    "id": "results:NCT03479476",
@@ -50,32 +113,6 @@
     [
      "Journal article on Europe PMC",
      "https://europepmc.org/article/MED/37669480"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "results:NCT04333823",
-   "kind": "results",
-   "date": "2026-12-28",
-   "level": 7,
-   "nct": "NCT04333823",
-   "drug": "Dapagliflozin 5mg",
-   "title": "Results posted for a study of Dapagliflozin 5mg for Diabetes Mellitus, Type 1",
-   "summary": "The Hospital for Sick Children ran this final-stage test (phase 3) with 98 people. The registry lists its end date as 28 Feb 2024. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT04333823"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/40481206/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42485434"
     ]
    ]
   },
@@ -206,32 +243,6 @@
   },
   {
    "live": true,
-   "id": "results:NCT05083169",
-   "kind": "results",
-   "date": "2026-12-22",
-   "level": 7,
-   "nct": "NCT05083169",
-   "drug": "Daratumumab",
-   "title": "Results posted for a study of Daratumumab for Multiple Myeloma",
-   "summary": "Janssen Research & Development, LLC ran this final-stage test (phase 3) with 587 people. The study team posted its results on ClinicalTrials.gov. A journal article that mentions this study is listed on PubMed and Europe PMC. It may not report these results. We don’t say here whether the treatment worked. The official study record has the full results.",
-   "sourcesLabel": "Sources: ClinicalTrials.gov + PubMed + Europe PMC",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT05083169"
-    ],
-    [
-     "Journal article on PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/41363801/"
-    ],
-    [
-     "Journal article on Europe PMC",
-     "https://europepmc.org/article/MED/42970164"
-    ]
-   ]
-  },
-  {
-   "live": true,
    "id": "stopped:NCT05198557",
    "kind": "stopped",
    "date": "2026-12-21",
@@ -265,25 +276,6 @@
     [
      "Official study record",
      "https://clinicaltrials.gov/study/NCT05244642"
-    ]
-   ]
-  },
-  {
-   "live": true,
-   "id": "stopped:NCT06813911",
-   "kind": "stopped",
-   "date": "2026-12-18",
-   "datePrefix": "Registry record updated ",
-   "level": 0,
-   "nct": "NCT06813911",
-   "drug": "Pelacarsen",
-   "title": "A study of Pelacarsen for Atherosclerotic Cardiovascular Disease (ASCVD) was stopped early",
-   "summary": "Novartis Pharmaceuticals ran this final-stage test (phase 3) with 246 people. The study team’s reason: “Study terminated by sponsor following the outcome of the Lp(a)HORIZON study (NCT04023552), which did not meet its primary endpoint”. The registry lists its end date as 25 Oct 2026.",
-   "sourcesLabel": "Source: ClinicalTrials.gov",
-   "links": [
-    [
-     "Official study record",
-     "https://clinicaltrials.gov/study/NCT06813911"
     ]
    ]
   },
